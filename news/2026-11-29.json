@@ -1,0 +1,254 @@
+{
+ "date": "2026-11-29",
+ "figures": [
+  {
+   "label": "Inflation sur un an, novembre 2026",
+   "note": "Estimation provisoire, après 3,4 % en octobre",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "Inflation harmonisée (IPCH), novembre 2026",
+   "note": "Indice utilisé pour comparer les pays européens",
+   "source": "Insee",
+   "value": "3,2 %"
+  },
+  {
+   "label": "PIB, 3e trimestre 2026",
+   "note": "Révisé contre −0,1 % en première estimation",
+   "source": "Insee",
+   "value": "−0,2 %"
+  },
+  {
+   "label": "Note souveraine de la France (S&P)",
+   "note": "Perspective passée de stable à négative le 27/11",
+   "source": "S&P Global Ratings",
+   "value": "A+"
+  },
+  {
+   "label": "Taux d'emprunt de l'État à 10 ans (TEC 10), 27/11",
+   "note": "Taux de référence publié par l'Agence France Trésor",
+   "source": "Agence France Trésor",
+   "value": "4,74 %"
+  },
+  {
+   "label": "CAC 40, clôture du 27/11",
+   "note": "+0,58 % sur la séance, +2,88 % sur la semaine",
+   "source": "Euronext / BFM Bourse",
+   "value": "8 156,09 pts"
+  },
+  {
+   "label": "Effort des collectivités voté au Sénat (budget 2027)",
+   "note": "Contre 5,5 Md€ prévus par le gouvernement",
+   "source": "Public Sénat",
+   "value": "2,4 Md€"
+  }
+ ],
+ "generatedAt": "2026-11-29T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites"
+    },
+    {
+     "name": "Sénat – La loi en clair",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+    }
+   ],
+   "summary": "Samedi 28 novembre, en examinant les articles du projet de loi de finances consacrés aux recettes des collectivités, les sénateurs ont ramené leur contribution à 2,4 milliards d'euros, contre 5,5 milliards dans le texte du gouvernement. Le Sénat examine le budget depuis le 20 novembre, après son rejet par l'Assemblée nationale le 4 novembre. La partie dépenses doit être discutée du 30 novembre au 9 décembre, date du vote sur l'ensemble.",
+   "title": "Budget 2027 : le Sénat réduit à 2,4 milliards l'effort demandé aux collectivités",
+   "why": "Le partage de l'effort budgétaire entre l'État et les collectivités conditionne l'investissement local et la trajectoire de déficit public : un bon cas pratique de finances publiques."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites"
+    }
+   ],
+   "summary": "Le Sénat a adopté samedi une contribution de cinq euros par jour applicable aux détenus qui travaillent ou disposent de ressources suffisantes. La mesure est issue d'une initiative de la droite sénatoriale. Selon Public Sénat, le gouvernement ne s'y est pas opposé. Le texte reste soumis à la suite de la navette parlementaire.",
+   "title": "Le Sénat vote une contribution journalière de 5 euros pour certains détenus",
+   "why": "Il s'agit d'une recette nouvelle introduite par amendement dans un budget : elle illustre comment le Parlement modifie la structure des recettes de l'État."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "PolitiqueMatin",
+     "url": "https://www.politiquematin.fr/interviews-politiques-28-novembre-2026"
+    }
+   ],
+   "summary": "Samedi sur franceinfo, le ministre de l'Économie Roland Lescure a maintenu l'objectif d'un déficit public de 5 % du PIB en 2027 et présenté la perspective négative de S&P comme un avertissement. Il a appelé à un compromis budgétaire et à des économies pour compenser d'éventuelles dépenses nouvelles. Sur la même antenne, Bruno Le Maire a défendu la suppression de l'abattement fiscal de 10 % des retraités et une désindexation partielle des pensions.",
+   "title": "Déficit et retraites : Roland Lescure et Bruno Le Maire s'expriment sur franceinfo",
+   "why": "L'abattement de 10 % sur les pensions est une notion de fiscalité de l'impôt sur le revenu, et l'objectif de déficit structure tout le débat budgétaire en cours."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "AFP via Yahoo Finance",
+     "url": "https://fr.finance.yahoo.com/actualites/france-entr%C3%A9e-r%C3%A9cession-154607811.html"
+    },
+    {
+     "name": "Time France",
+     "url": "https://www.timefrance.fr/business/un-trimestre-de-trop-la-france-glisse-en-recession-technique/"
+    }
+   ],
+   "summary": "Dans ses résultats détaillés publiés vendredi, l'Insee chiffre le recul du PIB à 0,2 % au troisième trimestre, contre 0,1 % en première estimation. Le deuxième trimestre, affiché à 0,0 % après arrondi, ressort en très léger recul : le PIB en volume est passé de 664,4 à 664,2 puis 662,6 milliards d'euros. Deux trimestres consécutifs de baisse correspondent à la définition d'une récession technique. La responsable des comptes nationaux de l'Insee a précisé que cela change peu le tableau général.",
+   "title": "L'Insee révise ses comptes : la France en récession technique depuis le 2e trimestre",
+   "why": "Une récession pèse sur les recettes fiscales, l'emploi et les marges des entreprises ; c'est aussi un exemple concret de l'effet des révisions statistiques sur l'interprétation de la conjoncture."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9161375"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/inflation/linflation-ralentit-a-2-9-pourcent-sur-un-an-en-novembre-selon-linsee-e3978588-ea2f-11f1-bb2d-c71dc7920c2a"
+    }
+   ],
+   "summary": "Les prix à la consommation augmenteraient de 2,9 % sur un an en novembre, après 3,4 % en octobre, et reculeraient de 0,7 % sur un mois. Le ralentissement provient surtout de l'énergie, notamment des produits pétroliers, et des services d'hébergement et de transport. L'indice harmonisé s'établirait à 3,2 % sur un an. Les chiffres définitifs sont attendus le 11 décembre.",
+   "title": "Inflation : 2,9 % sur un an en novembre selon l'estimation provisoire de l'Insee",
+   "why": "L'inflation influence les taux d'intérêt, les salaires et la rémunération de l'épargne réglementée ; elle reste supérieure à la cible de 2 % de la BCE."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
+    },
+    {
+     "name": "Xinhua",
+     "url": "http://french.xinhuanet.com/20261128/694373596e874d888e422f788b0cb8e4/c.html"
+    },
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/sp-france-perspective-negative-cout-dette-novembre-2026"
+    }
+   ],
+   "summary": "Vendredi soir, S&P Global Ratings a confirmé la note souveraine A+ de la France tout en faisant passer sa perspective de stable à négative. L'agence invoque la hausse de la dette, une croissance faible, l'augmentation des charges d'intérêts et la fragmentation politique. Elle pourrait abaisser la note si les déficits ne reculent pas nettement d'ici deux ans. Moody's (Aa3) et Fitch (A+) affichaient déjà une perspective négative.",
+   "title": "S&P maintient la note A+ de la France mais abaisse sa perspective à négative",
+   "why": "Les notes des agences influencent le coût de financement de l'État : le taux à 10 ans de référence atteignait 4,74 % le 27 novembre, selon l'Agence France Trésor."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261128-en-direct-la-russie-annonce-l-interception-de-plus-de-1-200-drones-ukrainiens"
+    },
+    {
+     "name": "La Libre Belgique",
+     "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/11/28/guerre-en-ukraine-zelensky-restreint-la-diffusion-dinformations-sur-limpact-des-frappes-russes-N5XJBCR2TRCSVD334HA4N7TE5U/"
+    }
+   ],
+   "summary": "Un décret publié samedi par Volodymyr Zelensky demande au gouvernement d'empêcher les médias de diffuser des informations sur les conséquences des frappes russes contre les infrastructures critiques et sur le calendrier de leur remise en état. Le même jour, l'armée de l'air ukrainienne a indiqué avoir neutralisé 141 des 162 drones lancés par la Russie. Moscou a de son côté affirmé avoir intercepté plus de 1 200 drones ukrainiens dans la nuit de vendredi à samedi.",
+   "title": "Ukraine : Zelensky restreint par décret l'information sur les dégâts des frappes",
+   "why": "Les frappes sur l'énergie et les infrastructures pèsent sur l'économie ukrainienne et sur les besoins de financement que l'UE couvre en partie par des prêts."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/11/28/larmee-americaine-frappe-un-navire-violant-le-blocus-des-ports-iraniens"
+    }
+   ],
+   "summary": "Le commandement central américain a indiqué avoir ouvert le feu sur un navire parti du port de Bandar Abbas puis intercepté dans le golfe d'Oman. Washington dit avoir neutralisé six navires et en avoir redirigé 158 depuis la mise en place du blocus à la mi-juillet. Téhéran affirme que le détroit d'Ormuz pourrait rouvrir sous deux jours si ses demandes, dont la levée du blocus, étaient acceptées. Les efforts diplomatiques restent au point mort.",
+   "title": "Iran : l'armée américaine frappe un navire ayant violé le blocus des ports iraniens",
+   "why": "Le détroit d'Ormuz est un point de passage majeur du pétrole mondial : sa situation influence les prix de l'énergie, donc l'inflation en Europe."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/droits-de-douane/les-etats-unis-annoncent-de-nouveaux-droits-de-douane-contre-ses-principaux-partenaires-commerciaux-dont-lue-666993ba-e8d3-11f1-86c1-70195b4d2e52"
+    },
+    {
+     "name": "Le Journal des Finances",
+     "url": "https://lejdf.fr/washington-annonce-de-nouveaux-droits-de-douane-visant-l-ue-2a719c/"
+    }
+   ],
+   "summary": "L'administration américaine a annoncé cette semaine de nouveaux droits de douane visant quatorze partenaires, dont l'Union européenne et la Chine, qu'elle accuse de subventions jugées illicites. Pour l'UE, le taux global passerait de 10 % à 15 %. La mesure fait l'objet d'une consultation, avec des commentaires attendus jusqu'au 5 janvier 2027. La Commission européenne conteste l'idée que l'Europe serait une source de surcapacité.",
+   "title": "Droits de douane : Washington propose un taux global de 15 % sur les produits européens",
+   "why": "Les droits de douane modifient le prix de revient des exportations : les clauses de prix et les Incoterms des contrats déterminent qui en supporte le coût."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-en-attendant-la-decision-de-sp-sur-la-note-de-credit-de-la-france-le-cac-40-termine-en-hausse-ce-vendredi-et-reprend-pres-de-3-sur-la-semaine-1174568.html"
+    },
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/defense-and-steel-in-the-spotlight-cac-40-closes-up-at-8-156-points-s-p-expected-to-weigh-in-on-french-debt-34109.html"
+    }
+   ],
+   "summary": "Le CAC 40 a terminé vendredi en hausse de 0,58 %, à 8 156,09 points, avant l'annonce de S&P sur la note de la France. ArcelorMittal (+4,73 %), STMicroelectronics (+3,86 %) et Thales (+2,31 %) ont signé les plus fortes hausses. Pernod Ricard, Michelin et Sanofi ont reculé de plus de 1 %. Sur la semaine, l'indice progresse de 2,88 %.",
+   "title": "Bourse de Paris : le CAC 40 gagne 2,88 % sur la semaine, à 8 156 points",
+   "why": "La réaction des marchés au risque souverain se lira dès lundi, d'autant que l'Agence France Trésor emprunte de nouveau le 30 novembre."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/eramet-consent-une-forte-decote-pour-son-augmentation-de-capital-et-chute-en-bou_706071"
+    },
+    {
+     "name": "Fortuneo (Zonebourse)",
+     "url": "https://bourse.fortuneo.fr/actualites/cloture-paris-le-cac-40-prolonge-son-rebond-mais-attention-a-la-mise-a-jour-de-la-note-de-la-france-par-s-p-global-ratings-7555221"
+    }
+   ],
+   "summary": "La période de souscription de l'augmentation de capital du groupe minier Eramet s'est achevée le 27 novembre. L'opération, avec maintien du droit préférentiel de souscription, prévoit l'émission de 34,5 millions d'actions nouvelles au prix de 14,49 euros. Ce prix représente une décote de 62,3 % par rapport au cours de clôture du 11 novembre. Les résultats doivent être annoncés le 2 décembre.",
+   "title": "Eramet clôt son augmentation de capital de 500 millions d'euros avec DPS",
+   "why": "Augmentation de capital, DPS, décote et valeur théorique de l'action ex-droit : un cas réel pour réviser les opérations sur capitaux propres."
+  }
+ ],
+ "lede": "Les comptes détaillés de l'Insee font apparaître une récession technique en France depuis le deuxième trimestre, tandis que S&P a maintenu la note A+ du pays en abaissant sa perspective à négative. Au Sénat, l'examen du volet recettes du budget 2027 s'achève avec un effort des collectivités nettement réduit.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "L'Insee estime l'inflation à 2,9 % en novembre, après 3,4 % en octobre. Le chiffre de 3,2 % correspond à l'indice harmonisé (IPCH).",
+   "options": [
+    "3,4 %",
+    "3,2 %",
+    "2,9 %",
+    "2,4 %"
+   ],
+   "q": "Selon l'estimation provisoire de l'Insee, quel est le taux d'inflation sur un an en France en novembre 2026 ?"
+  },
+  {
+   "answer": 0,
+   "explain": "S&P a conservé la note A+ mais a abaissé la perspective de stable à négative, ce qui signale un risque de dégradation future.",
+   "options": [
+    "Note A+ maintenue, perspective négative",
+    "Note abaissée à A, perspective stable",
+    "Note A+ maintenue, perspective stable",
+    "Note relevée à AA-, perspective négative"
+   ],
+   "q": "Quelle décision S&P Global Ratings a-t-elle prise le 27 novembre 2026 sur la France ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Les sénateurs ont fixé l'effort à 2,4 milliards d'euros, alors que le gouvernement prévoyait 5,5 milliards.",
+   "options": [
+    "5,5 milliards d'euros",
+    "3,0 milliards d'euros",
+    "1,5 milliard d'euros",
+    "2,4 milliards d'euros"
+   ],
+   "q": "À quel montant le Sénat a-t-il ramené l'effort demandé aux collectivités dans le budget 2027 ?"
+  }
+ ]
+}
