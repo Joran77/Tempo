@@ -1,0 +1,252 @@
+{
+ "date": "2026-12-01",
+ "figures": [
+  {
+   "label": "PIB France, 3e trimestre 2026",
+   "note": "Révisé (1re estimation : -0,1 %) ; acquis 2026 : +0,1 %",
+   "source": "Insee",
+   "value": "-0,2 %"
+  },
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, estimation provisoire, après 3,4 % en octobre",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "Confiance des ménages, novembre 2026",
+   "note": "+1 point, moyenne de long terme : 100",
+   "source": "Insee",
+   "value": "82"
+  },
+  {
+   "label": "Climat des affaires, novembre 2026",
+   "note": "-2 points sur un mois",
+   "source": "Insee",
+   "value": "95"
+  },
+  {
+   "label": "CAC 40, clôture du 30 novembre",
+   "note": "-0,07 % sur la séance, +2,27 % sur novembre",
+   "source": "Euronext via Zonebourse",
+   "value": "8 150,11 pts"
+  },
+  {
+   "label": "Note S&P de la France",
+   "note": "Perspective abaissée de stable à négative le 27 novembre",
+   "source": "Reuters",
+   "value": "A+"
+  }
+ ],
+ "generatedAt": "2026-12-01T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
+    },
+    {
+     "name": "Quartz (d'après l'AFP)",
+     "url": "https://fr.qz.com/senat-adopte-partie-recettes-budget-2027-194-voix-112926"
+    }
+   ],
+   "summary": "Dimanche 29 novembre, le Sénat a voté la première partie du projet de loi de finances pour 2027, consacrée aux recettes, après l'avoir modifiée. Les sénateurs ont notamment allégé l'effort demandé aux collectivités et durci le plafonnement d'un abattement fiscal des retraités. Le ministre des Comptes publics, David Amiel, a indiqué que la prévision de déficit public atteint désormais 5,1 % du PIB. Le groupe socialiste a voté contre ; l'examen de la partie dépenses a commencé lundi, avec un vote final prévu le 9 décembre selon l'AFP.",
+   "title": "Budget 2027 : le Sénat adopte la partie recettes, 194 voix contre 119",
+   "why": "Un rejet aurait fait tomber définitivement le texte après son rejet à l'Assemblée. La loi de finances fixe les impôts, les recettes et le solde de l'État : c'est la base de tout cours de finances publiques."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/sebastien-lecornu-n-a-pas-de-volonte-de-passage-en-force-et-appelle-au-compromis-pour-faire-adopter-le-budget-2027_8299881.html"
+    }
+   ],
+   "summary": "De lundi 30 novembre à jeudi, le Premier ministre reçoit les responsables des partis et les présidents des groupes parlementaires pour discuter des budgets de l'État et de la Sécurité sociale. Les socialistes ont été reçus en premier lundi, puis le bloc central de l'Assemblée ; les groupes du socle commun du Sénat suivent mardi. Le porte-parole du gouvernement, Mathieu Lefèvre, a jugé un compromis indispensable. Sébastien Lecornu vise un déficit de 5 % en 2027 et dit ne pas vouloir passer en force, sans exclure le recours au 49.3.",
+   "title": "Sébastien Lecornu reçoit les partis à Matignon toute la semaine",
+   "why": "L'issue de ces discussions conditionne l'adoption d'un budget avant la fin de l'année, ou le recours au 49.3 ou aux ordonnances, avec des effets directs sur la fiscalité des ménages et des entreprises."
+  },
+  {
+   "cat": "societe",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/affaire-du-financement-libyen-nicolas-sarkozy-condamne-a-cinq-ans-de-prison-en-appel"
+    }
+   ],
+   "summary": "La cour d'appel de Paris a condamné lundi 30 novembre l'ancien président à cinq ans de prison pour association de malfaiteurs, comme en première instance, dans l'affaire du financement libyen de sa campagne de 2007. Nicolas Sarkozy, qui conteste les faits, s'est pourvu en cassation. Ce pourvoi est suspensif en matière pénale : il n'est donc pas incarcéré à ce stade.",
+   "title": "Financement libyen : Nicolas Sarkozy condamné en appel à cinq ans de prison",
+   "why": "L'affaire touche au financement des campagnes électorales, un domaine encadré par des règles comptables strictes (comptes de campagne, plafonds de dépenses)."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/s-p-assortit-la-note-souveraine-de-la-france-d-une-perspective-negative-480ecf2212c42e72497c6bc0bc15ec88"
+    },
+    {
+     "name": "Zonebourse",
+     "url": "https://www.zonebourse.com/actualite-bourse/standard-poora-s-s-p-revise-a-negative-la-perspective-de-la-france-sous-la-effet-de-press-ce7851d9d18cf42d"
+    }
+   ],
+   "summary": "Vendredi 27 novembre au soir, S&P Global Ratings a confirmé la note A+ de la dette française tout en abaissant sa perspective de stable à négative, ce qui ouvre la voie à une dégradation à moyen terme. L'agence invoque la faiblesse de la croissance, la hausse du coût des intérêts et les pressions budgétaires. Les trois grandes agences (S&P, Fitch, Moody's) affichent désormais une perspective négative sur la France. Le ministre de l'Économie, Roland Lescure, y a vu un avertissement et maintient l'objectif de 5 % de déficit en 2027.",
+   "title": "S&P maintient la note A+ de la France mais passe la perspective à négative",
+   "why": "La note influence le taux auquel l'État emprunte, et par ricochet le coût du crédit pour les banques et les entreprises. Notion clé en finance : notation, perspective et prime de risque."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9165918"
+    },
+    {
+     "name": "Insee (résultats détaillés)",
+     "url": "https://www.insee.fr/fr/statistiques/9171331?sommaire=9100803"
+    }
+   ],
+   "summary": "Dans ses résultats détaillés du 27 novembre, l'Insee a abaissé l'évolution du PIB du troisième trimestre 2026 à -0,2 %, contre -0,1 % en première estimation, après 0,0 % au deuxième trimestre. Les exportations ont reculé de 1,6 % et le commerce extérieur retire 0,6 point à la croissance. L'acquis de croissance pour 2026 n'est plus que de +0,1 %. Le pouvoir d'achat par unité de consommation rebondit de 0,2 % et le taux de marge des sociétés non financières atteint 31,6 %.",
+   "title": "PIB révisé à -0,2 % au 3e trimestre : la France en récession technique",
+   "why": "Deux trimestres de baisse correspondent à la définition courante de la récession technique. Le taux de marge des entreprises est un indicateur central en analyse financière et en contrôle de gestion."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee (tableau de bord)",
+     "url": "https://www.insee.fr/fr/statistiques/2107840"
+    },
+    {
+     "name": "Insee (confiance des ménages)",
+     "url": "https://www.insee.fr/fr/statistiques/9156257"
+    }
+   ],
+   "summary": "Selon l'estimation provisoire de l'Insee, les prix à la consommation augmenteraient de 2,9 % sur un an en novembre 2026, après 3,4 % en octobre. Le ralentissement est surtout lié aux produits pétroliers. Les résultats définitifs, avec l'inflation sous-jacente, seront publiés le 11 décembre. Dans le même temps, la confiance des ménages remonte d'un point à 82, un niveau toujours inférieur à sa moyenne de long terme.",
+   "title": "Inflation en France : 2,9 % sur un an en novembre, après 3,4 %",
+   "why": "L'inflation sert à indexer salaires, loyers ou pensions et à calculer le rendement réel d'un placement. C'est aussi une donnée suivie de près par la BCE."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap"
+    },
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+    }
+   ],
+   "summary": "Eurostat publie ce mardi 1er décembre sa première estimation de l'inflation de novembre dans la zone euro, après 4,0 % en octobre, soit le double de l'objectif de 2 % de la BCE. Les économistes interrogés par Reuters attendent un léger recul, vers 3,9 %. En Allemagne, l'inflation a ralenti à 2,6 % sur un an en novembre. La prochaine décision de politique monétaire de la BCE est attendue mi-décembre.",
+   "title": "Zone euro : l'inflation de novembre publiée ce matin à 11 h",
+   "why": "Ce chiffre pèse sur les décisions de taux de la BCE, donc sur le coût du crédit et sur les taux d'épargne réglementée."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261130-elections-legislatives-espagne-pp-alberto-nunez-feijoo-obtient-majorite-absolue-vox-sanchez-pedro-psoe-abascal"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/espagne/legislatives-en-espagne-la-droite-donnee-en-tete-en-route-vers-une-majorite-absolue-avec-l-extreme-droite-selon-des-resultats-provisoires_8306175.html"
+    }
+   ],
+   "summary": "Aux élections législatives anticipées du dimanche 29 novembre, le Parti populaire d'Alberto Núñez Feijóo arrive en tête avec 132 sièges et 32,5 % des voix, selon des résultats quasi définitifs. Le parti d'extrême droite Vox obtient 52 sièges (16,1 %). Ensemble, ils totalisent 184 sièges, au-dessus du seuil de 176 de la majorité absolue. Selon l'agence EFE, le chef du gouvernement sortant, le socialiste Pedro Sánchez, a reconnu sa défaite.",
+   "title": "Espagne : le PP remporte les législatives, majorité absolue possible avec Vox",
+   "why": "L'Espagne est la quatrième économie de la zone euro. Un changement de majorité peut modifier sa fiscalité, par exemple la taxe spécifique sur les banques évoquée par le PP."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "The Kyiv Independent",
+     "url": "https://kyivindependent.com/"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/"
+    }
+   ],
+   "summary": "Les attaques russes ont fait 5 morts et 57 blessés en Ukraine en une journée, et un drone russe a frappé à 7 kilomètres de la frontière polonaise, selon le Kyiv Independent. Une délégation européenne de haut niveau et le commandant suprême des forces alliées de l'OTAN en Europe sont arrivés lundi à Kyiv, selon l'agence Ukrinform. La Pologne bloque par ailleurs un accord de transport UE-Ukraine, invoquant une concurrence déloyale.",
+   "title": "Ukraine : nouvelles frappes russes et délégation européenne à Kyiv",
+   "why": "Le conflit continue de peser sur les prix de l'énergie, les budgets de défense européens et les échanges commerciaux entre l'UE et l'Ukraine."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/cac-40-nearly-steady-at-8-150-points-torn-between-rising-electronics-and-declining-luxury-34126.html"
+    },
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111492/cac-40-hermes-inflation-sous-jacente-le-journal-de-la-bourse-du-lundi-30-novembre-2026"
+    }
+   ],
+   "summary": "Le CAC 40 a terminé lundi à 8 150,11 points (-0,07 %), en conservant un gain de 2,27 % sur le mois de novembre. STMicroelectronics a pris 3,45 %, portée par le retour des investisseurs sur les semi-conducteurs. Stellantis a reculé de 4,30 % à 3,43 euros après l'abaissement de sa recommandation par HSBC. Hermès a cédé 1,13 % et affiche un recul d'environ 40 % depuis janvier.",
+   "title": "Bourse de Paris : le CAC 40 quasi stable, Stellantis chute de 4,3 %",
+   "why": "Les révisions de recommandation d'analystes et la publication des ventes trimestrielles montrent comment le marché réévalue la valeur d'une entreprise."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Prix du baril",
+     "url": "https://prixdubaril.com/news-petrole/75262-l-opep-temporise-le-brent-remonte-vers-92-dollars.html"
+    },
+    {
+     "name": "Invezz",
+     "url": "https://invezz.com/news/2026/11/30/oil-price-today-brent-opec-delays-2027-output-decision/"
+    }
+   ],
+   "summary": "Lundi matin, le Brent pour livraison en février progressait d'environ 1,2 %, autour de 92 dollars le baril. Dimanche, l'OPEP+ a gelé sa production pour le premier trimestre 2027 et renvoyé la réforme de ses quotas à sa réunion ministérielle de juin. Le baril reste en net recul sur un mois, avec le retour des exportations du Golfe et des anticipations d'excédent d'offre en 2027.",
+   "title": "Pétrole : le Brent remonte vers 92 dollars après la réunion de l'OPEP+",
+   "why": "Le prix du pétrole influe sur l'inflation, les coûts de transport et les marges des entreprises : un poste suivi de près en contrôle de gestion."
+  }
+ ],
+ "lede": "Le Sénat a adopté dimanche la partie recettes du budget 2027 et Sébastien Lecornu consulte les partis toute la semaine pour chercher un compromis. Côté économie, la France est en récession technique, S&P a placé sa note sous perspective négative, et l'inflation de la zone euro est publiée ce matin.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Le Sénat a voté la première partie du PLF 2027 le 29 novembre par 194 voix contre 119. Un vote négatif aurait entraîné le rejet définitif du texte.",
+   "options": [
+    "201 voix contre 124",
+    "176 voix contre 150",
+    "194 voix contre 119",
+    "158 voix contre 132"
+   ],
+   "q": "Par quel score le Sénat a-t-il adopté la partie recettes du budget 2027 ?"
+  },
+  {
+   "answer": 1,
+   "explain": "Dans ses résultats détaillés du 27 novembre, l'Insee a abaissé le chiffre de -0,1 % à -0,2 %, après 0,0 % au trimestre précédent.",
+   "options": [
+    "-0,1 %",
+    "-0,2 %",
+    "0,0 %",
+    "+0,1 %"
+   ],
+   "q": "À combien l'Insee a-t-il révisé l'évolution du PIB du 3e trimestre 2026 ?"
+  },
+  {
+   "answer": 3,
+   "explain": "S&P a maintenu la note A+ le 27 novembre mais a abaissé la perspective de stable à négative, signalant un risque de dégradation à moyen terme.",
+   "options": [
+    "A, perspective stable",
+    "AA-, perspective négative",
+    "A+, perspective stable",
+    "A+, perspective négative"
+   ],
+   "q": "Quelle est désormais la notation de la France chez S&P ?"
+  }
+ ]
+}
