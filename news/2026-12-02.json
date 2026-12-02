@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-02",
+ "figures": [
+  {
+   "label": "Inflation zone euro, novembre 2026",
+   "note": "Après 4,0 % en octobre ; estimation rapide",
+   "source": "Eurostat (via Reuters)",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Inflation France (IPC), novembre 2026",
+   "note": "Après 3,4 % en octobre ; chiffre provisoire",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "PIB France, 3e trimestre 2026",
+   "note": "Récession technique ; acquis 2026 : +0,1 %",
+   "source": "Insee",
+   "value": "-0,2 %"
+  },
+  {
+   "label": "PMI manufacturier France, novembre 2026",
+   "note": "Après 49,5 ; plus bas depuis février 2025",
+   "source": "S&P Global",
+   "value": "47,6"
+  },
+  {
+   "label": "CAC 40, clôture du 1er décembre",
+   "note": "+0,83 % sur la séance",
+   "source": "Euronext (via Zonebourse)",
+   "value": "8 217,69 pts"
+  },
+  {
+   "label": "Brent, 1er décembre (fin de séance européenne)",
+   "note": "+4,79 % sur la journée",
+   "source": "Reuters (via Boursorama)",
+   "value": "94,77 $"
+  },
+  {
+   "label": "Smic net mensuel depuis le 1er décembre",
+   "note": "+1,6 %, temps plein",
+   "source": "Gouvernement (via Public Sénat)",
+   "value": "1 502 €"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Hausse à 2,75 % attendue le 17 décembre",
+   "source": "Reuters (via Echos Plus)",
+   "value": "2,50 %"
+  }
+ ],
+ "generatedAt": "2026-12-02T07:00:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-un-premier-round-de-negociations-avec-sebastien-lecornu-laisse-les-parlementaires-socialistes-sur-leur-faim"
+    },
+    {
+     "name": "Capital (via Titrespresse)",
+     "url": "https://www.titrespresse.com/31337662603/sebastien-lecornu-noel"
+    }
+   ],
+   "summary": "Le Premier ministre reçoit à Matignon, du lundi 30 novembre à jeudi, les responsables des partis et groupes parlementaires pour chercher un compromis sur les budgets de l'État et de la Sécurité sociale. Les présidents des groupes socialistes, reçus lundi, ont réclamé davantage de justice fiscale et indiqué qu'aucune mesure n'avait été promise à ce stade. Le RN a fait savoir qu'il voterait contre le texte s'il était soumis au vote. Selon Capital, Sébastien Lecornu doit évoquer le 49.3 en Conseil des ministres ce mercredi, sans écarter les ordonnances ni une loi spéciale.",
+   "title": "Budget 2027 : Lecornu consulte les partis et envisage le 49.3 ou les ordonnances",
+   "why": "Le choix de la procédure conditionne la version du budget appliquée en 2027 : des ordonnances reprendraient le projet initial d'octobre, sans les amendements votés depuis. C'est un cas concret de droit budgétaire (articles 47 et 49.3 de la Constitution)."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-senat-vote-le-non-remplacement-dun-fonctionnaire-sur-deux"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/le-senat-donne-un-premier-feu-vert-au-budget-a-l-aube-d-une-semaine-de-negociations-politiques-pour-trouver-un-compromis_8306064.html"
+    }
+   ],
+   "summary": "Mardi 1er décembre, les sénateurs ont adopté un amendement du rapporteur spécial Albéric de Montgolfier (LR) prévoyant de ne remplacer qu'un fonctionnaire sur deux partant à la retraite. La commission des finances du Sénat chiffre l'économie possible à 700 millions d'euros par an, pour environ 23 000 équivalents temps plein. La gauche a critiqué une mesure jugée datée. Le Sénat, qui a adopté la partie recettes le 29 novembre par 194 voix contre 119, doit voter l'ensemble du texte le 9 décembre.",
+   "title": "Le Sénat vote le non-remplacement d'un fonctionnaire sur deux partant en retraite",
+   "why": "La masse salariale publique est un poste majeur des dépenses de l'État ; la mesure illustre l'arbitrage entre économies budgétaires et effectifs des services publics."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/01/2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-singerer-dans-lelection-presidentielle-"
+    },
+    {
+     "name": "AFP (via Le Matin)",
+     "url": "https://www.lematin.ch/story/france-macron-appelle-trump-a-ne-pas-se-meler-de-la-presidentielle-103676788"
+    }
+   ],
+   "summary": "Dans un entretien publié lundi 30 novembre par Politico, Emmanuel Macron a estimé qu'il valait mieux ne pas intervenir dans les élections d'autres pays, en réponse à une question sur Donald Trump. Le président américain avait dit en octobre que Marine Le Pen avait selon lui été mal traitée, en référence à sa condamnation. La candidate du RN est en tête des intentions de vote ; la Cour de cassation doit se prononcer sur son pourvoi avant le scrutin d'avril 2027.",
+   "title": "Présidentielle 2027 : Macron demande à Trump de ne pas s'ingérer dans le scrutin",
+   "why": "La campagne présidentielle pèse déjà sur les négociations budgétaires et sur la confiance des entreprises, ce qui se lit dans les enquêtes de conjoncture."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters (via Boursorama)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-vert-les-rendements-obligataires-se-tendent-1ece9e86782f44886d873af1f07a33a0"
+    },
+    {
+     "name": "Morningstar",
+     "url": "https://global.morningstar.com/fr/economie/linflation-dans-la-zone-euro-ralentit-plus-que-prvu-la-hausse-des-taux-de-la-bce-reste-dactualit"
+    }
+   ],
+   "summary": "Selon l'estimation rapide d'Eurostat publiée mardi, la hausse des prix dans la zone euro est passée de 4,0 % en octobre à 3,7 % en novembre, contre 3,9 % attendu par le marché. L'inflation sous-jacente (hors énergie, alimentation, alcool et tabac) revient à 2,4 %, après 2,6 %. L'énergie reste 18,1 % plus chère qu'un an plus tôt. En France, l'indice harmonisé ressort à 3,2 %.",
+   "title": "Zone euro : l'inflation recule à 3,7 % en novembre, plus que prévu",
+   "why": "L'inflation détermine la politique de la BCE, donc le coût du crédit et le rendement réel de l'épargne : un exemple direct du lien entre prix, taux et décisions de financement."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Morningstar",
+     "url": "https://global.morningstar.com/fr/economie/linflation-dans-la-zone-euro-ralentit-plus-que-prvu-la-hausse-des-taux-de-la-bce-reste-dactualit"
+    },
+    {
+     "name": "Reuters (via Echos Plus)",
+     "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+    }
+   ],
+   "summary": "Malgré le ralentissement de l'inflation, les économistes anticipent toujours un relèvement du taux de dépôt de la BCE de 2,50 % à 2,75 % lors de sa réunion du 17 décembre. Les 71 économistes interrogés par Reuters mi-novembre prévoyaient tous cette hausse. La banque centrale a déjà relevé ses taux en juin puis en septembre, après la flambée des prix de l'énergie. Selon Morningstar, les marchés dérivés attribuent environ 93 % de probabilité à ce scénario.",
+   "title": "BCE : une troisième hausse des taux reste attendue le 17 décembre",
+   "why": "Le taux de dépôt influence le coût de financement des entreprises et des ménages ; en contrôle de gestion, il entre dans le calcul du coût du capital et l'évaluation des investissements."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters (via Boursorama)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/france-pmi-l-activite-manufacturiere-recule-a-un-creux-depuis-fevrier-2025-6ca04fda05357a7994115fa4624d81a5"
+    },
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9165918"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261127-la-france-entre-en-r%C3%A9cession-le-pib-continue-de-reculer"
+    }
+   ],
+   "summary": "L'indice PMI manufacturier de S&P Global pour la France est tombé à 47,6 en novembre, contre 49,5 en octobre, son plus bas depuis février 2025 ; production, commandes et emploi reculent. Celui de la zone euro est monté à 53,0, un sommet depuis 54 mois, et la France est le seul des huit pays couverts en contraction. Ces données s'ajoutent aux comptes publiés le 27 novembre par l'Insee : PIB en recul de 0,2 % au troisième trimestre, ce qui place le pays en récession technique.",
+   "title": "Industrie : la France se contracte quand la zone euro accélère",
+   "why": "Le PMI est un indicateur avancé suivi par les marchés ; au-dessous de 50, il signale une baisse d'activité qui pèse sur l'emploi et les recettes fiscales."
+  },
+  {
+   "cat": "societe",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/pouvoir-dachat-sebastien-lecornu-annonce-une-hausse-anticipee-du-smic-a-1-502-euros-des-le-1er-decembre"
+    },
+    {
+     "name": "L'Etudiant",
+     "url": "https://www.letudiant.fr/jobsstages/le-smic-augmentera-de-1-6-au-1er-decembre-2026.html"
+    }
+   ],
+   "summary": "La revalorisation anticipée de 1,6 % annoncée le 9 novembre est entrée en vigueur mardi : le Smic net mensuel à temps plein passe d'environ 1 478 à 1 502 euros, soit environ 24 euros de plus. La hausse combine la part automatique liée à l'inflation (environ 1 %) et un coup de pouce de 0,6 %, le premier depuis 2012. La CGT réclamait 150 euros et la CFDT 100 euros.",
+   "title": "Le Smic passe à 1 502 euros nets par mois depuis le 1er décembre",
+   "why": "Pour un alternant en comptabilité ou en paie, la hausse modifie dès décembre les bulletins, les charges sociales et certains calculs de rémunération indexés sur le Smic."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/fr/monde/d%C3%A9troit-dormuz-deux-p%C3%A9troliers-ont-pris-feu-apr%C3%A8s-avoir-heurt%C3%A9-des-mines/4143601"
+    },
+    {
+     "name": "Reuters (via Boursorama)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-clot-dans-le-vert-les-rendements-obligataires-se-tendent-1ece9e86782f44886d873af1f07a33a0"
+    }
+   ],
+   "summary": "Les Gardiens de la révolution iraniens ont affirmé mardi que des pétroliers avaient heurté des mines près du port omanais de Khasab en quittant le détroit d'Ormuz par une route que Téhéran juge non autorisée. Ils accusent l'armée américaine d'avoir appuyé ce passage. Le baril de Brent a gagné près de 4,8 %, à environ 94,8 dollars, selon Reuters. Le détroit est au cœur du conflit ouvert fin février entre l'Iran d'un côté, Israël et les États-Unis de l'autre.",
+   "title": "Ormuz : des pétroliers touchés par des mines, le Brent bondit",
+   "why": "Avant la guerre, environ un cinquième du pétrole mondial passait par Ormuz : son prix se répercute sur l'inflation, les coûts de transport et les marges des entreprises."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/01/guerre-en-ukraine-frappes-massives-russes-des-logements-et-des-infrastructures-touches"
+    }
+   ],
+   "summary": "Dans la nuit du 1er décembre, la Russie a lancé une attaque de grande ampleur contre Kiev et d'autres villes ukrainiennes, faisant au moins six morts et des dizaines de blessés selon Euronews. L'Ukraine dit avoir visé de son côté une entreprise de défense et un aérodrome militaire russes. Quelques heures plus tôt, l'émissaire américain Jared Kushner avait fait état de discussions positives avec Kiev sur les garanties de sécurité d'après-guerre.",
+   "title": "Ukraine : frappes russes massives pendant les discussions de paix",
+   "why": "L'issue des négociations conditionne les prix de l'énergie, les dépenses de défense européennes et les sanctions, qui touchent directement les entreprises européennes."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/moyen-orient/20261201-60-soldats-y%C3%A9m%C3%A9nites-tu%C3%A9s-dans-une-frappe-des-houthis-en-arabie-saoudite"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+    }
+   ],
+   "summary": "Soixante membres des forces gouvernementales yéménites ont été tués et plus de 150 blessés mardi par des missiles houthis tirés sur un village du sud-ouest de l'Arabie saoudite, selon trois sources militaires yéménites citées par l'AFP. Les Houthis, qui contrôlent la côte yéménite de la mer Rouge et le détroit de Bab el-Mandeb, ont aussi visé ces derniers mois des aéroports et des sites pétroliers saoudiens. L'ONU recense plus de 364 000 déplacés depuis la reprise des combats.",
+   "title": "Yémen : une frappe houthie tue 60 soldats côté saoudien de la frontière",
+   "why": "Avec Ormuz, Bab el-Mandeb est l'autre passage clé du commerce pétrolier et maritime : son instabilité alourdit les coûts logistiques et d'assurance."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Agefi-Dow Jones (via Zonebourse)",
+     "url": "https://www.zonebourse.com/actualite-bourse/cac-40-la-bourse-de-paris-se-reprend-malgre-un-petrole-en-nette-hausse-ce7851dfd189f423"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111513/bonne-surprise-pour-inflation-europeenne-renault-forvia-le-journal-de-la-bourse-du-mardi-1er-decembre-2026"
+    }
+   ],
+   "summary": "Le CAC 40 a clôturé mardi à 8 217,69 points, en hausse de 0,83 %, après un mois de novembre en progression de 2,3 %. Les valeurs liées à l'intelligence artificielle ont mené la hausse, dont STMicroelectronics (+3,2 %) et Schneider Electric (+2,15 %), selon l'Agefi-Dow Jones. Le Dax et le FTSE 100 ont aussi progressé d'environ 0,8 %, tandis que les rendements obligataires remontaient.",
+   "title": "Bourse de Paris : le CAC 40 gagne 0,83 % porté par la tech",
+   "why": "Le recul de l'inflation a rassuré les investisseurs ; la remontée des rendements obligataires renchérit en revanche le coût de la dette des États et des entreprises."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Reuters (via Boursorama)",
+     "url": "https://www.boursorama.com/bourse/actualites/france-immatriculations-de-voitures-neuves-12-98-en-novembre-avec-l-electrique-acc06965f7ec163be68f31501c0d58a3"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111513/bonne-surprise-pour-inflation-europeenne-renault-forvia-le-journal-de-la-bourse-du-mardi-1er-decembre-2026"
+    }
+   ],
+   "summary": "Selon la Plateforme automobile (PFA), 150 184 voitures particulières neuves ont été immatriculées en France en novembre, soit une hausse de 12,98 % sur un an, portée notamment par l'électrique. Le mois comptait toutefois un jour ouvré de plus qu'en 2025. Le groupe Renault (Renault, Dacia, Alpine) a vu ses immatriculations baisser de 6,07 %, et son action a cédé environ 3 % mardi, à 28,39 euros.",
+   "title": "Automobile : le marché français bondit de 13 %, Renault recule",
+   "why": "L'écart entre un marché en croissance et un constructeur qui perd des parts illustre l'analyse de la performance commerciale, un classique du contrôle de gestion."
+  }
+ ],
+ "lede": "Sébastien Lecornu poursuit ses consultations sur le budget 2027 et prépare un recours possible au 49.3 ou aux ordonnances, pendant que le Sénat examine les dépenses. Côté économie, l'inflation de la zone euro ralentit à 3,7 %, mais l'industrie française se contracte et le pétrole remonte avec les incidents dans le détroit d'Ormuz.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Elle recule à 3,7 % après 4,0 % en octobre. Le 3,2 % correspond à l'indice harmonisé de la France et le 2,9 % à l'IPC français de l'Insee.",
+   "options": [
+    "4,0 %",
+    "3,2 %",
+    "3,7 %",
+    "2,9 %"
+   ],
+   "q": "Selon l'estimation rapide d'Eurostat, à combien s'établit l'inflation annuelle de la zone euro en novembre 2026 ?"
+  },
+  {
+   "answer": 1,
+   "explain": "L'amendement d'Albéric de Montgolfier prévoit de ne pas remplacer un fonctionnaire sur deux partant à la retraite, pour environ 700 millions d'euros d'économies par an.",
+   "options": [
+    "Un départ sur trois non remplacé",
+    "Un départ sur deux non remplacé",
+    "Deux départs sur trois non remplacés",
+    "Un départ sur quatre non remplacé"
+   ],
+   "q": "Quel amendement le Sénat a-t-il adopté le 1er décembre sur les effectifs de la fonction publique ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Il tombe à 47,6, contre 49,5 en octobre ; 53,0 est le PMI manufacturier de la zone euro. Sous 50, l'indice signale une contraction.",
+   "options": [
+    "49,5",
+    "53,0",
+    "46,2",
+    "47,6"
+   ],
+   "q": "À quel niveau est tombé l'indice PMI manufacturier français de S&P Global en novembre 2026 ?"
+  }
+ ]
+}
