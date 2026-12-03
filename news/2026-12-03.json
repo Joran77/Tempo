@@ -1,0 +1,272 @@
+{
+ "date": "2026-12-03",
+ "figures": [
+  {
+   "label": "CAC 40, clôture du 2 décembre",
+   "note": "+1,72 % sur la séance, plus forte hausse depuis le 4 novembre",
+   "source": "Euronext / Boursorama",
+   "value": "8 359,09 pts"
+  },
+  {
+   "label": "Inflation zone euro, novembre 2026",
+   "note": "Estimation rapide, après 4,0 % en octobre",
+   "source": "Eurostat",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Inflation en France, novembre 2026",
+   "note": "Glissement annuel, estimation provisoire",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Après deux hausses en 2026 ; prochaine décision le 17 décembre",
+   "source": "BCE",
+   "value": "2,5 %"
+  },
+  {
+   "label": "PIB de la France, 3e trimestre 2026",
+   "note": "Variation par rapport au trimestre précédent",
+   "source": "Insee",
+   "value": "−0,2 %"
+  },
+  {
+   "label": "Taux de chômage en France, 3e trimestre 2026",
+   "note": "Au sens du BIT",
+   "source": "Insee",
+   "value": "8,2 %"
+  },
+  {
+   "label": "Euro / dollar, taux de référence du 2 décembre",
+   "note": "Proche de ses plus bas depuis environ vingt mois",
+   "source": "BCE",
+   "value": "1,0856 $"
+  },
+  {
+   "label": "Pétrole Brent, 2 décembre",
+   "note": "Baril, contrat le plus proche ; cours variable selon l'heure",
+   "source": "ICE / Boursorama",
+   "value": "≈ 95 $"
+  }
+ ],
+ "generatedAt": "2026-12-03T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LégiFiscal",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4762-budget-2027-conseil-ministres-autorise-recours-493-plf-plfss.html"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-49-3-ordonnances-loi-speciale-quelle-serait-loption-preferable-pour-sebastien-lecornu"
+    }
+   ],
+   "summary": "Le 2 décembre, le Conseil des ministres a délibéré sur un possible engagement de la responsabilité du gouvernement sur le projet de loi de finances (PLF) et le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027, sans fixer de date. Selon le porte-parole Mathieu Lefèvre, cette délibération ne vaut pas décision définitive. L'exécutif dit viser un budget avant Noël, un déficit public de 5 % du PIB et la stabilité fiscale, et écarte les hausses d'impôts demandées par le PS. D'après LégiFiscal, le PS espère un 49.3 assorti de contreparties, tandis que le RN pourrait ne pas voter la censure.",
+   "title": "Budget 2027 : le Conseil des ministres autorise un éventuel recours au 49.3",
+   "why": "Le 49.3 permet d'adopter un texte budgétaire sans vote, sauf si une motion de censure obtient la majorité absolue des députés. Sans loi de finances au 1er janvier, une loi spéciale limiterait les dépenses aux « services votés »."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances"
+    },
+    {
+     "name": "Quartz (d'après l'AFP)",
+     "url": "https://fr.qz.com/senat-adopte-partie-recettes-budget-2027-194-voix-112926"
+    }
+   ],
+   "summary": "Le Sénat a adopté le 29 novembre la première partie du PLF 2027, consacrée aux recettes, par 194 voix contre 119, alors que l'Assemblée nationale avait rejeté le texte début novembre. Les sénateurs ont allégé l'effort demandé aux collectivités et plafonné davantage l'abattement fiscal de 10 % sur les pensions, en échange du maintien de leur indexation sur l'inflation. Le ministre des Comptes publics, David Amiel, a indiqué une prévision de déficit public de 5,1 % du PIB après ces votes. Le groupe socialiste du Sénat a voté contre ; l'examen de la partie dépenses doit aboutir à un vote prévu le 9 décembre.",
+   "title": "Budget 2027 : le Sénat a voté les recettes et examine les dépenses",
+   "why": "Un PLF se compose d'une première partie (recettes et équilibre) et d'une seconde partie (crédits par mission) : un rejet de la première partie aurait fait tomber tout le texte au Sénat."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Upside24",
+     "url": "https://www.upside24.com/articles/zone-euro-inflation-recule-bce-attendue-en-hausse"
+    },
+    {
+     "name": "Votre Leader (d'après l'AFP et Eurostat)",
+     "url": "https://votreleader.com/2026/12/zone-euro-linflation-recule-a-37-en-novembre-avant-la-reunion-decisive-de-la-bce/"
+    }
+   ],
+   "summary": "Selon l'estimation rapide d'Eurostat publiée le 1er décembre, les prix à la consommation de la zone euro ont augmenté de 3,7 % sur un an en novembre, après 4,0 % en octobre. L'inflation sous-jacente, hors énergie, alimentation, alcool et tabac, recule de 2,6 % à 2,4 %. Les prix de l'énergie restent supérieurs de 18,1 % à leur niveau d'il y a un an. Les chiffres définitifs seront publiés le 17 décembre, jour de la prochaine décision de la BCE, dont le taux de dépôt est à 2,5 %.",
+   "title": "Zone euro : l'inflation ralentit à 3,7 % en novembre",
+   "why": "L'écart entre inflation et taux directeur oriente le coût du crédit et le rendement réel de l'épargne : avec 3,7 % d'inflation, un placement à 3 % perd du pouvoir d'achat."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters (via WHBL)",
+     "url": "https://whbl.com/2026/12/01/french-manufacturing-contracts-in-november-at-fastest-rate-since-february-2025-pmi/"
+    },
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/2107840"
+    }
+   ],
+   "summary": "L'indice PMI manufacturier de S&P Global pour la France est tombé à 47,6 en novembre, contre 49,5 en octobre, selon l'enquête publiée le 1er décembre. La production, les nouvelles commandes, les commandes à l'export et l'emploi reculent plus nettement. Les coûts des intrants augmentent à leur rythme le plus élevé depuis cinq mois, mais les entreprises répercutent moins ces hausses sur leurs prix de vente. Selon l'Insee, le PIB français a reculé de 0,2 % au troisième trimestre.",
+   "title": "L'industrie française se contracte à son rythme le plus rapide depuis février 2025",
+   "why": "Un PMI sous 50 signale une contraction de l'activité ; cet indicateur avancé est suivi par les contrôleurs de gestion et les marchés pour anticiper les résultats des entreprises."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters (via Boursorama)",
+     "url": "https://www.boursorama.com/bourse/actualites/france-immatriculations-de-voitures-neuves-12-98-en-novembre-avec-l-electrique-acc06965f7ec163be68f31501c0d58a3"
+    },
+    {
+     "name": "FIEV",
+     "url": "https://www.fiev.fr/actualites/le-marche-francais-en-novembre-2026/"
+    }
+   ],
+   "summary": "Selon la Plateforme automobile (PFA), 150 184 voitures particulières neuves ont été immatriculées en France en novembre, soit 12,98 % de plus qu'un an plus tôt. Le mois comptait 20 jours ouvrables contre 19 en 2025. Les modèles électriques ont représenté 47 % des ventes, un niveau inédit. Les immatriculations de Stellantis progressent de 7,68 %, celles du groupe Renault reculent de 6,07 % ; sur onze mois, le marché est en hausse de 5,16 %.",
+   "title": "Voitures neuves : +12,98 % d'immatriculations en novembre, record pour l'électrique",
+   "why": "L'exemple des jours ouvrables montre l'importance de corriger les données brutes : rapportée au nombre de jours, la hausse est d'environ 7 %."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "FinScans",
+     "url": "https://finscans.com/news/2026/12/02/gold-rallies-to-3650-as-adp-payrolls-miss-80k-estimate"
+    },
+    {
+     "name": "Rankia",
+     "url": "https://rankia.fr/reunion-fed-calendrier/"
+    }
+   ],
+   "summary": "Le secteur privé américain a créé 76 000 emplois en novembre selon le rapport ADP, un peu moins que les 80 000 attendus. Le rapport officiel sur l'emploi est attendu le vendredi 4 décembre. La Réserve fédérale annoncera sa décision le 9 décembre, et les marchés de taux anticipent très majoritairement une hausse de 0,25 point.",
+   "title": "États-Unis : 76 000 emplois privés en novembre selon ADP, la Fed décide le 9 décembre",
+   "why": "Les décisions de la Fed influencent le dollar, les taux mondiaux et donc le coût de financement des entreprises européennes."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261202-face-%C3%A0-l-otan-rubio-alerte-contre-le-risque-de-propagation-du-conflit-en-ukraine-vers-d-autres-pays"
+    },
+    {
+     "name": "La Libre (d'après l'AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/02/rubio-met-en-garde-contre-le-risque-dextension-de-la-guerre-en-ukraine-a-dautres-pays-3BIRCMNFR5GV5GAYSDHBEEB6EU/"
+    },
+    {
+     "name": "Just Security",
+     "url": "https://www.justsecurity.org/166508/early-edition-december-2-2026/"
+    }
+   ],
+   "summary": "Les ministres des Affaires étrangères de l'OTAN se sont réunis le 2 décembre à Bruxelles. Le secrétaire d'État américain Marco Rubio a estimé que le risque de propagation de la guerre en Ukraine à d'autres pays avait augmenté, dans un contexte d'incursions de drones russes. Le secrétaire général Mark Rutte a indiqué qu'il n'existait pas de consensus pour abattre des missiles russes au-dessus de l'Ukraine, option soutenue par la Pologne. Le même jour, une frappe russe sur une gare routière de Kharkiv a fait au moins six morts, selon le maire de la ville.",
+   "title": "OTAN : Rubio alerte sur un risque d'extension de la guerre en Ukraine",
+   "why": "La sécurité européenne pèse sur les budgets de défense des États et sur les valeurs du secteur, très présentes à la Bourse de Paris."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Marine & Océans (AFP)",
+     "url": "https://marine-oceans.com/actualites/un-methanier-touche-par-un-projectile-dans-le-detroit-dormuz-agence-maritime/"
+    },
+    {
+     "name": "Business & Actuality",
+     "url": "https://businessactuality.com/marches-mondiaux-les-tensions-dans-le-detroit-dormuz-propulsent-le-brent-au-dessus-de-96-dollars/"
+    }
+   ],
+   "summary": "Un méthanier a été touché par un projectile d'origine inconnue le 2 décembre en sortant du détroit d'Ormuz, sans faire de blessé, selon l'agence maritime britannique UKMTO citée par l'AFP. Les attaques contre les navires se sont intensifiées ces dernières semaines dans ce passage contrôlé par l'Iran depuis la guerre déclenchée le 28 février. Le Brent a fini mardi à 94,79 dollars, en hausse de 4,81 %, et évoluait autour de 95 dollars mercredi.",
+   "title": "Détroit d'Ormuz : un méthanier touché, le pétrole remonte vers 95 dollars",
+   "why": "Environ un cinquième du pétrole mondial transite habituellement par Ormuz : le prix de l'énergie se répercute sur l'inflation, les coûts de transport et les marges des entreprises."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/02/le-vainqueur-des-legislatives-espagnoles-alberto-feijoo-ira-en-ukraine-debut-2027"
+    },
+    {
+     "name": "idealista/news",
+     "url": "https://www.idealista.com/en/news/legal-advice-in-spain/2026/11/30/926840-what-happens-after-spain-s-2026-election-key-dates-and-what-comes-next"
+    }
+   ],
+   "summary": "Vainqueur des élections législatives du 29 novembre, le dirigeant du Parti populaire Alberto Núñez Feijóo négocie avec Vox pour obtenir les voix nécessaires à son investiture. Le PP a obtenu 132 sièges et Vox 52. Pedro Sánchez reste chef du gouvernement chargé des affaires courantes ; les nouvelles Cortes se réunissent le 23 décembre et le vote d'investiture pourrait intervenir en janvier. Feijóo a annoncé un déplacement en Ukraine début 2027.",
+   "title": "Espagne : Feijóo prépare son investiture après sa victoire aux législatives",
+   "why": "L'Espagne est la quatrième économie de la zone euro : la stabilité de son gouvernement compte pour les marchés et pour les discussions budgétaires européennes."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death"
+    },
+    {
+     "name": "Fox Business",
+     "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+    }
+   ],
+   "summary": "Berkshire Hathaway a annoncé que Warren Buffett est mort mardi 1er décembre à l'âge de 96 ans. Il avait transformé une entreprise textile en difficulté en un conglomérat valorisé plus de 1 000 milliards de dollars. Il avait cédé la direction générale à Greg Abel début 2026, puis la présidence à son fils Howard en septembre. Selon Al Jazeera, sa fortune doit être distribuée par ses trois enfants à des fondations d'ici 2034.",
+   "title": "Mort de Warren Buffett, fondateur de l'empire Berkshire Hathaway, à 96 ans",
+   "why": "Buffett incarne l'investissement « value » : acheter des entreprises solides à un prix inférieur à leur valeur et les garder longtemps, une approche étudiée en analyse financière."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-catapulte-par-airbus-le-cac-40-se-reconcilie-avec-les-8300-points-1174856.html"
+    },
+    {
+     "name": "Boursorama (Zonebourse)",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-prolonge-son-rebond-le-cac-40-en-tete-745d136fe1a439001ef5200433dd418b"
+    }
+   ],
+   "summary": "Le CAC 40 a clôturé le 2 décembre à 8 359,09 points, en hausse de 1,72 %, sa plus forte progression depuis le 4 novembre et sa deuxième séance de hausse consécutive. Airbus a gagné 6,4 % après des informations de La Tribune faisant état d'environ 90 livraisons d'avions en novembre, plus qu'attendu par les analystes. Eiffage et Bouygues ont progressé respectivement de 3,87 % et 3,51 %.",
+   "title": "Bourse de Paris : le CAC 40 gagne 1,72 %, Airbus s'envole de 6,4 %",
+   "why": "Les livraisons conditionnent le chiffre d'affaires d'un avionneur, car le solde du prix est encaissé à la remise de l'appareil : un bon exemple du lien entre activité, trésorerie et cours de Bourse."
+  }
+ ],
+ "lede": "Le gouvernement s'est donné la possibilité d'utiliser le 49.3 pour faire adopter les budgets 2027, pendant que le Sénat poursuit l'examen des dépenses. L'inflation de la zone euro recule à 3,7 %, la Bourse de Paris rebondit et le monde de la finance salue la mémoire de Warren Buffett, mort à 96 ans.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "L'inflation de la zone euro est passée de 4,0 % en octobre à 3,7 % en novembre. Le chiffre de 2,9 % correspond à l'inflation française estimée par l'Insee.",
+   "options": [
+    "4,0 %",
+    "2,9 %",
+    "3,7 %",
+    "3,9 %"
+   ],
+   "q": "Selon l'estimation rapide d'Eurostat, à combien s'établit l'inflation de la zone euro en novembre 2026 ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Le 49.3 engage la responsabilité du gouvernement : le texte est adopté sauf si une motion de censure est votée par la majorité absolue des députés.",
+   "options": [
+    "Article 47, alinéa 4",
+    "Article 16, alinéa 1",
+    "Article 89, alinéa 3",
+    "Article 49, alinéa 3"
+   ],
+   "q": "Quel article de la Constitution permet d'adopter un budget sans vote, sauf motion de censure ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Greg Abel a succédé à Warren Buffett comme directeur général début 2026 ; Howard Buffett est devenu président du conseil en septembre.",
+   "options": [
+    "Greg Abel",
+    "Ajit Jain",
+    "Howard Buffett",
+    "Adam Johnson"
+   ],
+   "q": "Qui occupe le poste de directeur général de Berkshire Hathaway depuis début 2026 ?"
+  }
+ ]
+}
