@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-06",
+ "figures": [
+  {
+   "label": "CAC 40, clôture du 4 décembre",
+   "note": "−0,22 % sur la séance, +2,35 % sur la semaine",
+   "source": "Euronext / BFM Bourse",
+   "value": "8 347,40 pts"
+  },
+  {
+   "label": "Brent, clôture du 4 décembre",
+   "note": "−1,41 % sur la séance, environ −4 % sur la semaine",
+   "source": "ICE / Prix du baril",
+   "value": "91,63 $"
+  },
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, estimation provisoire ; définitif le 11 décembre",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "PIB France, 3e trimestre 2026",
+   "note": "Sur un trimestre, après 0,0 % au 2e trimestre",
+   "source": "Insee",
+   "value": "−0,2 %"
+  },
+  {
+   "label": "Production manufacturière, octobre 2026",
+   "note": "Sur un mois, après +0,3 % en septembre",
+   "source": "Insee",
+   "value": "+2,2 %"
+  },
+  {
+   "label": "Chômage États-Unis, novembre 2026",
+   "note": "6 000 emplois détruits sur le mois",
+   "source": "BLS via AFP",
+   "value": "4,0 %"
+  },
+  {
+   "label": "Taux de dépôt BCE",
+   "note": "Inchangé depuis septembre ; hausse à 2,75 % attendue le 17 décembre",
+   "source": "BCE / sondage Reuters",
+   "value": "2,50 %"
+  }
+ ],
+ "generatedAt": "2026-12-06T06:50:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/dossier/budget-2027"
+    },
+    {
+     "name": "Sénat",
+     "url": "https://www.senat.fr/dossier-legislatif/pjlf2027.html"
+    },
+    {
+     "name": "Imaz Press",
+     "url": "https://imazpress.com/toute-l-actu/audrey-belim-budget-outremer"
+    }
+   ],
+   "summary": "Le Sénat a continué samedi 5 décembre l'examen en première lecture des missions du projet de loi de finances pour 2027. La majorité de droite a voté une baisse supplémentaire de 79 millions d'euros des crédits de l'OFPRA, mesure combattue par la gauche, qui a divisé le centre et a été adoptée avec les voix du groupe RN-UDR. Les sénateurs ont aussi rétabli à l'unanimité 100 millions d'euros pour aider les régions à installer de nouveaux agriculteurs, et adopté neuf amendements socialistes ajoutant près de 176 millions d'euros d'autorisations d'engagement pour les Outre-mer, contre l'avis du gouvernement.",
+   "title": "Budget 2027 : le Sénat vote les crédits asile, agriculture et Outre-mer",
+   "why": "Ces votes ne sont pas définitifs : en cas de recours au 49-3, le gouvernement choisira les amendements conservés. C'est un bon exemple de la différence entre autorisations d'engagement et crédits de paiement."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-le-pen-ne-se-representera-plus-si-elle-est-battue-au-printemps-79252036563ce3fa4f0f8ff1f412a1dd"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-marine-le-pen-ne-se-representera-pas-en-cas-de-defaite-6cb7e0a2-f0f6-11f1-bc2f-c3f38f7e51a5"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html"
+    }
+   ],
+   "summary": "Interrogée sur LCI depuis Rome samedi, la candidate du Rassemblement national a indiqué qu'elle ne briguerait pas l'Élysée une cinquième fois si elle était battue au printemps. Déjà candidate en 2012, 2017 et 2022, elle a précisé espérer ne pas se retrouver dans cette situation. Elle a aussi déclaré ne pas craindre particulièrement David Lisnard, candidat de Nouvelle Énergie qui progresse dans les sondages.",
+   "title": "Présidentielle : Marine Le Pen exclut de se représenter si elle perd en 2027",
+   "why": "Cette déclaration intervient alors que la Cour de cassation doit se prononcer prochainement sur sa condamnation dans l'affaire des assistants parlementaires du FN, décision qui conditionne son éligibilité."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "AFP via Yahoo Actualités",
+     "url": "https://fr.news.yahoo.com/l-info-jour-5-d%C3%A9cembre-170035449.html"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/"
+    }
+   ],
+   "summary": "En meeting au Havre samedi, Jean-Luc Mélenchon (LFI) a visé pour la première fois David Lisnard et estimé que son mouvement devait élargir sa base électorale. À droite, Bruno Retailleau a affirmé sur franceinfo se voir comme le seul candidat de son camp. Raphaël Glucksmann, candidat PS-Place publique, tient un meeting dimanche à Paris ; Yannick Jadot, qui le soutient, a reproché à François Hollande de créer de la confusion à gauche.",
+   "title": "Campagne présidentielle : week-end de meetings à gauche et à droite",
+   "why": "À quelques mois du scrutin, l'offre électorale n'est pas stabilisée à droite comme à gauche, ce qui entretient l'incertitude sur les futures orientations budgétaires et fiscales."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9180144"
+    },
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/production-industrielle-octobre-2026-aeronautique-automobile"
+    }
+   ],
+   "summary": "Selon l'Insee, la production de l'industrie manufacturière a progressé de 2,2 % en octobre, après +0,3 % en septembre. La hausse vient surtout des matériels de transport (+12,7 %), qui atteignent leur plus haut niveau depuis février 2020, alors que l'automobile recule de 0,8 %. L'ensemble de l'industrie gagne 1,7 %, mais la construction baisse encore de 0,8 %.",
+   "title": "Industrie : la production manufacturière bondit de 2,2 % en octobre",
+   "why": "Après un PIB en recul de 0,2 % au 3e trimestre, ce rebond est un premier signal pour le 4e trimestre ; il montre aussi l'intérêt de distinguer une hausse mensuelle d'une tendance sur trois mois."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/embauches-frugales-aux-etats-unis-avant-les-fetes-de-fin-d-annee-9957ac0fbf0ed46d134d478b1e1ae185"
+    },
+    {
+     "name": "La Presse",
+     "url": "https://www.lapresse.ca/affaires/economie/2026-12-04/etats-unis/les-chiffres-de-l-emploi-surprennent-en-novembre.php"
+    }
+   ],
+   "summary": "Le service statistique américain (BLS) a recensé 6 000 suppressions nettes d'emplois en novembre, alors que les économistes attendaient plus de 80 000 créations. Les chiffres de septembre et d'octobre ont été révisés en baisse de 78 000 postes au total. Le taux de chômage recule pourtant à 4,0 %, la population active ayant diminué de 178 000 personnes sur le mois.",
+   "title": "États-Unis : 6 000 emplois détruits en novembre, chômage à 4,0 %",
+   "why": "Ce rapport pèse sur la décision de la Réserve fédérale la semaine prochaine et illustre pourquoi emplois créés et taux de chômage peuvent évoluer en sens opposé."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Echos Plus (sondage Reuters)",
+     "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+    },
+    {
+     "name": "Morningstar",
+     "url": "https://global.morningstar.com/fr/economie/linflation-dans-la-zone-euro-ralentit-plus-que-prvu-la-hausse-des-taux-de-la-bce-reste-dactualit"
+    },
+    {
+     "name": "Business AM",
+     "url": "https://fr.businessam.be/christine-lagarde-presidente-de-la-bce-appelle-a-la-prudence-concernant-les-hausses-de-taux-dinteret"
+    }
+   ],
+   "summary": "La Banque centrale européenne tiendra sa dernière réunion de politique monétaire de l'année le 17 décembre, avec la publication de nouvelles projections. Les 71 économistes interrogés par Reuters anticipent un relèvement du taux de dépôt de 2,50 % à 2,75 %. Christine Lagarde a plaidé devant le Parlement européen pour des ajustements prudents, décidés réunion par réunion, face à une inflation tirée par l'énergie.",
+   "title": "BCE : une hausse du taux de dépôt à 2,75 % attendue le 17 décembre",
+   "why": "Le taux de dépôt influence le coût du crédit pour les entreprises et les ménages ainsi que la rémunération de l'épargne."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Sénat",
+     "url": "https://www.senat.fr/rap/l26-156-1/l26-156-1_mono.html"
+    }
+   ],
+   "summary": "Selon le rapport de la commission des finances du Sénat sur le budget 2027, le gouvernement prévoit un déficit public de 5,4 % du PIB en 2026 et de 5 % en 2027. Le déficit de l'État atteindrait 156,4 milliards d'euros en 2027, soit 19,2 milliards de plus qu'en 2026. La charge de la dette approcherait 91,2 milliards d'euros, près de 3 % du PIB.",
+   "title": "Finances publiques : un déficit visé à 5 % du PIB en 2027",
+   "why": "La charge d'intérêts de la dette devient l'un des premiers postes de dépense de l'État et réduit les marges de manœuvre budgétaires."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/fr/europe/20261205-france-va-diviser-nombre-visas-touristiques-accord%C3%A9s-russes"
+    },
+    {
+     "name": "Europe 1",
+     "url": "https://www.europe1.fr/societe/jean-noel-barrot-annonce-que-la-france-va-diviser-par-2-le-nombre-de-visas-touristiques-octroyes-aux-russes-1251830"
+    }
+   ],
+   "summary": "En visite à la frontière fermée entre l'Estonie et la Russie, le ministre des Affaires étrangères Jean-Noël Barrot a annoncé samedi que Paris délivrerait en 2027 deux fois moins de visas touristiques aux ressortissants russes qu'en 2025. Il a présenté la mesure comme une réponse aux provocations russes en Europe et annoncé un contrôle renforcé des déplacements des diplomates russes dans l'espace Schengen. Le pont de Narva est fermé depuis le 1er décembre pour au moins six mois.",
+   "title": "La France va diviser par deux les visas touristiques accordés aux Russes",
+   "why": "Cette décision s'ajoute au durcissement européen des visas pour les Russes et s'inscrit dans les tensions persistantes entre l'UE et Moscou."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/russie/direct-incendie-sur-un-site-nucleaire-russe-l-incident-a-fait-cinq-morts-selon-les-services-de-secours_8313933.html"
+    },
+    {
+     "name": "La Libre Belgique (AFP)",
+     "url": "https://www.lalibre.be/international/europe/guerre-ukraine-russie/2026/12/04/guerre-en-ukraine-attaque-de-kiev-contre-un-hotel-en-territoire-occupe-un-incident-sest-produit-sur-un-site-nucleaire-en-russie-6RBIHDF7SFD2RKJZ33XISC3F4M/"
+    }
+   ],
+   "summary": "Une explosion dans un atelier de fabrication de munitions a provoqué jeudi soir un incendie sur le site de Sarov, à 400 km à l'est de Moscou, faisant cinq morts parmi le personnel. Le groupe Rosatom affirme que les locaux contenant des matières fissiles n'ont pas été touchés et qu'il n'y a pas de menace pour la population. L'Ukraine a revendiqué des frappes dans la région, et l'Allemagne a demandé à Moscou une transparence complète.",
+   "title": "Russie : cinq morts dans un incendie sur le site nucléaire de Sarov",
+   "why": "Sarov est le principal centre de recherche nucléaire russe ; l'incident illustre l'extension du conflit au territoire russe."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
+    },
+    {
+     "name": "Option Finance",
+     "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-04-le-cac-40-stoppe-sa-serie-lia-questionne-encore.html"
+    }
+   ],
+   "summary": "Le CAC 40 a cédé 0,22 % vendredi à 8 347,40 points, après avoir touché en séance 8 402,94 points, un plus haut depuis trois mois. Sur la semaine, l'indice gagne 2,35 %, sa deuxième semaine de hausse d'affilée. Capgemini a mené les gains (+4,28 %), tandis que STMicroelectronics, Schneider Electric et Renault ont reculé.",
+   "title": "Bourse de Paris : le CAC 40 finit la semaine à 8 347 points",
+   "why": "La faible exposition du marché parisien aux géants de la tech l'a relativement protégé du recul des valeurs liées à l'IA."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/technology/ai/articles/openai-reportedly-falls-nearly-20-105843667.html"
+    },
+    {
+     "name": "Brief IA",
+     "url": "https://www.briefia.fr/article/openai-des-revenus-pres-de-20-sous-l-objectif-interne"
+    }
+   ],
+   "summary": "Selon le Wall Street Journal, les revenus annualisés d'OpenAI atteignaient environ 50 milliards de dollars fin novembre, quasiment stables depuis septembre et près de 20 % sous ses prévisions internes. L'accueil plus mitigé qu'attendu de son modèle GPT-6.2 et la concurrence sont mis en avant. L'information a fait reculer vendredi les valeurs liées à l'intelligence artificielle.",
+   "title": "OpenAI : des revenus près de 20 % sous l'objectif interne",
+   "why": "Le revenu « annualisé » est une projection et non un chiffre d'affaires comptable ; l'écart avec les prévisions interroge la valorisation du secteur avant une éventuelle introduction en Bourse."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Prix du baril",
+     "url": "https://prixdubaril.com/news-petrole/75277-le-petrole-diminue-les-craintes-d-un-surplus-reprennent-le-dessus.html"
+    },
+    {
+     "name": "Algérie 360 (cotations Reuters)",
+     "url": "https://www.algerie360.com/prix-petrole-brent-wti-stocks-eia/"
+    }
+   ],
+   "summary": "Le baril de Brent a terminé vendredi à 91,63 dollars, en baisse de 1,41 % sur la séance et de 3,99 % sur la semaine. La hausse des stocks et de la production aux États-Unis a ravivé les craintes d'un excédent d'offre, malgré les tensions persistantes autour du détroit d'Ormuz.",
+   "title": "Pétrole : le Brent recule de près de 4 % sur la semaine",
+   "why": "Le prix de l'énergie pèse directement sur l'inflation en zone euro et donc sur les décisions de la BCE."
+  }
+ ],
+ "lede": "Le Sénat a poursuivi samedi l'examen des crédits du budget 2027 tandis que la campagne présidentielle s'intensifie, Marine Le Pen excluant une nouvelle candidature en cas de défaite. Côté marchés, la semaine s'achève sur un emploi américain en recul, des doutes sur l'IA et une hausse des taux de la BCE attendue le 17 décembre.",
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "Jean-Noël Barrot a annoncé depuis l'Estonie une division par deux des visas touristiques délivrés aux Russes en 2027 par rapport à 2025.",
+   "options": [
+    "D'un quart",
+    "De moitié",
+    "D'un tiers",
+    "Des trois quarts"
+   ],
+   "q": "De combien la France va-t-elle réduire en 2027 le nombre de visas touristiques accordés aux Russes, par rapport à 2025 ?"
+  },
+  {
+   "answer": 2,
+   "explain": "La production manufacturière a progressé de 2,2 % sur un mois, portée par les matériels de transport ; +1,7 % concerne l'ensemble de l'industrie.",
+   "options": [
+    "+0,3 %",
+    "+1,7 %",
+    "+2,2 %",
+    "+0,8 %"
+   ],
+   "q": "Selon l'Insee, quelle a été l'évolution de la production manufacturière française en octobre 2026 ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Le BLS a recensé 6 000 destructions nettes ; 78 000 correspond à la révision cumulée de septembre et octobre.",
+   "options": [
+    "6 000 emplois",
+    "60 000 emplois",
+    "78 000 emplois",
+    "16 000 emplois"
+   ],
+   "q": "Combien d'emplois l'économie américaine a-t-elle détruits en novembre 2026 selon le BLS ?"
+  }
+ ]
+}
