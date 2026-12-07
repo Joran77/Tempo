@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-07",
+ "figures": [
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, estimation provisoire, après 3,4 % en octobre",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "Inflation harmonisée (IPCH) France, novembre",
+   "note": "Sur un an, après 3,7 % en octobre",
+   "source": "Insee",
+   "value": "3,2 %"
+  },
+  {
+   "label": "PIB France, 3e trimestre 2026",
+   "note": "Première estimation, après une stabilité au T2",
+   "source": "Banque de France / Insee",
+   "value": "−0,1 %"
+  },
+  {
+   "label": "CAC 40, clôture du 4 décembre",
+   "note": "−0,22 % sur la séance, mais nette hausse sur la semaine",
+   "source": "BFM Bourse",
+   "value": "8 347,40 pts"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Inchangé le 29 octobre ; prochaine décision le 17 décembre",
+   "source": "BCE via Boursorama / Reuters",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Pétrole Brent, lundi 7 décembre au matin",
+   "note": "Le baril, après un recul vendredi",
+   "source": "Boursorama",
+   "value": "≈ 92,9 $"
+  },
+  {
+   "label": "Euro / dollar, lundi 7 décembre au matin",
+   "note": "Cours de l'euro en dollars",
+   "source": "Boursorama",
+   "value": "1,0818 $"
+  },
+  {
+   "label": "Chômage aux États-Unis, novembre",
+   "note": "Après 4,1 % en octobre ; 6 000 emplois perdus",
+   "source": "BLS via France Épargne",
+   "value": "4,0 %"
+  }
+ ],
+ "generatedAt": "2026-12-07T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182"
+    },
+    {
+     "name": "Europe 1",
+     "url": "https://www.europe1.fr/politique/malgre-le-risque-de-censure-le-gouvernement-lecornu-pret-a-utiliser-le-493-pour-valider-le-budget-2027-1249976"
+    }
+   ],
+   "summary": "Le Conseil des ministres a délibéré le 2 décembre sur un possible recours à l'article 49.3 pour le budget de l'État et celui de la Sécurité sociale. Sébastien Lecornu veut des budgets adoptés avant la fin de l'année pour tenir un déficit de 5 % du PIB en 2027. Il négocie en priorité avec le PS et le RN, dont l'abstention éviterait une censure ; le Conseil d'État a aussi été saisi sur une éventuelle loi spéciale.",
+   "title": "Budget 2027 : le gouvernement se tient prêt à utiliser le 49.3",
+   "why": "Le 49.3 permet d'adopter un texte sans vote mais expose le gouvernement à une motion de censure : un cas concret de droit budgétaire et de procédure parlementaire, avec des effets directs sur les taux d'emprunt de l'État."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Journal du Net",
+     "url": "https://www.journaldunet.com/business/action-publique/1559729-sebastien-lecornu-promet-des-annonces-pour-les-lyceens-et-les-etudiants/"
+    },
+    {
+     "name": "CNews",
+     "url": "https://www.cnews.fr/france/2026-12-07/colere-des-lyceens-et-des-etudiants-sebastien-lecornu-promet-de-faire-des"
+    },
+    {
+     "name": "L'Express Éducation",
+     "url": "https://lexpress-education.com/actualites/sebastien-lecornu-annonces-lundi-7-decembre-etudiants/"
+    }
+   ],
+   "summary": "Le Premier ministre tient une conférence de presse ce lundi à 15 h 30 pour annoncer des mesures destinées aux lycéens et étudiants, mobilisés depuis septembre. Elles doivent être intégrées au budget 2027. Dans Le Figaro, il a évoqué les bourses des étudiants des classes moyennes et le nombre de places dans le supérieur ; fin octobre, le gouvernement avait déjà annoncé 15 000 places supplémentaires et le remplacement de Parcoursup.",
+   "title": "Lycéens et étudiants : Sébastien Lecornu présente de nouvelles mesures ce lundi",
+   "why": "Ces annonces peuvent toucher directement les bourses et l'accès au master, et pèsent sur l'équilibre du budget en cours de discussion."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-le-senat-adopte-des-credits-en-hausse-de-333-millions-deuros-pour-les-collectivites-territoriales-une-dynamique-trompeuse-alerte-le-rapporteur"
+    },
+    {
+     "name": "NosParlementaires",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    }
+   ],
+   "summary": "Après le rejet du texte par l'Assemblée le 4 novembre, le Sénat est reparti de la version du gouvernement. Il a adopté la partie recettes le 29 novembre par 194 voix contre 119 et examine les dépenses, avec un vote sur l'ensemble prévu le 9 décembre. Il a notamment voté 4,1 milliards d'euros de crédits pour les collectivités, en hausse de 333 millions. Le délai constitutionnel de 70 jours expire le 17 décembre.",
+   "title": "Le Sénat votera mercredi sur l'ensemble du budget 2027",
+   "why": "Comprendre la navette parlementaire (recettes puis dépenses, commission mixte paritaire, délais) est utile pour suivre les mesures fiscales qui s'appliqueront aux ménages et aux entreprises en 2027."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9161375"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/inflation/linflation-ralentit-a-2-9-pourcent-sur-un-an-en-novembre-selon-linsee-e3978588-ea2f-11f1-bb2d-c71dc7920c2a"
+    }
+   ],
+   "summary": "D'après l'Insee, les prix à la consommation augmenteraient de 2,9 % sur un an en novembre, après 3,4 % en octobre, et baisseraient de 0,7 % sur un mois. Le ralentissement vient surtout des produits pétroliers et des services d'hébergement et de transport. En données harmonisées, la hausse serait de 3,2 %. Les chiffres définitifs seront publiés le 11 décembre.",
+   "title": "Inflation : 2,9 % sur un an en novembre selon l'estimation provisoire",
+   "why": "L'inflation sert de base aux revalorisations (salaires, loyers, pensions) et pèse sur les décisions de la BCE ; l'Insee rappelle que l'indice provisoire ne doit pas servir aux indexations contractuelles."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-prevoit-une-hausse-des-taux-en-decembre-suivie-d-une-pause-121e3c4f2c4b9ac5ad3048349eaeba98"
+    },
+    {
+     "name": "Echos Plus",
+     "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+    }
+   ],
+   "summary": "La BCE a laissé ses taux inchangés le 29 octobre, avec un taux de dépôt à 2,50 % après deux hausses en 2026. Selon un sondage Reuters, les économistes interrogés anticipent un relèvement à 2,75 % lors de la réunion du 17 décembre, qui s'accompagnera de nouvelles projections. Une majorité d'entre eux prévoit ensuite une pause.",
+   "title": "BCE : une hausse du taux de dépôt à 2,75 % attendue le 17 décembre",
+   "why": "Le taux directeur se répercute sur le coût du crédit des entreprises, la valorisation des actifs et la rémunération de l'épargne : un indicateur central en finance d'entreprise."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Banque de France",
+     "url": "https://www.banque-france.fr/fr/publications-et-statistiques/publications/enquete-mensuelle-de-conjoncture-debut-novembre-2026"
+    },
+    {
+     "name": "Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/le-gouverneur-de-la-banque-de-france-anticipe-une-croissance-un-peu-plus-faible-en-2026-2fb4c24c06f9e1449ae38539b9becbd5"
+    }
+   ],
+   "summary": "Le PIB a reculé de 0,1 % au troisième trimestre selon la première estimation de l'Insee, alors que la Banque de France prévoyait une légère hausse. Son gouverneur, Emmanuel Moulin, a jugé optimiste la prévision de 0,4 % pour 2026, qui sera révisée mi-décembre. Il s'exprime ce lundi à 11 h lors d'un symposium du CEPR à Paris.",
+   "title": "Croissance : la Banque de France doit réviser sa prévision mi-décembre",
+   "why": "Les prévisions de croissance conditionnent les recettes fiscales attendues et donc la crédibilité de l'objectif de déficit."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "France Épargne",
+     "url": "https://www.france-epargne.fr/news/emploi-americain-6-000-postes-perdus-en-novembre-une-hausse-de-la-fed-reste-attendue"
+    },
+    {
+     "name": "Business Times",
+     "url": "https://business-times.fr/emploi-americain-novembre-2026-marche-du-travail/"
+    }
+   ],
+   "summary": "Selon le Bureau of Labor Statistics, l'économie américaine a perdu 6 000 emplois non agricoles en novembre, alors que les analystes attendaient une hausse. Le taux de chômage a reculé à 4,0 %, en lien avec une baisse de la population active. La Réserve fédérale, dont la fourchette cible est de 3,75 % à 4,00 %, annonce sa décision le 9 décembre.",
+   "title": "États-Unis : 6 000 emplois perdus en novembre avant la décision de la Fed",
+   "why": "Le marché du travail américain influence la politique de la Fed, le dollar et les marchés mondiaux, dont la Bourse de Paris."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "franceinfo (AFP)",
+     "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html"
+    },
+    {
+     "name": "Quartz (AFP)",
+     "url": "https://fr.qz.com/chef-armee-ukrainienne-front-stabilise-concessions-russie-negociations-120626"
+    }
+   ],
+   "summary": "Le commandant en chef ukrainien Mykhaïlo Drapaty a affirmé dimanche que le front était stabilisé et que Kiev n'avait plus de raison de faire des concessions à la Russie dans d'éventuelles négociations. Il indique que les pertes ukrainiennes ont baissé de 25 % en quatre mois. Selon les données citées par l'AFP, les forces russes n'ont gagné en moyenne que 10,5 km² par mois depuis mai.",
+   "title": "Ukraine : le chef de l'armée juge le front stabilisé",
+   "why": "L'évolution du conflit pèse sur les prix de l'énergie, les budgets de défense européens et le climat des affaires en Europe."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "AFP via Yahoo",
+     "url": "https://sg.news.yahoo.com/latest-news-bulletin-december-6th-170026498.html"
+    },
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/01/marine-le-pen-a-rome-rencontre-bilaterale-prevue-avec-meloni"
+    }
+   ],
+   "summary": "La candidate du RN à la présidentielle a rencontré dimanche Giorgia Meloni et Matteo Salvini, en marge d'Atreju, la convention du parti Fratelli d'Italia. Selon l'AFP, elle a appelé à une alliance entre la France, l'Italie et l'Espagne pour réformer l'Union européenne. Reuters avait indiqué qu'elle chercherait l'appui de Rome pour ralentir l'adoption du prochain budget pluriannuel de l'UE.",
+   "title": "Marine Le Pen reçue à Rome par Giorgia Meloni",
+   "why": "Le cadre financier pluriannuel fixe les dépenses de l'UE pour sept ans : les alliances entre États membres conditionnent les financements européens (agriculture, cohésion, défense)."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-vendredi-sans-relief-pour-le-cac-40-qui-s-adjuge-neanmoins-235-sur-l-ensemble-de-la-semaine-1175021.html"
+    },
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/bourse-cryptos/le-cac-40-touche-un-plus-haut-de-trois-mois-mais-cede-du-terrain-a-la-cloture-34176.html"
+    },
+    {
+     "name": "Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/resume-de-la-presse-actualites-economiques-britanniques-7-decembre-e9f475356053cffc1111cd7a2fcda25b"
+    }
+   ],
+   "summary": "Le CAC 40 a clôturé vendredi à 8 347,40 points (−0,22 %), après avoir touché en séance un plus haut de trois mois à 8 402,94 points. Les doutes sur la rentabilité de l'intelligence artificielle, liés à des informations sur les revenus d'OpenAI, et un rapport sur l'emploi américain décevant ont pesé. Capgemini a été la meilleure performance de l'indice (+4,28 %). Le Brent remonte vers 92 $ ce lundi matin.",
+   "title": "Bourse : le CAC 40 recule vendredi mais signe une 2e semaine de hausse",
+   "why": "La faible exposition des indices européens aux géants technologiques explique en partie leur meilleure résistance : un exemple de diversification sectorielle."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Le Club des juristes",
+     "url": "https://www.leclubdesjuristes.com/?p=18572"
+    },
+    {
+     "name": "Le Temps",
+     "url": "https://www.letemps.ch/monde/le-parquet-financier-demande-un-proces-pour-vincent-bollore-pour-corruption-au-togo"
+    }
+   ],
+   "summary": "Vincent Bolloré est jugé du 7 au 17 décembre devant le tribunal correctionnel de Paris dans l'affaire dite des ports africains. Il est poursuivi pour corruption d'agent public étranger au Togo et complicité d'abus de confiance, pour des faits de 2009 à 2011 liés à l'attribution des ports de Lomé et Conakry. Ses avocats contestent les faits ; l'information judiciaire avait été ouverte fin 2013.",
+   "title": "Ouverture du procès de Vincent Bolloré pour corruption d'agent public étranger",
+   "why": "Ce dossier illustre les enjeux de conformité anticorruption (loi Sapin 2) qui encadrent les entreprises françaises à l'international."
+  }
+ ],
+ "lede": "Semaine décisive pour les finances publiques : le Sénat vote mercredi sur le budget 2027 et le gouvernement se prépare à un éventuel 49.3, tandis que Sébastien Lecornu présente aujourd'hui des mesures pour les lycéens et étudiants. Côté monnaie, la Fed décide mercredi et la BCE le 17 décembre.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "L'inflation ralentit à 2,9 % après 3,4 % en octobre. Le chiffre de 3,2 % correspond à l'indice harmonisé (IPCH).",
+   "options": [
+    "3,4 %",
+    "3,2 %",
+    "2,9 %",
+    "2,4 %"
+   ],
+   "q": "Selon l'estimation provisoire de l'Insee, quelle est l'inflation sur un an en France en novembre 2026 ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Le vote sur l'ensemble est prévu mercredi 9 décembre ; le 17 décembre marque la fin du délai de 70 jours.",
+   "options": [
+    "Le 9 décembre",
+    "Le 11 décembre",
+    "Le 17 décembre",
+    "Le 4 décembre"
+   ],
+   "q": "Quel jour le Sénat doit-il voter sur l'ensemble du projet de budget 2027 ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Le taux de dépôt est de 2,50 % ; une hausse à 2,75 % est attendue. 2,65 % est le taux de refinancement.",
+   "options": [
+    "2,75 %",
+    "2,65 %",
+    "2,90 %",
+    "2,50 %"
+   ],
+   "q": "Quel est le niveau actuel du taux de dépôt de la BCE avant la réunion du 17 décembre ?"
+  }
+ ]
+}
