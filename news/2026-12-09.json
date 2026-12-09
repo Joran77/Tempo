@@ -1,0 +1,262 @@
+{
+ "date": "2026-12-09",
+ "figures": [
+  {
+   "label": "Déficit commercial, octobre 2026",
+   "note": "Contre 7,1 Md€ en septembre, surtout à cause de l'énergie",
+   "source": "Douanes",
+   "value": "7,7 Md€"
+  },
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, estimation provisoire",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "Inflation zone euro, novembre 2026",
+   "note": "Après 4,0 % en octobre, estimation rapide",
+   "source": "Eurostat",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Taux de chômage, 3e trimestre 2026",
+   "note": "Au sens du BIT",
+   "source": "Insee",
+   "value": "8,2 %"
+  },
+  {
+   "label": "Production manufacturière, octobre 2026",
+   "note": "Sur un mois",
+   "source": "Insee",
+   "value": "+2,2 %"
+  },
+  {
+   "label": "CAC 40, clôture du 8 décembre",
+   "note": "-0,43 %, troisième séance de baisse",
+   "source": "Boursorama",
+   "value": "8 310,46 pts"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Prochaine décision le 17 décembre",
+   "source": "BCE (via presse spécialisée)",
+   "value": "2,50 %"
+  }
+ ],
+ "generatedAt": "2026-12-09T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale"
+    }
+   ],
+   "summary": "Mardi 8 décembre, le Premier ministre a engagé la responsabilité de son gouvernement sur l'article liminaire et la première partie du projet de loi de financement de la Sécurité sociale pour 2027, revenu en nouvelle lecture à l'Assemblée. Le Parti socialiste d'un côté, La France insoumise, les écologistes et les communistes de l'autre ont chacun déposé une motion de censure, débattues vendredi. Le texte vise un déficit de la Sécurité sociale de 14 milliards d'euros, contre 21,8 milliards en 2026.",
+   "title": "Budget de la Sécu : premier 49.3 de Sébastien Lecornu, deux motions de censure déposées",
+   "why": "Une motion n'est adoptée qu'avec la majorité absolue, soit 289 voix si les 577 sièges sont pourvus. Jordan Bardella (RN) a laissé entendre que son groupe ne voterait pas la censure, tandis que des cadres du PS estiment que « le compte n'y est pas »."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Sud Radio (AFP)",
+     "url": "https://www.sudradio.fr/societe/budget-de-letat-le-senat-vote-sa-copie-en-attendant-un-nouveau-49-3"
+    },
+    {
+     "name": "NosParlementaires",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    }
+   ],
+   "summary": "Les sénateurs doivent se prononcer mercredi après-midi sur le projet de loi de finances, qu'ils ont modifié. L'Assemblée nationale l'avait rejeté en première lecture. Selon l'AFP, le gouvernement prévoit lui aussi de recourir au 49.3 sur ce texte, probablement dès vendredi à l'Assemblée. La date limite d'examen parlementaire est fixée au 17 décembre.",
+   "title": "Le Sénat vote aujourd'hui sur l'ensemble du budget de l'État pour 2027",
+   "why": "Le projet de loi de finances fixe les recettes et les dépenses de l'État : impôts, crédits des ministères et solde budgétaire. C'est la base de toute analyse des finances publiques."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Toute l'Europe",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/emmanuel-macron-annonce-la-construction-de-huit-nouveaux-reacteurs-nucleaires-epr2-en-france/"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/environnement/energie/nucleaire/face-a-la-crise-energetique-emmanuel-macron-veut-relancer-le-nucleaire-mais-attend-encore-le-feu-vert-europeen_8319483.html"
+    },
+    {
+     "name": "Next",
+     "url": "https://next.ink/272948/le-gouvernement-officialise-huit-nouveaux-reacteurs-nucleaires-epr2-et-quatre-sites/"
+    }
+   ],
+   "summary": "À l'issue d'un Conseil de politique nucléaire à l'Élysée, le président a officialisé la construction de huit réacteurs EPR2, en plus des six déjà programmés à Penly, Gravelines et au Bugey. Les nouvelles paires de réacteurs seront implantées sur quatre sites. Emmanuel Macron évoque des mises en service entre 2038 et 2050 ; le coût et le calendrier précis de cette seconde série ne sont pas encore connus. Jean-Luc Mélenchon a critiqué un programme selon lui sans financement.",
+   "title": "Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires",
+   "why": "Ce type de programme mobilise des dizaines de milliards d'euros d'investissement : un bon cas d'étude pour le financement de projets, les aides d'État et l'amortissement d'actifs de très longue durée."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/newsContent/707285"
+    },
+    {
+     "name": "Votre Leader (AFP)",
+     "url": "https://votreleader.com/2026/12/commerce-exterieur-le-deficit-francais-se-creuse-a-77-milliards-deuros-en-octobre/"
+    }
+   ],
+   "summary": "Selon les Douanes, le solde des échanges de biens s'est dégradé de 0,6 milliard d'euros en un mois. Les Douanes attribuent cette évolution presque entièrement à un effet prix sur l'énergie importée. Sur douze mois glissants, le déficit atteint 69 milliards d'euros. La Banque de France fait état d'un déficit des transactions courantes de 3,4 milliards d'euros en octobre.",
+   "title": "Le déficit commercial de la France se creuse à 7,7 milliards d'euros en octobre",
+   "why": "La balance commerciale mesure la compétitivité d'un pays et sa dépendance énergétique ; la distinction entre effet prix et effet volume est une notion clé d'analyse économique."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/inflation-americaine-la-fed-en-passe-de-serrer-encore-la-vis-8d2dd28795e83fa822bcb99b58586252"
+    }
+   ],
+   "summary": "La Réserve fédérale américaine conclut mercredi une réunion de deux jours ; sa décision est attendue à 20 h, heure de Paris. Les marchés anticipent une hausse de 0,25 point, qui porterait ses taux entre 4 % et 4,25 %. L'inflation américaine approche 4 % sur un an. Donald Trump s'est dit opposé à une hausse.",
+   "title": "La Fed rend ce soir une décision où une hausse d'un quart de point est attendue",
+   "why": "Les taux de la Fed influencent le dollar, le coût du crédit dans le monde et la valorisation des actions : c'est l'un des rendez-vous les plus suivis par les marchés."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "XTB",
+     "url": "https://www.xtb.com/fr/analyses-marches/inflation-zone-euro-novembre-2026"
+    },
+    {
+     "name": "Echos Plus (sondage Reuters)",
+     "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+    }
+   ],
+   "summary": "D'après l'estimation rapide d'Eurostat, la hausse des prix dans la zone euro est revenue à 3,7 % sur un an en novembre, après 4,0 % en octobre. L'énergie reste en hausse de 18,1 % sur un an et l'inflation sous-jacente s'établit à 2,4 %. La BCE se réunit les 16 et 17 décembre ; les économistes sondés par Reuters anticipent une hausse du taux de dépôt de 2,50 % à 2,75 %.",
+   "title": "Zone euro : inflation à 3,7 % en novembre avant la réunion de la BCE",
+   "why": "Le taux de dépôt de la BCE se répercute sur les taux des crédits et de l'épargne en France ; l'écart entre inflation globale et sous-jacente aide à comprendre ses décisions."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/accueil"
+    },
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/le-gouverneur-de-la-banque-de-france-voit-la-croissance-autour-de-0-3-en-2026-19b65d4d755e33cbad40fe59a52dc2b5"
+    }
+   ],
+   "summary": "L'Insee indique que la production manufacturière a nettement augmenté en octobre 2026. Les prochaines publications de l'institut incluent les résultats définitifs de l'inflation de novembre le 11 décembre et le climat des affaires de décembre le 17 décembre. La Banque de France prévoit une croissance autour de 0,3 % sur l'ensemble de 2026.",
+   "title": "Insee : la production manufacturière bondit de 2,2 % en octobre",
+   "why": "La production industrielle est un indicateur avancé de l'activité ; elle aide à anticiper la croissance du trimestre avant la publication du PIB."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261208-en-saxe-anhalt-l-extr%C3%AAme-droite-allemande-pour-la-premi%C3%A8re-fois-aux-portes-du-pouvoir"
+    },
+    {
+     "name": "Euronews (AP)",
+     "url": "https://www.euronews.com/2026/12/08/saxony-anhalt-parliament-votes-on-afds-siegmund-as-state-premier-amid-protests"
+    }
+   ],
+   "summary": "Ulrich Siegmund, de l'AfD, a été élu mardi ministre-président de la Saxe-Anhalt au deuxième tour de scrutin du Parlement régional. C'est la première fois depuis la fondation de la République fédérale qu'un membre de ce parti classé à l'extrême droite dirige un Land. L'AfD avait obtenu 43,8 % des voix aux élections régionales du 6 septembre. Le président allemand Frank-Walter Steinmeier l'a appelé à respecter la Constitution, et des manifestations ont eu lieu à Magdebourg.",
+   "title": "Allemagne : l'AfD prend la tête du Land de Saxe-Anhalt",
+   "why": "L'Allemagne est le premier partenaire commercial de la France ; son équilibre politique pèse sur les décisions européennes, y compris budgétaires."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Xinhua",
+     "url": "https://french.news.cn/20261208/f932cea7cab94fcdbd9f9bdaca418294/c.html"
+    },
+    {
+     "name": "La Presse (Tunisie)",
+     "url": "https://www.lapresse.tn/2026/12/08/russie-pas-de-pourparlers-avec-les-etats-unis-et-lukraine-dici-a-la-fin-de-lannee/"
+    }
+   ],
+   "summary": "Le porte-parole du Kremlin, Dmitri Peskov, a déclaré lundi qu'aucune nouvelle session de pourparlers entre la Russie, les États-Unis et l'Ukraine n'était prévue avant la fin de l'année, tout en jugeant trop tôt pour parler d'impasse. La dernière session s'était tenue les 10 et 11 novembre à Abou Dhabi. Elle avait abouti à un échange de prisonniers, sans avancée sur un cessez-le-feu.",
+   "title": "Ukraine : le Kremlin n'attend pas de nouvelles négociations d'ici à la fin de l'année",
+   "why": "L'évolution du conflit influence les prix de l'énergie, les sanctions européennes et les dépenses de défense des États."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/iran/un-petrolier-en-feu-au-sud-du-detroit-dormuz-apres-une-attaque-plusieurs-blesses-parmi-les-membres-de-lequipage-ec2d2402-f086-11f1-bc2f-c3f38f7e51a5"
+    },
+    {
+     "name": "Prix du baril",
+     "url": "https://prixdubaril.com/news-petrole/75286-brent-sous-90-dollars-malgre-quatre-petroliers-en-feu-a-ormuz.html"
+    }
+   ],
+   "summary": "Plusieurs pétroliers ont été touchés depuis le 4 décembre près du détroit d'Ormuz et au large de Fujairah, selon l'agence maritime britannique UKMTO. Les Gardiens de la révolution iraniens ont revendiqué des incendies de navires, un bilan non confirmé de façon indépendante. Le baril de Brent évoluait autour de 90 dollars mardi, en recul sur une semaine.",
+   "title": "Ormuz : nouvelles attaques de pétroliers, le Brent reste autour de 90 dollars",
+   "why": "Le prix du pétrole pèse directement sur la facture énergétique de la France, donc sur son déficit commercial et sur l'inflation."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-poursuit-sa-glissade-a-la-veille-de-la-fed-66d1ec0253d91695753354c50fc248ba"
+    },
+    {
+     "name": "Reuters (via Investing.com)",
+     "url": "https://www.investing.com/news/stock-market-news/stellantis-shares-fall-below-3-their-lowest-since-carmakers-inception-in-2021-5074369"
+    }
+   ],
+   "summary": "La Bourse de Paris a clôturé mardi à 8 310,46 points, troisième séance de baisse avant la décision de la Fed. L'action Stellantis a fini à 2,97 euros à Milan, en baisse de 5,6 % selon Reuters, son plus bas depuis la création du groupe en 2021, avec un recul d'environ 68 % depuis janvier. Moody's a abaissé sa perspective sur le constructeur à négative et plusieurs courtiers ont réduit leurs objectifs de cours. Capgemini a signé la meilleure performance du CAC 40.",
+   "title": "Le CAC 40 recule de 0,43 %, Stellantis passe sous les 3 euros",
+   "why": "Le cas Stellantis illustre le lien entre flux de trésorerie, notation de crédit et valorisation boursière, des notions centrales en finance d'entreprise."
+  }
+ ],
+ "lede": "Sébastien Lecornu a engagé la responsabilité du gouvernement par un 49.3 sur le budget de la Sécurité sociale ; deux motions de censure de gauche seront examinées vendredi. Côté marchés, la Réserve fédérale américaine rend ce soir une décision où une hausse de taux est largement attendue.",
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "La censure exige la majorité absolue des membres de l'Assemblée, soit 289 voix sur 577. Seuls les votes pour la motion sont comptés.",
+   "options": [
+    "288 voix",
+    "289 voix",
+    "290 voix",
+    "300 voix"
+   ],
+   "q": "Combien de voix faut-il pour adopter une motion de censure lorsque les 577 sièges de l'Assemblée sont pourvus ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Huit réacteurs EPR2 s'ajoutent aux six prévus à Penly, Gravelines et au Bugey, soit quatorze au total, répartis par paires sur sept sites.",
+   "options": [
+    "Quatre réacteurs",
+    "Six réacteurs",
+    "Dix réacteurs",
+    "Huit réacteurs"
+   ],
+   "q": "Combien de réacteurs EPR2 supplémentaires Emmanuel Macron a-t-il annoncés le 8 décembre, en plus des six déjà programmés ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Le déficit atteint 7,7 milliards d'euros, contre 7,1 milliards en septembre. La hausse s'explique surtout par le prix de l'énergie importée.",
+   "options": [
+    "7,7 milliards d'euros",
+    "6,9 milliards d'euros",
+    "8,4 milliards d'euros",
+    "7,1 milliards d'euros"
+   ],
+   "q": "À combien s'est établi le déficit commercial de la France en octobre 2026, selon les Douanes ?"
+  }
+ ]
+}
