@@ -1,0 +1,288 @@
+{
+ "date": "2026-12-10",
+ "figures": [
+  {
+   "label": "Taux directeur de la Fed (9 déc.)",
+   "note": "Hausse de 0,25 point, votée à l'unanimité",
+   "source": "ABC Bourse / AFP",
+   "value": "4-4,25 %"
+  },
+  {
+   "label": "CAC 40, clôture du 9 déc.",
+   "note": "+0,79 % sur la séance",
+   "source": "BFM Bourse / ABC Bourse",
+   "value": "8 375,78 pts"
+  },
+  {
+   "label": "Inflation zone euro, novembre 2026",
+   "note": "Estimation rapide, après 4,0 % en octobre",
+   "source": "Eurostat",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, résultat provisoire (définitif le 11 déc.)",
+   "source": "Insee",
+   "value": "+2,9 %"
+  },
+  {
+   "label": "PIB France, 3e trimestre 2026",
+   "note": "Variation sur un trimestre",
+   "source": "Insee",
+   "value": "-0,2 %"
+  },
+  {
+   "label": "Taux de chômage, 3e trimestre 2026",
+   "note": "France, au sens du BIT",
+   "source": "Insee",
+   "value": "8,2 %"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Prochaine décision le 17 décembre",
+   "source": "BCE / Reuters",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Baril de Brent, 9 déc.",
+   "note": "Environ 82 à 83 € le baril",
+   "source": "Prix du baril / courspetrole.com",
+   "value": "≈ 90 $"
+  }
+ ],
+ "generatedAt": "2026-12-10T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/budget-de-la-securite-sociale-sebastien-lecornu-recourt-au-49-3-et-s-expose-a-deux-motions-de-censure_8320752.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261208-france-premier-49-3-attendu-assemblee-nationale-sur-budget-securite-sociale"
+    },
+    {
+     "name": "Journal du Net",
+     "url": "https://www.journaldunet.com/business/action-publique/1560025-sebastien-lecornu-declenche-le-49-3-sur-le-budget-de-la-securite-sociale-2027/"
+    }
+   ],
+   "summary": "Mardi 8 décembre, le Premier ministre a engagé la responsabilité du gouvernement sur la première partie du projet de loi de financement de la Sécurité sociale pour 2027, en nouvelle lecture. Les socialistes d'un côté, LFI, les Écologistes et les communistes de l'autre ont déposé deux motions de censure, qui doivent être examinées vendredi 11 décembre. Selon Matignon, le texte vise un déficit de la Sécurité sociale de 14 milliards d'euros en 2027, après 21,8 milliards en 2026.",
+   "title": "Budget de la Sécu : Sébastien Lecornu engage un premier 49.3",
+   "why": "Le 49.3 permet d'adopter un texte sans vote, sauf si une motion de censure est adoptée. Le déficit de la Sécurité sociale pèse directement sur la dette publique et donc sur les taux d'emprunt de l'État."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Toute l'Europe",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/budget-de-la-securite-sociale-sebastien-lecornu-declenche-le-49-3-le-rn-en-arbitre-sur-les-deux-motions-de-censure-deposees-par-la-gauche/"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/comment-sebastien-lecornu-espere-echapper-a-la-censure-sur-le-budget-grace-a-la-mansuetude-du-rn_8318007.html"
+    }
+   ],
+   "summary": "Le sort des motions dépend largement du Rassemblement national : Jordan Bardella a indiqué que le RN voterait contre le budget sans arrêter sa position sur la censure, et Jean-Philippe Tanguy a évoqué une possible abstention pour éviter une nouvelle loi spéciale. La gauche estime de son côté que le passage en force n'est pas justifié. Si le gouvernement n'est pas renversé, plusieurs autres 49.3 seront nécessaires pour adopter les budgets de la Sécu et de l'État avant les vacances de Noël.",
+   "title": "Censure : le RN en position d'arbitre, une série de 49.3 attendue avant Noël",
+   "why": "Sans budget voté, l'État fonctionne sous « loi spéciale », ce qui limite les dépenses nouvelles et prolonge l'incertitude pour les entreprises et les marchés."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
+    },
+    {
+     "name": "Ouest-France (AFP)",
+     "url": "https://www.ouest-france.fr/monde/etats-unis/aux-etats-unis-la-fed-releve-ses-taux-dun-cran-pour-calmer-linflation-sourde-aux-pressions-de-donald-trump-a9f94af4-f403-11f1-af69-3079f260c458"
+    }
+   ],
+   "summary": "La Réserve fédérale américaine a relevé mercredi 9 décembre son taux directeur d'un quart de point, à l'unanimité des votants, pour contenir une inflation qu'elle juge toujours élevée. Ses projections prévoient au moins deux nouvelles hausses en 2027 et pas de baisse avant 2028. Donald Trump réclamait au contraire une forte baisse des taux.",
+   "title": "La Fed relève ses taux à 4-4,25 % et anticipe deux hausses en 2027",
+   "why": "Une hausse des taux américains renchérit le crédit dans le monde et pèse sur la valorisation des actions : c'est un bon exemple du lien entre politique monétaire, coût du capital et marchés."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Echos Plus (sondage Reuters)",
+     "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+    },
+    {
+     "name": "Actu-Économie",
+     "url": "https://www.actu-economie.com/2026/12/07/hausse-taux-bce-decembre-2026/"
+    }
+   ],
+   "summary": "La BCE rendra sa dernière décision de l'année le jeudi 17 décembre à 14 h 15. Les économistes interrogés par Reuters s'attendent tous à un relèvement du taux de dépôt de 2,50 % à 2,75 %, après les hausses de juin et de septembre. Le gouverneur de la Banque de France, Emmanuel Moulin, a jugé une nouvelle hausse probablement nécessaire, tout en rappelant que rien n'est décidé à l'avance.",
+   "title": "BCE : une hausse à 2,75 % largement attendue le 17 décembre",
+   "why": "Le taux de dépôt de la BCE influence le coût des crédits immobiliers et des prêts aux entreprises en France, ainsi que la rémunération de l'épargne."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Eurostat",
+     "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+    }
+   ],
+   "summary": "Selon l'estimation rapide d'Eurostat, l'inflation annuelle de la zone euro est passée de 4,0 % en octobre à 3,7 % en novembre. L'énergie reste la principale source de hausse des prix, même si son rythme a diminué. Les données complètes de novembre seront publiées le 17 décembre, le jour de la décision de la BCE.",
+   "title": "Zone euro : l'inflation ralentit à 3,7 % en novembre",
+   "why": "L'inflation reste presque deux fois supérieure à l'objectif de 2 % de la BCE, ce qui explique la perspective d'une nouvelle hausse des taux."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/2107840"
+    }
+   ],
+   "summary": "D'après le tableau de bord de la conjoncture de l'Insee, le PIB français a reculé de 0,2 % au troisième trimestre 2026 et le taux de chômage s'établit à 8,2 %. Les prix à la consommation progressent de 2,9 % sur un an en novembre, selon l'estimation provisoire. L'Insee publiera les résultats définitifs de l'inflation de novembre le 11 décembre.",
+   "title": "France : PIB en recul au 3e trimestre, chômage à 8,2 %",
+   "why": "Croissance, chômage et inflation sont les trois indicateurs de base de la conjoncture ; ils conditionnent les prévisions de recettes fiscales du budget en discussion."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse (Tradingsat)",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-avant-le-verdict-de-la-fed-sur-ses-taux-le-cac-40-a-repris-de-la-hauteur-1175309.html"
+    },
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/en/stocks-cryptocurrencies/aerospace-boosts-cac-40-at-close-safran-soars-nearly-4-34217.html"
+    },
+    {
+     "name": "Prix du baril",
+     "url": "https://prixdubaril.com/"
+    }
+   ],
+   "summary": "La Bourse de Paris a terminé mercredi à 8 375,78 points, en hausse de 0,79 %, avant l'annonce de la Fed. Safran a pris près de 4 % et Airbus environ 2,7 %, tandis que Carrefour a fini en queue d'indice. Le baril de Brent évoluait autour de 90 dollars, en léger repli sur fond de craintes d'excédent d'offre.",
+   "title": "Le CAC 40 gagne 0,79 %, porté par Safran et Airbus",
+   "why": "Les valeurs aéronautiques pèsent lourd dans le CAC 40 ; le prix du pétrole influence à la fois l'inflation et les coûts de nombreuses entreprises."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Nexans (communiqué)",
+     "url": "https://www.nexans.com/regulated-informations/nexans-to-acquire-viakable/"
+    },
+    {
+     "name": "Boursorama",
+     "url": "https://boursorama.com/bourse/actualites/nexans-plonge-le-marche-digere-mal-le-financement-de-l-acquisition-de-viakable-2c6a2fc2b43906e9ab9709b67f590f98"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-dans-le-vert-nexans-plonge_707374"
+    }
+   ],
+   "summary": "Le câblier français a signé un accord pour acquérir Viakable auprès du groupe Xignux pour 4,4 milliards de dollars, soit 4,1 milliards d'euros. L'opération sera financée par une augmentation de capital d'environ 2,1 milliards d'euros avec maintien du droit préférentiel de souscription et par environ 2 milliards d'émissions obligataires. Le titre a perdu 20,6 % mercredi, le marché s'inquiétant de la dilution et de la hausse de l'endettement.",
+   "title": "Nexans rachète le mexicain Viakable pour 4,1 Md€, l'action chute de 20 %",
+   "why": "Cas concret d'opération de croissance externe : multiple d'Ebitda, crédit-relais, augmentation de capital avec DPS et effet de dilution pour les actionnaires."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Reuters (via Euronext)",
+     "url": "https://live.euronext.com/en/financial-news/stellantis-shares-fall-below-eu3-their-lowest-carmakers-inception-2021"
+    },
+    {
+     "name": "iTransports",
+     "url": "https://www.itransports.fr/stellantis-action-sous-3-euros-moodys-perspective-negative-mirafiori-ce-que-ca-change-acheteur"
+    }
+   ],
+   "summary": "L'action Stellantis a clôturé mardi 8 décembre à 2,97 euros à Milan, en baisse de 5,6 %, son plus bas niveau depuis la fusion PSA-FCA de janvier 2021. La veille, Moody's avait abaissé la perspective de sa note Baa3 de stable à négative. Le titre a perdu environ 68 % depuis le début de l'année.",
+   "title": "Stellantis passe sous 3 euros, au plus bas depuis sa création",
+   "why": "Baa3 est le dernier cran de la catégorie « investment grade » : une dégradation supplémentaire renchérirait le coût de la dette du groupe."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/europe/20261208-en-saxe-anhalt-l-extr%C3%AAme-droite-allemande-pour-la-premi%C3%A8re-fois-aux-portes-du-pouvoir"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/international/nous-avons-ecrit-lhistoire-le-candidat-dextreme-droite-ulrich-siegmund-elu-a-la-tete-du-land-de-saxe-anhalt-en-allemagne"
+    },
+    {
+     "name": "Toute l'Europe",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/allemagne-le-candidat-du-parti-d-extreme-droite-afd-elu-ministre-president-du-land-de-saxe-anhalt-moment-historique/"
+    }
+   ],
+   "summary": "Ulrich Siegmund, candidat de l'AfD, a été élu mardi 8 décembre ministre-président de Saxe-Anhalt au second tour, avec 44 voix sur 83. Son groupe ne compte que 39 sièges : cinq élus d'autres partis ont donc voté pour lui à bulletin secret. C'est la première fois depuis 1945 qu'un parti d'extrême droite dirige un Land ; le président fédéral Frank-Walter Steinmeier lui a rappelé son devoir de fidélité à la Constitution.",
+   "title": "Allemagne : l'AfD prend la tête du Land de Saxe-Anhalt",
+   "why": "L'évolution politique de l'Allemagne, première économie de l'UE, influence les grandes décisions européennes, budgétaires comme commerciales."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/zelensky-recu-jeudi-a-l-elysee-49ae5fee7b786b056cc3e40744749dc0"
+    }
+   ],
+   "summary": "Emmanuel Macron reçoit le président ukrainien ce jeudi 10 décembre, pour sa première visite en France depuis juillet. Selon l'Élysée, les deux dirigeants évoqueront le renforcement des capacités de défense de l'Ukraine, la pression sur l'effort de guerre russe et une reprise des négociations dans un format incluant l'Ukraine et les Européens. Les garanties de sécurité seront aussi au programme.",
+   "title": "Volodymyr Zelensky reçu à l'Élysée ce jeudi",
+   "why": "Le conflit en Ukraine reste un facteur clé pour les prix de l'énergie et les dépenses de défense européennes."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/"
+    },
+    {
+     "name": "Wikipédia – Actualités du 9 décembre 2026 (sources Reuters/AFP)",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_9"
+    }
+   ],
+   "summary": "Les rebelles houthis du Yémen ont visé mercredi le Kingdom Centre, gratte-ciel emblématique de la capitale saoudienne, qui a été endommagé. Reuters fait état de 13 blessés. Cette frappe s'inscrit dans les tensions persistantes au Moyen-Orient, que les marchés pétroliers suivent de près.",
+   "title": "Les Houthis frappent une tour emblématique de Riyad",
+   "why": "L'instabilité au Moyen-Orient pèse sur l'offre de pétrole et donc sur les prix de l'énergie, l'un des moteurs de l'inflation en zone euro."
+  }
+ ],
+ "lede": "La Fed a relevé ses taux mercredi soir à 4-4,25 % et prévoit d'autres hausses en 2027, une semaine avant la décision de la BCE. En France, les deux motions de censure déposées par la gauche après le 49.3 sur le budget de la Sécurité sociale seront débattues vendredi.",
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "La Fed a relevé son taux d'un quart de point, de 3,75-4 % à 4-4,25 %, et prévoit au moins deux autres hausses en 2027.",
+   "options": [
+    "Entre 3,75 % et 4 %",
+    "Entre 4 % et 4,25 %",
+    "Entre 4,25 % et 4,5 %",
+    "Entre 3,5 % et 3,75 %"
+   ],
+   "q": "Dans quelle fourchette la Fed a-t-elle porté son taux directeur le 9 décembre ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Le 49.3 permet d'adopter un texte sans vote en engageant la responsabilité du gouvernement ; les députés peuvent répondre par une motion de censure.",
+   "options": [
+    "L'article 40",
+    "L'article 44.3",
+    "L'article 47.1",
+    "L'article 49.3"
+   ],
+   "q": "Quel article de la Constitution Sébastien Lecornu a-t-il utilisé pour le budget de la Sécu ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Nexans prévoit environ 2,1 Md€ d'augmentation de capital avec maintien du droit préférentiel de souscription et environ 2 Md€ d'obligations.",
+   "options": [
+    "Par une augmentation de capital avec DPS",
+    "Par un échange d'actions avec Xignux",
+    "Par la cession de sa branche haute tension",
+    "Par un prêt garanti par l'État français"
+   ],
+   "q": "Comment Nexans financera-t-il en partie le rachat de Viakable ?"
+  }
+ ]
+}
