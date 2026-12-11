@@ -1,0 +1,248 @@
+{
+ "date": "2026-12-11",
+ "figures": [
+  {
+   "label": "CAC 40, clôture du 10 décembre",
+   "note": "-1,37 % sur la séance",
+   "source": "Euronext / AFP",
+   "value": "8 260,81 pts"
+  },
+  {
+   "label": "Taux directeur de la Fed, depuis le 9 décembre",
+   "note": "Hausse de 0,25 point, votée à l'unanimité",
+   "source": "Réserve fédérale / ABC Bourse",
+   "value": "4,00 % à 4,25 %"
+  },
+  {
+   "label": "Inflation aux États-Unis, novembre 2026",
+   "note": "Sur un an ; -0,1 % sur un mois",
+   "source": "Département du Travail (BLS)",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Inflation en France, novembre 2026 (provisoire)",
+   "note": "Après 3,4 % en octobre ; chiffre définitif publié ce matin",
+   "source": "Insee",
+   "value": "2,9 %"
+  },
+  {
+   "label": "PIB de la France, 3e trimestre 2026",
+   "note": "Récession technique selon l'Insee",
+   "source": "Insee",
+   "value": "-0,2 %"
+  },
+  {
+   "label": "Déficit public attendu en 2026",
+   "note": "Objectif de 5 % en 2027",
+   "source": "Gouvernement / AFP",
+   "value": "5,4 % du PIB"
+  }
+ ],
+ "generatedAt": "2026-12-11T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-l-etat-f31d2d1fbd1fccde4afa360601389bd0"
+    },
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite"
+    }
+   ],
+   "summary": "L'Assemblée examine à partir de 9 h deux motions de censure déposées par la gauche après le 49.3 engagé mardi sur le budget de la Sécurité sociale pour 2027. L'une est portée par LFI, les écologistes et les communistes, l'autre par le PS. Le Rassemblement national a annoncé qu'il ne les voterait pas, après avoir obtenu l'indexation de toutes les pensions de retraite sur l'inflation. Leur rejet est donc attendu.",
+   "title": "Budget de la Sécu : deux motions de censure examinées ce vendredi",
+   "why": "La censure entraînerait la chute du gouvernement et le rejet du texte : c'est le mécanisme de l'article 49.3, un classique des cours de droit public et de finances publiques."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+    },
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-deputes-et"
+    }
+   ],
+   "summary": "Députés et sénateurs ne sont pas parvenus à un accord en commission mixte paritaire mercredi sur le projet de loi de finances pour 2027. Le texte revient ce vendredi en nouvelle lecture à l'Assemblée, où Sébastien Lecornu devrait de nouveau engager la responsabilité du gouvernement. Selon LCP, les motions de censure qui suivront seraient examinées lundi. Le gouvernement vise une adoption définitive des deux budgets autour du 18 décembre.",
+   "title": "Budget de l'État : nouvelle lecture et nouveau 49.3 attendus",
+   "why": "Sans loi de finances votée à temps, l'État doit recourir à une loi spéciale : un point clé pour comprendre la procédure budgétaire française."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/budget-lecornu-devrait-franchir-une-premiere-haie-mais-reste-menace-sur-le-budget-de-l-etat-f31d2d1fbd1fccde4afa360601389bd0"
+    },
+    {
+     "name": "Vie-publique.fr",
+     "url": "https://www.vie-publique.fr/loi/304797-budget-2027-projet-de-loi-de-finances-plf"
+    }
+   ],
+   "summary": "Pour compenser l'abandon de la désindexation des pensions, le gouvernement veut abaisser à 1 000 euros, contre 4 439 euros aujourd'hui, le plafond de l'abattement fiscal de 10 % des retraités. Le RN demande son maintien intégral et 43 députés LR ont écrit au Premier ministre pour qu'il y renonce. Sébastien Lecornu a annoncé un effort supplémentaire de 4 milliards d'euros, porté par une baisse des dépenses de l'État, pour ramener le déficit à 5 % du PIB en 2027, contre 5,4 % attendus en 2026.",
+   "title": "Fiscalité des retraités et effort de 4 milliards : les arbitrages du budget",
+   "why": "L'abattement de 10 % et l'arbitrage entre hausses d'impôts et baisses de dépenses sont au cœur des cours de fiscalité et de finances publiques."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
+    },
+    {
+     "name": "Desjardins",
+     "url": "https://www.desjardins.com/fr/epargne-placements/etudes-economiques/etats-unis-fed-9-decembre-2026.html"
+    }
+   ],
+   "summary": "La Réserve fédérale américaine a relevé mercredi son taux directeur de 0,25 point, à une fourchette de 4,00 % à 4,25 %, à l'unanimité. Ses projections médianes tablent sur 50 points de base de hausse supplémentaire en 2027, avant une baisse en 2028. La Fed relève aussi sa prévision de croissance américaine pour 2026 à 2,9 %. Donald Trump, qui réclamait une baisse des taux, a critiqué la décision.",
+   "title": "La Fed relève ses taux et prévoit deux hausses supplémentaires en 2027",
+   "why": "Le niveau des taux américains influence le coût du crédit, le dollar et la valorisation des actions dans le monde entier, y compris à Paris."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "ABC Bourse (Agefi-Dow Jones)",
+     "url": "https://www.abcbourse.com/marches/l-inflation-aux-etats-unis-s-etablit-a-3-7-sur-un-an-en-novembre-les-prix-bais_707448"
+    }
+   ],
+   "summary": "Les prix à la consommation américains ont augmenté de 3,7 % sur un an en novembre, mais reculé de 0,1 % sur un mois grâce à une baisse de 4,6 % des prix de l'énergie. Hors alimentation et énergie, la hausse atteint 2,9 % sur un an. Ces chiffres sont conformes aux attentes des économistes interrogés par le Wall Street Journal.",
+   "title": "États-Unis : l'inflation à 3,7 % sur un an en novembre",
+   "why": "L'écart entre inflation totale et inflation sous-jacente aide à comprendre pourquoi une banque centrale peut continuer à resserrer même quand les prix baissent sur un mois."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Allnews (Natixis IM)",
+     "url": "https://allnews.ch/node/162716"
+    },
+    {
+     "name": "Reuters via Easybourse",
+     "url": "https://www.easybourse.com/international/news/1540557/la-bce-prevoit-une-hausse-taux-en-decembre-suivie-dune-pause.html"
+    }
+   ],
+   "summary": "La Banque centrale européenne tient jeudi prochain sa dernière réunion de l'année. Selon les stratégistes de Natixis IM, le marché anticipe une hausse de 0,25 point de ses trois taux directeurs, qui serait la troisième de 2026 après le choc énergétique lié au conflit au Moyen-Orient. Ils jugent en revanche peu probable un nouveau resserrement au premier semestre 2027.",
+   "title": "BCE : une hausse de 25 points de base attendue le 17 décembre",
+   "why": "Les taux de la BCE déterminent le coût des emprunts des entreprises et des ménages en zone euro, et donc le coût du capital utilisé en contrôle de gestion."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://insee.fr/fr/statistiques/9161375"
+    },
+    {
+     "name": "AFP via CB News",
+     "url": "https://www.cbnews.fr/node/104758"
+    }
+   ],
+   "summary": "L'Insee publie à 8 h 45 les résultats définitifs de l'inflation de novembre. Son estimation provisoire donnait une hausse des prix de 2,9 % sur un an, après 3,4 % en octobre, grâce au reflux de l'énergie. Fin novembre, l'Institut avait aussi indiqué que le PIB avait reculé de 0,2 % au troisième trimestre, ce qui place la France en récession technique.",
+   "title": "Insee : chiffres définitifs de l'inflation de novembre ce matin",
+   "why": "Ce chiffre sert notamment au calcul du taux du Livret A et à l'indexation de nombreux contrats."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/israel-eisenkot-devient-premier-ministre-et-veut-tourner-la-page-netanyahu-34ef16a56e7098c7352c42b66488ccb5"
+    }
+   ],
+   "summary": "L'ancien chef d'état-major Gadi Eisenkot est devenu jeudi le 15e Premier ministre d'Israël, après avoir obtenu la confiance de la Knesset par 58 voix contre 50. Sa coalition minoritaire va de la gauche à la droite nationaliste et a bénéficié des voix du parti arabe Raam. Benjamin Netanyahu devient chef de l'opposition. Le nouveau Premier ministre annonce une commission d'enquête sur le 7-Octobre.",
+   "title": "Israël : Gadi Eisenkot succède à Benjamin Netanyahu",
+   "why": "Un changement de gouvernement en Israël peut modifier les équilibres au Moyen-Orient, avec des effets possibles sur les prix de l'énergie."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Reuters via The Star",
+     "url": "https://www.thestar.com.my/news/world/2026/12/10/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security-guarantees"
+    },
+    {
+     "name": "La Presse (Tunisie)",
+     "url": "https://www.lapresse.tn/2026/12/08/russie-pas-de-pourparlers-avec-les-etats-unis-et-lukraine-dici-a-la-fin-de-lannee/"
+    }
+   ],
+   "summary": "Des représentants ukrainiens, américains et européens ont discuté mercredi, lors d'une réunion virtuelle, de la suite des négociations avec la Russie, des garanties de sécurité et d'un plan de reconstruction, selon le chef de la délégation ukrainienne, Roustem Oumerov. Les émissaires américains travaillent aussi à finaliser un grand échange de prisonniers convenu en novembre à Abou Dhabi. Le Kremlin a indiqué lundi qu'aucune nouvelle session tripartite n'était prévue d'ici la fin de l'année.",
+   "title": "Ukraine : Kiev, Washington et les Européens préparent la suite des pourparlers",
+   "why": "L'issue du conflit pèse sur les prix de l'énergie, les budgets de défense européens et les sanctions qui touchent les entreprises."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-flanche-apres-la-fed-1b48a715dd81711bafc80253c427675e"
+    },
+    {
+     "name": "Stéphane Larue",
+     "url": "https://stephanelarue.com/fusion-tf1-m6-larcom-devra-trancher-pour-gulli-w9-6ter-et-paris-premiere/"
+    }
+   ],
+   "summary": "Bouygues, TF1 et RTL Group ont signé mercredi un protocole de négociations exclusives en vue du rachat de M6 par TF1, qui valorise M6 à 1,9 milliard d'euros. L'opération combinerait paiement en numéraire et échange d'actions ; Bouygues détiendrait environ 45 % du nouvel ensemble et RTL Group environ 15 %. La réalisation est envisagée en 2028, après examen par les autorités. Jeudi, TF1 a gagné 1,70 % et M6 a cédé 1,10 %.",
+   "title": "TF1 entre en négociations exclusives pour racheter M6",
+   "why": "Un cas concret de fusion-acquisition : valorisation, paiement mixte cash-titres et contrôle des concentrations."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/la-bourse-de-paris-flanche-apres-la-fed-1b48a715dd81711bafc80253c427675e"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-net-repli-apres-les-annonces-de-la-fed_707462"
+    }
+   ],
+   "summary": "Le CAC 40 a terminé jeudi à 8 260,81 points, en baisse de 1,37 %, pénalisé par le ton de la Fed et le repli des valeurs technologiques américaines. Capgemini a perdu 3,46 %. Ubisoft a bondi de 16,62 % après l'annonce d'un investissement de 448 millions d'euros de Tencent, et Saint-Gobain a annoncé la cession de ses activités de distribution en Scandinavie et dans les pays baltes, valorisées 728 millions d'euros.",
+   "title": "La Bourse de Paris recule de 1,37 % après la Fed",
+   "why": "Ces mouvements montrent comment une décision de politique monétaire se transmet immédiatement aux cours des actions."
+  }
+ ],
+ "lede": "Le gouvernement Lecornu affronte ce vendredi deux motions de censure sur le budget de la Sécurité sociale, avant un nouveau 49.3 sur le budget de l'État. Sur les marchés, la hausse des taux de la Fed a fait reculer le CAC 40 de 1,37 %, tandis qu'Israël a changé de Premier ministre.",
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "La Fed a relevé son taux de 0,25 point, à 4,00 %-4,25 %, et prévoit encore deux hausses en 2027.",
+   "options": [
+    "3,75 % à 4,00 %",
+    "4,00 % à 4,25 %",
+    "4,25 % à 4,50 %",
+    "3,50 % à 3,75 %"
+   ],
+   "q": "Dans quelle fourchette la Fed a-t-elle porté son taux directeur le 9 décembre ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Le protocole signé mercredi valorise M6 à 1,9 milliard d'euros, avec un paiement en numéraire et en actions.",
+   "options": [
+    "1,2 milliard d'euros",
+    "1,5 milliard d'euros",
+    "2,4 milliards d'euros",
+    "1,9 milliard d'euros"
+   ],
+   "q": "À combien le projet de rachat par TF1 valorise-t-il le groupe M6 ?"
+  },
+  {
+   "answer": 2,
+   "explain": "Eisenkot a obtenu 58 voix contre 50, grâce notamment aux huit députés du parti Raam ; sa coalition reste minoritaire.",
+   "options": [
+    "55 voix contre 49",
+    "61 voix contre 59",
+    "58 voix contre 50",
+    "64 voix contre 52"
+   ],
+   "q": "Par quel vote la Knesset a-t-elle accordé sa confiance à Gadi Eisenkot ?"
+  }
+ ]
+}
