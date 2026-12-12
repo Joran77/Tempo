@@ -1,0 +1,278 @@
+{
+ "date": "2026-12-12",
+ "figures": [
+  {
+   "label": "CAC 40, clôture du 11 décembre",
+   "note": "-0,37 % sur la séance, -1,40 % sur la semaine",
+   "source": "Reuters / Boursorama",
+   "value": "8 230,29 pts"
+  },
+  {
+   "label": "Brent, 11 décembre",
+   "note": "-5,5 % sur la journée, plus bas depuis août",
+   "source": "Reuters / Boursorama",
+   "value": "85,22 $"
+  },
+  {
+   "label": "Inflation IPCH France, novembre 2026",
+   "note": "Sur un an, résultat définitif (3,7 % en octobre)",
+   "source": "Insee",
+   "value": "3,1 %"
+  },
+  {
+   "label": "Taux directeur de la Fed",
+   "note": "Hausse de 0,25 point le 9 décembre",
+   "source": "Réserve fédérale (via Desjardins, ABC Bourse)",
+   "value": "4 % – 4,25 %"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Prochaine décision le 17 décembre",
+   "source": "BCE (via moncompteaterme.fr)",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Rendement de l'OAT à 10 ans, 11 décembre",
+   "note": "En baisse d'environ 5 points de base",
+   "source": "Reuters / Boursorama",
+   "value": "4,42 %"
+  },
+  {
+   "label": "Euro / dollar, 11 décembre",
+   "note": "+0,23 % face au dollar",
+   "source": "Reuters / Boursorama",
+   "value": "1,0786 $"
+  }
+ ],
+ "generatedAt": "2026-12-12T06:58:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-le-calendrier-final-des-dernieres-seances-au-parlement"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/budget-2027-le-rn-n-a-pas-censure-le-plfss-d-autres-49-3-attendus-a-l-assemblee_8325300.html"
+    }
+   ],
+   "summary": "Vendredi matin, l'Assemblée nationale a rejeté les deux motions de censure déposées par les socialistes et par LFI après le 49.3 utilisé sur le budget de la Sécurité sociale. Le Rassemblement national ne les a pas votées. Sébastien Lecornu a ensuite engagé à nouveau la responsabilité du gouvernement sur la partie recettes de ce texte.",
+   "title": "Budget de la Sécu : les deux motions de censure de la gauche rejetées",
+   "why": "Le PLFSS fixe le financement de la protection sociale (cotisations, CSG), qui pèse directement sur le coût du travail et donc sur la gestion de la paie en entreprise."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/budget-le-risque-de-censure-s-eloigne-lecornu-estime-que-la-crise-financiere-aussi-f31d2d1fbd1fccde4afa360601389bd0"
+    },
+    {
+     "name": "LégiFiscal",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4777-plf-2027-gouvernement-engage-responsabilite-partie-recettes-493.html"
+    }
+   ],
+   "summary": "Le Premier ministre a engagé un 49.3 sur la partie recettes du projet de loi de finances 2027, en repartant de la version du Sénat. Le texte abaisse à 1 000 euros le plafond de l'abattement fiscal de 10 % des retraités (4 439 euros aujourd'hui), en échange d'une indexation des pensions sur l'inflation ; un amendement doit éviter que des retraités non imposables le deviennent. Pour le RN, Jean-Philippe Tanguy estime qu'il n'y a pas de raison de censurer sous réserve de ces aménagements, tandis que LFI accuse le RN de soutenir le gouvernement et que le PS se dit prêt à censurer. Quatre motions de censure seront examinées lundi 14 décembre.",
+   "title": "Budget de l'État : nouveau 49.3 et compromis sur l'abattement des retraités",
+   "why": "L'abattement de 10 % est un mécanisme clé du calcul de l'impôt sur le revenu, à connaître en fiscalité ; le recours au 49.3 illustre aussi la procédure budgétaire de l'article 47 et le délai de 70 jours."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/aux-antilles-macron-fait-son-mea-culpa-et-annonce-de-nouvelles-mesures-cb6bd17cf2cb0e0da442d2f71423deec"
+    }
+   ],
+   "summary": "En Martinique, première étape d'une tournée aux Antilles, le chef de l'État a reconnu que les résultats n'étaient pas à la hauteur face aux crises locales (sargasses, eau en Guadeloupe). Il a annoncé une brigade nautique de la police aux frontières, des radars de détection au sud de la Guadeloupe et de nouveaux scanners dans les grands ports. Jean-Luc Mélenchon, candidat LFI à la présidentielle, est arrivé au même moment en Martinique pour sa propre campagne.",
+   "title": "Aux Antilles, Emmanuel Macron annonce des moyens contre le narcotrafic",
+   "why": "Les territoires ultramarins ont des régimes économiques et fiscaux spécifiques (octroi de mer, aides à l'investissement) qui reviennent souvent dans les cours de fiscalité."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/budget-le-risque-de-censure-s-eloigne-lecornu-estime-que-la-crise-financiere-aussi-f31d2d1fbd1fccde4afa360601389bd0"
+    },
+    {
+     "name": "francebudget.fr",
+     "url": "https://francebudget.fr/budget-2027"
+    }
+   ],
+   "summary": "Le gouvernement maintient sa cible d'un déficit public de 5 % du PIB en 2027, malgré une croissance deux fois plus faible que prévu. Le Premier ministre a annoncé un effort supplémentaire de 4 milliards d'euros. Parmi les pistes : 700 millions d'euros de plus via la surtaxe sur les bénéfices des grandes entreprises, une réduction de MaPrimeRénov' (1,1 milliard d'économies) et un élargissement de l'assiette des exonérations de cotisations sur les bas salaires.",
+   "title": "Finances publiques : l'objectif de 5 % de déficit maintenu, l'effort relevé",
+   "why": "La surtaxe d'impôt sur les sociétés et les allègements de charges patronales modifient directement le résultat et le coût salarial des entreprises."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-d5eb5770c766f932c53ab8e8095a9b76"
+    },
+    {
+     "name": "Insee",
+     "url": "https://insee.fr/fr/statistiques/9161375"
+    }
+   ],
+   "summary": "Selon les résultats définitifs publiés vendredi par l'Insee, l'inflation harmonisée (IPCH) s'établit à 3,1 % sur un an en novembre, contre une estimation provisoire de 3,2 % et 3,7 % en octobre. L'estimation provisoire de l'indice national (IPC) était de 2,9 %, grâce notamment au ralentissement des prix de l'énergie et des services.",
+   "title": "Inflation : l'IPCH confirmé à 3,1 % sur un an en novembre",
+   "why": "L'IPC sert à indexer de nombreux contrats et loyers ; l'IPCH est l'indicateur suivi par la BCE pour fixer ses taux."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-d5eb5770c766f932c53ab8e8095a9b76"
+    },
+    {
+     "name": "RFJ (avec AFP)",
+     "url": "https://www.rfj.ch/rfj/Actualite/economie/20261211-Le-petrole-reflue-avec-l-espoir-d-un-apaisement-au-Moyen-Orient.html"
+    }
+   ],
+   "summary": "Le Brent a terminé à 85,22 dollars et le WTI à 77,30 dollars vendredi. Les marchés ont réagi au changement de gouvernement en Israël et au vote au Congrès américain d'une résolution contre la guerre en Iran. Dans son rapport mensuel, l'Agence internationale de l'énergie estime que l'offre mondiale a reculé de 5 millions de barils par jour en 2026 et pourrait progresser de 5,6 millions en 2027.",
+   "title": "Pétrole : le Brent recule de 5,5 %, au plus bas depuis août",
+   "why": "Le prix du pétrole influence l'inflation, les coûts de transport et les marges de nombreux secteurs, de l'aérien à l'industrie."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Desjardins",
+     "url": "https://www.desjardins.com/fr/epargne-placements/etudes-economiques/etats-unis-fed-9-decembre-2026.html"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
+    },
+    {
+     "name": "actu-economie.com",
+     "url": "https://www.actu-economie.com/2026/12/07/hausse-taux-bce-decembre-2026/"
+    }
+   ],
+   "summary": "Mercredi, la Réserve fédérale américaine a relevé son taux directeur de 0,25 point, à l'unanimité, sa deuxième hausse de l'année, malgré les appels de Donald Trump à une baisse. La BCE, dont le taux de dépôt est à 2,50 %, rendra sa décision jeudi 17 décembre à 14 h 15. Le gouverneur de la Banque de France, Emmanuel Moulin, a jugé une nouvelle hausse probablement nécessaire, tout en rappelant que rien n'est décidé à l'avance.",
+   "title": "La Fed relève ses taux à 4 %-4,25 %, la BCE décide le 17 décembre",
+   "why": "Les taux directeurs déterminent le coût du crédit pour les entreprises et les ménages, et servent de base à l'actualisation dans les calculs financiers."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/israel/elections-legislatives-en-israel/gadi-eisenkot-investi-premier-ministre-en-israel_8324274.html"
+    },
+    {
+     "name": "RTS",
+     "url": "https://www.rts.ch/info/monde/2026/article/israel-gadi-eisenkot-investi-premier-ministre-par-la-knesset-29444565.html"
+    },
+    {
+     "name": "Atlasinfo",
+     "url": "https://atlasinfo.fr/gadi-eisenkot-gouverne-israel-avec-23-ministres-de-cinq-partis"
+    }
+   ],
+   "summary": "La Knesset a accordé jeudi sa confiance au gouvernement du centriste Gadi Eisenkot, par 58 voix contre 50. L'ancien chef d'état-major de 66 ans succède à Benjamin Netanyahu, dont le parti, le Likoud, passe dans l'opposition. Son gouvernement réunit cinq partis et compte dix femmes ministres.",
+   "title": "Israël : Gadi Eisenkot investi Premier ministre, fin de l'ère Netanyahu",
+   "why": "Ce changement politique est suivi de près par les marchés, car il pèse sur les perspectives du conflit avec l'Iran et donc sur les prix de l'énergie."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-donald-trump-annonce-avoir-obtenu-de-vladimir-poutine-un-cessez-le-feu-dans-les-prochaines-semaines-c060f42e-f587-11f1-a42a-9e0dd52ecb90"
+    },
+    {
+     "name": "Yahoo Actualités",
+     "url": "https://fr.news.yahoo.com/guerre-ukraine-donald-trump-dit-171625047.html"
+    }
+   ],
+   "summary": "Donald Trump a indiqué que Vladimir Poutine avait accepté deux cessez-le-feu en Ukraine, du 31 décembre au 2 janvier puis du 6 au 8 janvier, une trêve à Noël restant à l'étude. Il a aussi annoncé la finalisation d'un échange de 3 404 prisonniers, 1 702 de chaque côté. Le Kremlin a confirmé, et Volodymyr Zelensky a dit soutenir ces trêves en espérant une paix durable.",
+   "title": "Ukraine : Trump annonce deux trêves acceptées par Poutine pour les fêtes",
+   "why": "L'évolution de la guerre influence les prix de l'énergie et des matières premières agricoles en Europe, ainsi que les budgets de défense."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "AFP via Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/le-congres-americain-adopte-un-budget-et-evite-la-paralysie-de-l-etat-federal-avant-noel-f4f98246c3e204766c131e2be7f82cd0"
+    },
+    {
+     "name": "Demócrata",
+     "url": "https://www.democrata.es/fr/international/la-chambre-des-representants-des-etats-unis-remet-a-nouveau-en-question-la-guerre-de-trump-en-iran/"
+    }
+   ],
+   "summary": "Le Sénat américain a adopté vendredi, par 82 voix contre 14, une prolongation du budget fédéral jusqu'au 19 mars, évitant une paralysie de l'administration avant Noël. La veille, la Chambre des représentants avait voté par 213 voix contre 208 une résolution contre la guerre en Iran, avec l'appui de quatre républicains. Ce texte a une portée symbolique : il n'aurait pas force de loi et la Maison-Blanche s'y oppose.",
+   "title": "États-Unis : shutdown évité et résolution contre la guerre en Iran",
+   "why": "Un shutdown peut retarder la publication de statistiques et peser sur la croissance américaine, ce qui se répercute sur les marchés mondiaux."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Reuters via ThePrint",
+     "url": "https://theprint.in/world/eu-commission-president-von-der-leyen-says-she-will-not-seek-third-term/3123495/"
+    }
+   ],
+   "summary": "La présidente de la Commission européenne a déclaré jeudi à Bruxelles qu'elle ne chercherait pas de troisième mandat, souhaitant consacrer plus de temps à sa famille. Son mandat actuel court jusqu'en 2029 ; il ne s'agit donc pas d'une démission anticipée.",
+   "title": "Ursula von der Leyen ne briguera pas de troisième mandat",
+   "why": "La Commission propose les règles européennes qui s'imposent aux entreprises, notamment en matière de reporting extra-financier et de concurrence."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Reuters via Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-d5eb5770c766f932c53ab8e8095a9b76"
+    },
+    {
+     "name": "Zonebourse",
+     "url": "https://www.zonebourse.com/cours/indice/CAC-40-4941/"
+    }
+   ],
+   "summary": "Le CAC 40 a cédé 0,37 % à 8 230,29 points vendredi et 1,40 % sur la semaine, le Dax perdant 1,31 %. Les inquiétudes sur l'endettement lié aux centres de données pour l'intelligence artificielle ont pesé, après une mise en garde de Nvidia sur leurs difficultés de financement. TotalEnergies a signé la pire performance de l'indice parisien, pénalisé par la baisse du pétrole.",
+   "title": "Bourse : le CAC 40 recule, TotalEnergies chute de 4,5 %",
+   "why": "Ces mouvements montrent comment un choc sectoriel (IA, énergie) se transmet aux indices et aux valorisations des entreprises cotées."
+  }
+ ],
+ "lede": "Le gouvernement Lecornu a franchi un premier obstacle sur les budgets 2027 et engagé un nouveau 49.3 sur les recettes de l'État, avec un vote des motions de censure prévu lundi. Sur les marchés, le pétrole a reculé de plus de 5 % après l'investiture d'un nouveau gouvernement en Israël.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Le texte reprend la mesure du Sénat : un plafond abaissé à 1 000 euros, contre 4 439 euros aujourd'hui, avec un amendement pour protéger les retraités non imposables.",
+   "options": [
+    "2 000 euros",
+    "4 439 euros",
+    "1 000 euros",
+    "3 000 euros"
+   ],
+   "q": "Quel nouveau plafond le gouvernement retient-il pour l'abattement fiscal de 10 % des retraités ?"
+  },
+  {
+   "answer": 1,
+   "explain": "La Fed a relevé son taux de 0,25 point, à l'unanimité, pour le porter dans une fourchette de 4 % à 4,25 %.",
+   "options": [
+    "3,75 % à 4 %",
+    "4 % à 4,25 %",
+    "4,25 % à 4,50 %",
+    "3,50 % à 3,75 %"
+   ],
+   "q": "Dans quelle fourchette se situe le taux directeur de la Fed après sa décision du 9 décembre ?"
+  },
+  {
+   "answer": 3,
+   "explain": "L'Insee a publié un IPCH définitif de 3,1 % sur un an en novembre, après 3,7 % en octobre ; 2,9 % était l'estimation provisoire de l'IPC national.",
+   "options": [
+    "2,9 %",
+    "3,7 %",
+    "3,4 %",
+    "3,1 %"
+   ],
+   "q": "Quel est le taux d'inflation harmonisée (IPCH) définitif de la France en novembre 2026 ?"
+  }
+ ]
+}
