@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-13",
+ "figures": [
+  {
+   "label": "Inflation en France, novembre 2026",
+   "note": "Sur un an, chiffre définitif (2,9 % en provisoire, 3,4 % en octobre)",
+   "source": "Insee",
+   "value": "2,8 %"
+  },
+  {
+   "label": "CAC 40, clôture du 11 décembre",
+   "note": "−0,4 % sur la séance",
+   "source": "AOF / ABC Bourse",
+   "value": "8 230,29 pts"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Depuis le 16 septembre ; décision le 17 décembre",
+   "source": "BCE",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Taux directeur de la Fed",
+   "note": "Hausse de 0,25 point le 9 décembre",
+   "source": "Réserve fédérale",
+   "value": "4 % – 4,25 %"
+  },
+  {
+   "label": "Baril de Brent, 11 décembre",
+   "note": "Plus de 5 % de baisse, plus bas depuis août",
+   "source": "Agences / marchés",
+   "value": "≈ 85 $"
+  },
+  {
+   "label": "PLF 2027 au Sénat, 9 décembre",
+   "note": "Adoption en première lecture",
+   "source": "Sénat",
+   "value": "188 contre 123"
+  }
+ ],
+ "generatedAt": "2026-12-13T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html"
+    },
+    {
+     "name": "France 24",
+     "url": "https://www.france24.com/fr/france/20261211-budget-lecornu-devrait-%C3%A9chapper-aux-premi%C3%A8res-motions-de-censure-mais-reste-sous-pression"
+    },
+    {
+     "name": "Assemblée nationale",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+    }
+   ],
+   "summary": "Vendredi 11 décembre, Sébastien Lecornu a engagé la responsabilité du gouvernement sur la première partie du projet de loi de finances pour 2027, après un premier 49.3 le même jour sur le budget de la Sécurité sociale. Deux motions de censure de la gauche visant le budget de la Sécu ont été repoussées. LFI, les Écologistes et le PCF d'une part, le PS d'autre part, ont annoncé de nouvelles motions sur le budget de l'État. Le RN, qui dit avoir obtenu des « victoires » sur le texte, indique ne pas voir de raison de censurer à ce stade.",
+   "title": "Budget de l'État : Lecornu engage le 49.3 sur la partie recettes",
+   "why": "Le 49.3 permet l'adoption d'un texte sans vote, sauf si une motion de censure est votée : c'est un mécanisme clé de la procédure budgétaire à connaître pour les cours de finances publiques."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Sénat",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+    },
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/dossier/budget-2027"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/10/budget-2027-le-senat-adopte-le-projet-de-loi-de-finances-mais-le-bras-de-fer-politique-se-"
+    }
+   ],
+   "summary": "Le Sénat a adopté le projet de loi de finances le 9 décembre par 188 voix contre 123, avec environ 3,5 milliards d'euros d'économies supplémentaires par rapport aux objectifs initiaux du gouvernement. La commission mixte paritaire réunie le soir même n'a pas trouvé d'accord, d'où le retour du texte à l'Assemblée en nouvelle lecture. Le délai de 70 jours laissé au Parlement expire le 17 décembre, et le gouvernement vise une adoption définitive vers le 18 décembre.",
+   "title": "Budget 2027 : course contre la montre avant le 17 décembre",
+   "why": "Au-delà du délai constitutionnel, l'article 47 permet une mise en œuvre du budget par ordonnance : un cas pratique de droit budgétaire."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Economie Matin",
+     "url": "https://www.economiematin.fr/inflation-novembre-2026-prix-gaz-electricite-insee-definitif"
+    },
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9161375"
+    }
+   ],
+   "summary": "L'Insee a publié le 11 décembre ses résultats définitifs : les prix à la consommation ont progressé de 2,8 % sur un an en novembre, contre 2,9 % en estimation provisoire et 3,4 % en octobre. Sur un mois, ils reculent de 0,7 %. Le ralentissement vient surtout des produits pétroliers, alors que le gaz (+31,4 % sur un an) et l'électricité (+4,2 %) accélèrent.",
+   "title": "Inflation de novembre confirmée en recul, à 2,8 % sur un an",
+   "why": "L'inflation sert de base à de nombreuses indexations (loyers, salaires, Livret A) et pèse sur le pouvoir d'achat et les marges des entreprises."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Investing.com / Yahoo Finance",
+     "url": "https://fr.finance.yahoo.com/actualites/bce-hausse-taux-d%C3%A9cembre-probablement-201612006.html"
+    },
+    {
+     "name": "Actu-Économie",
+     "url": "https://www.actu-economie.com/2026/12/07/hausse-taux-bce-decembre-2026/"
+    }
+   ],
+   "summary": "La Banque centrale européenne rendra sa dernière décision de l'année le jeudi 17 décembre à 14 h 15. Son taux de dépôt est à 2,50 % depuis septembre, après deux hausses en 2026. Le gouverneur de la Banque de France, Emmanuel Moulin, a jugé une nouvelle hausse probablement nécessaire, tout en précisant que la décision dépendra des données disponibles.",
+   "title": "BCE : une hausse des taux évoquée avant la réunion du 17 décembre",
+   "why": "Une hausse des taux directeurs renchérit le crédit pour les entreprises et les ménages et modifie le coût du capital utilisé dans les calculs d'investissement."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Ouest-France (avec AFP)",
+     "url": "https://www.ouest-france.fr/monde/etats-unis/aux-etats-unis-la-fed-releve-ses-taux-dun-cran-pour-calmer-linflation-sourde-aux-pressions-de-donald-trump-a9f94af4-f403-11f1-af69-3079f260c458"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
+    }
+   ],
+   "summary": "La Réserve fédérale américaine a relevé le 9 décembre la fourchette de ses taux directeurs de 0,25 point, à l'unanimité de ses 12 votants. C'est sa deuxième hausse de 2026, après celle de septembre. Ses projections médianes tablent sur un taux d'environ 4,6 % fin 2027, ce qui implique de nouvelles hausses, malgré les appels de Donald Trump à baisser les taux.",
+   "title": "La Fed relève ses taux à 4 % – 4,25 %",
+   "why": "La politique de la Fed influence le dollar, les taux mondiaux et les marchés actions, y compris le CAC 40."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-economie-de-nouveau-victime-d-une-cyberattaque-cette-fois-a-la-direction-generale-du-tresor_8326923.html"
+    },
+    {
+     "name": "Le JDD",
+     "url": "https://www.lejdd.fr/Societe/apres-le-fisc-la-direction-generale-du-tresor-a-son-tour-victime-dune-cyberattaque-191172"
+    }
+   ],
+   "summary": "Bercy a annoncé samedi qu'un attaquant a exploité, dans la nuit du 9 au 10 décembre, une faille critique récente liée à un logiciel Microsoft pour accéder au système informatique de la direction générale du Trésor. Plusieurs services ont été mis hors ligne par précaution le temps des investigations. L'incident survient alors que la Cnil a mis en demeure la DGFiP après des vols de données survenus cet été.",
+   "title": "Cyberattaque contre la direction générale du Trésor",
+   "why": "La DG Trésor prépare la politique économique et financière de l'État ; l'affaire illustre l'enjeu de la cybersécurité pour les systèmes d'information financiers."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://www.france24.com/fr/info-en-continu/20261212-ukraine-25-morts-dans-des-frappes-russes-tr%C3%AAves-de-no%C3%ABl-en-discussion"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-frappes-meurtrieres-a-zaporijjia-attentat-a-kiev-deux-courtes-treves-annoncees-le-point-sur-la-nuit-0cc4241a-f5ee-11f1-b219-3f5f3696a494"
+    }
+   ],
+   "summary": "Selon l'AFP, au moins 25 civils ont été tués vendredi dans deux frappes russes contre des bus à Zaporijjia, et quatre militaires, dont un général, sont morts dans un attentat à la voiture piégée à Kiev. Le parquet ukrainien a ouvert une enquête pour attaque terroriste. Donald Trump a affirmé que Vladimir Poutine avait accepté deux courtes trêves pour les fêtes ; Volodymyr Zelensky soutient le principe, à des dates à négocier.",
+   "title": "Ukraine : au moins 25 civils tués, trêves de fin d'année en discussion",
+   "why": "L'évolution du conflit pèse sur les prix de l'énergie, les budgets de défense européens et l'incertitude économique en Europe."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "The Times of Israel",
+     "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+    },
+    {
+     "name": "Bloomberg",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote"
+    }
+   ],
+   "summary": "La Knesset a approuvé le 10 décembre, par 58 voix contre 50, un gouvernement minoritaire dirigé par l'ancien chef d'état-major Gadi Eisenkot, qui devient le 15e Premier ministre d'Israël. Ce vote met fin au mandat de Benyamin Netanyahou, qui a promis de faire tomber la nouvelle coalition rapidement. Gadi Eisenkot a dit vouloir réduire les divisions dans le pays.",
+   "title": "Israël : Gadi Eisenkot remplace Benyamin Netanyahou",
+   "why": "Les marchés ont interprété ce changement comme un recul du risque d'escalade avec l'Iran, ce qui a fait baisser le prix du pétrole."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Reuters / US News",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-10/us-house-backs-resolution-seeking-to-end-iran-war"
+    },
+    {
+     "name": "CBS News",
+     "url": "https://cbsnews.com/news/house-war-powers-iran-resolution-vote"
+    }
+   ],
+   "summary": "La Chambre des représentants a adopté le 10 décembre, par 213 voix contre 208, une résolution demandant au président de retirer les forces américaines des hostilités contre l'Iran sans autorisation du Congrès. Quatre républicains ont voté avec les démocrates. La Maison-Blanche s'y oppose, estimant qu'elle porterait atteinte à l'autorité du président ; c'est le quatrième vote de ce type à la Chambre.",
+   "title": "États-Unis : la Chambre vote une résolution pour mettre fin à la guerre en Iran",
+   "why": "Le conflit avec l'Iran perturbe le détroit d'Ormuz et explique une large part de la hausse des prix de l'énergie en 2026."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "ABC Bourse (AOF)",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-termine-a-nouveau-en-repli-vendredi-et-perd-1-6-sur_707529"
+    },
+    {
+     "name": "Moneyvox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111693/sale-fin-de-semaine-pour-le-cac-40-le-journal-de-la-bourse-du-vendredi-11-decembre-2026"
+    }
+   ],
+   "summary": "La Bourse de Paris a reculé de 0,4 % vendredi, à 8 230,29 points, après une forte baisse jeudi dans le sillage de Wall Street. Les investisseurs s'inquiètent du ton ferme de la Fed et de la valorisation des valeurs liées à l'intelligence artificielle. Les valeurs pétrolières ont pesé avec la chute du brut.",
+   "title": "Le CAC 40 termine la semaine en baisse, à 8 230 points",
+   "why": "Comprendre comment les décisions des banques centrales se transmettent aux cours boursiers est utile en finance de marché et en évaluation d'entreprise."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Idéal Investisseur",
+     "url": "https://www.ideal-investisseur.fr/eco-politique/le-petrole-plonge-de-plus-de-5-les-marches-anticipent-un-apaisement-du-conflit-avec-liran-34236.html"
+    },
+    {
+     "name": "L'EnerGeek",
+     "url": "https://lenergeek.com/2026/12/11/petrole-baisse-prix-stocks-mondiaux-aie-2027/"
+    }
+   ],
+   "summary": "Le baril de Brent a perdu plus de 5 % vendredi, à un plus bas depuis août, après le changement de gouvernement en Israël et le vote du Congrès américain sur l'Iran. L'Agence internationale de l'énergie a pourtant revu en baisse sa prévision d'offre pour 2027, les flux dans le détroit d'Ormuz restant perturbés.",
+   "title": "Pétrole : le Brent chute de plus de 5 %, autour de 85 dollars",
+   "why": "Le prix du pétrole agit sur l'inflation, les coûts de transport et les résultats des groupes énergétiques comme TotalEnergies."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/transports/air-france/les-pilotes-dair-france-levent-leur-preavis-de-greve-de-noel-celui-des-aeroports-de-paris-maintenu-d3452734-f65b-11f1-a42a-9e0dd52ecb90"
+    },
+    {
+     "name": "CNews",
+     "url": "https://www.cnews.fr/france/2026-12-12/les-pilotes-dair-france-levent-leur-preavis-de-greve-de-noel-1971278"
+    }
+   ],
+   "summary": "Le SNPL et le Spaf ont retiré samedi leur préavis de grève prévu du 17 au 26 décembre. Ils ont obtenu l'adoption par l'Assemblée d'un amendement maintenant le régime fiscal antérieur des indemnités de fin de carrière, que le projet de budget prévoyait d'imposer. Le préavis déposé par la CGT et FO chez Aéroports de Paris du 17 au 20 décembre reste maintenu.",
+   "title": "Air France : les pilotes lèvent leur préavis de grève de Noël",
+   "why": "Exemple concret de l'effet d'une mesure fiscale sur le dialogue social et l'activité d'une grande entreprise."
+  }
+ ],
+ "lede": "Le gouvernement Lecornu a de nouveau recouru au 49.3 sur les recettes du budget de l'État, le RN écartant pour l'instant la censure. Côté économie, l'inflation de novembre est confirmée en recul à 2,8 %, tandis que la BCE se prononce jeudi et que le pétrole a reculé sur des espoirs de désescalade au Moyen-Orient.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Le chiffre définitif est de 2,8 % sur un an, contre 2,9 % en estimation provisoire et 3,4 % en octobre.",
+   "options": [
+    "2,9 %",
+    "3,4 %",
+    "2,8 %",
+    "3,2 %"
+   ],
+   "q": "Quel est le taux d'inflation définitif publié par l'Insee pour novembre 2026 en France ?"
+  },
+  {
+   "answer": 1,
+   "explain": "La Fed a relevé sa fourchette de 0,25 point, à 4 % – 4,25 %, sa deuxième hausse de l'année.",
+   "options": [
+    "3,75 % – 4 %",
+    "4 % – 4,25 %",
+    "4,25 % – 4,5 %",
+    "3,5 % – 3,75 %"
+   ],
+   "q": "À quel niveau la Fed a-t-elle porté ses taux directeurs le 9 décembre 2026 ?"
+  },
+  {
+   "answer": 3,
+   "explain": "L'article 49, alinéa 3, permet d'adopter un texte sans vote, sauf si une motion de censure est votée.",
+   "options": [
+    "Article 47-1",
+    "Article 44.3",
+    "Article 40",
+    "Article 49.3"
+   ],
+   "q": "Quel article de la Constitution Sébastien Lecornu a-t-il utilisé sur le budget de l'État ?"
+  }
+ ]
+}
