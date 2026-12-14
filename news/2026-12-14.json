@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-14",
+ "figures": [
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, après 3,4 % en octobre",
+   "source": "Insee",
+   "value": "2,8 %"
+  },
+  {
+   "label": "Inflation sous-jacente, novembre 2026",
+   "note": "Après 1,7 % en octobre",
+   "source": "Insee",
+   "value": "1,5 %"
+  },
+  {
+   "label": "Prévision de croissance 2026 (Bercy)",
+   "note": "Contre 0,5 % auparavant ; 0,5 % visé en 2027",
+   "source": "Ministère de l'Économie",
+   "value": "0,2 %"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Depuis le 16 septembre ; décision le 17 décembre",
+   "source": "Banque de France (Webstat)",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Taux directeur de la Fed",
+   "note": "Relevé de 0,25 point le 9 décembre",
+   "source": "Réserve fédérale (AFP)",
+   "value": "4 % – 4,25 %"
+  },
+  {
+   "label": "CAC 40, clôture du 11 décembre",
+   "note": "-0,37 % sur la séance, -1,40 % sur la semaine",
+   "source": "Euronext / Zonebourse",
+   "value": "8 230,29 pts"
+  },
+  {
+   "label": "Baril de Brent, 11 décembre",
+   "note": "Environ -6 % sur la séance, plus bas depuis août",
+   "source": "Trading Economics",
+   "value": "≈ 85 $"
+  }
+ ],
+ "generatedAt": "2026-12-14T06:45:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "La Libre (AFP)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/budget-quatre-motions-de-censure-pour-le-prix-dune-lecornu-attendu-sur-les-depenses-SDYE4GL4UJDLDAW3N6QBXEZ5NE/"
+    },
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/budget/quel-est-le-calendrier-budgetaire-avec-de-nouvelles-motions-de-censure-debattues-la-semaine-prochaine_8324955.html"
+    }
+   ],
+   "summary": "À partir de 9 heures, les députés examinent deux motions de censure de la gauche déposées après le recours au 49.3 sur les recettes du budget de la Sécurité sociale, puis deux autres à la mi-journée visant le 49.3 sur les recettes du budget de l'État. La première est portée par les écologistes avec les insoumis et les communistes, la seconde par les socialistes. Vendredi, deux premières motions avaient été rejetées. Si elles échouent à nouveau, Sébastien Lecornu devrait engager encore le 49.3 sur les volets « dépenses ».",
+   "title": "Budgets 2027 : quatre motions de censure examinées ce lundi à l'Assemblée",
+   "why": "Le rejet d'une motion vaut adoption de la partie concernée : c'est le mécanisme de l'article 49.3, au cœur du vote du budget de l'État et de la Sécu, qui conditionne les règles fiscales et sociales de 2027."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/budget-2027-pas-daccord-entre-deputes-et-senateurs-un-nouveau-49-3-se-profile-a-lassemblee"
+    },
+    {
+     "name": "Assemblée nationale",
+     "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+    }
+   ],
+   "summary": "Le Sénat a adopté le projet de loi de finances pour 2027 le 9 décembre par 188 voix contre 123. La commission mixte paritaire réunie le soir même n'a pas trouvé d'accord, renvoyant le texte en nouvelle lecture à l'Assemblée. Le gouvernement vise toujours un déficit public de 5 % du PIB en 2027 et a annoncé chercher des économies supplémentaires. Le délai constitutionnel de 70 jours expire le 17 décembre à minuit.",
+   "title": "Budget de l'État : échec de la CMP, le Parlement a jusqu'au 17 décembre",
+   "why": "Ce calendrier illustre la procédure budgétaire (navette, CMP, nouvelle lecture, lecture définitive) qu'un futur contrôleur de gestion retrouve à petite échelle dans le cycle budgétaire d'une entreprise."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Blick (AFP)",
+     "url": "https://www.blick.ch/fr/monde/france/france-les-ecologistes-se-rallient-a-jean-luc-melenchon-pour-la-presidentielle/esxcjpt"
+    }
+   ],
+   "summary": "Les adhérents des Écologistes ont approuvé dimanche à 67 % un accord de coalition avec La France insoumise pour la présidentielle et les législatives. Leur candidate Marine Tondelier retire en conséquence sa candidature. Selon elle, l'accord ne remet pas en cause les positions écologistes sur l'Europe et l'Ukraine ; des opposants à l'alliance ont manifesté lors de l'annonce.",
+   "title": "Présidentielle 2027 : Marine Tondelier se retire au profit de Jean-Luc Mélenchon",
+   "why": "Ce ralliement modifie l'offre électorale à gauche à quelques mois du scrutin, un paramètre suivi de près par les marchés et les entreprises pour anticiper les orientations budgétaires et fiscales."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/9189458"
+    },
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/france-l-inflation-a-ralenti-a-2-8-sur-un-an-en-novembre-selon-l-insee-2276d5c293208bb7f4773d59387efd62"
+    }
+   ],
+   "summary": "Selon les résultats définitifs de l'Insee publiés le 11 décembre, les prix à la consommation ont augmenté de 2,8 % sur un an en novembre, après 3,4 % en octobre ; l'estimation provisoire de 2,9 % est révisée en baisse. Sur un mois, les prix reculent de 0,7 %. Le reflux vient surtout des produits pétroliers, la libération des stocks stratégiques ayant contribué à la baisse du gazole. L'inflation sous-jacente descend à 1,5 %.",
+   "title": "L'inflation française ralentit à 2,8 % sur un an en novembre",
+   "why": "L'inflation sert de référence pour indexer salaires, loyers et pensions, et pour le calcul du taux du Livret A : savoir lire un glissement annuel et une révision de l'Insee est indispensable en gestion."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://publicsenat.fr/actualites/economie/le-ministre-de-leconomie-annonce-une-prevision-de-croissance-en-baisse-a-02-en-2026-et-05-en-2027"
+    },
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/croissance-france-2026-2027-previsions-bercy"
+    }
+   ],
+   "summary": "Le ministre de l'Économie Roland Lescure a annoncé le 9 décembre une croissance attendue de 0,2 % en 2026 et de 0,5 % en 2027, contre 0,5 % et 1 % auparavant. L'Insee a mesuré un recul du PIB de 0,2 % au troisième trimestre. Le gouvernement maintient malgré tout son objectif de déficit à 5 % du PIB en 2027.",
+   "title": "Bercy abaisse sa prévision de croissance à 0,2 % pour 2026",
+   "why": "Une croissance plus faible réduit les recettes fiscales et complique le respect de l'objectif de déficit : c'est le lien direct entre hypothèse macroéconomique et construction budgétaire."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Banque de France (Webstat)",
+     "url": "https://webstat.banque-france.fr/fr/themes/taux-et-cours/taux-directeurs/"
+    },
+    {
+     "name": "Echos Plus (sondage Reuters)",
+     "url": "https://echosplus.com/2026/11/13/la-bce-devrait-relever-son-taux-de-depot-a-275-en-decembre-selon-un-sondage-reuters/"
+    }
+   ],
+   "summary": "La Banque centrale européenne rendra sa dernière décision de l'année le 17 décembre à 14 h 15. Son taux de dépôt est de 2,50 % depuis le 16 septembre, le refinancement à 2,65 % et le prêt marginal à 2,90 %. Selon un sondage Reuters, les économistes attendent un relèvement du taux de dépôt à 2,75 %, qui serait la troisième hausse de 2026.",
+   "title": "La BCE se prononce jeudi, une hausse de 0,25 point largement anticipée",
+   "why": "Les taux directeurs se répercutent sur le coût du crédit des entreprises et des ménages, sur le coût moyen pondéré du capital et sur la valorisation des actifs."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Ouest-France (AFP)",
+     "url": "https://www.ouest-france.fr/monde/etats-unis/aux-etats-unis-la-fed-releve-ses-taux-dun-cran-pour-calmer-linflation-sourde-aux-pressions-de-donald-trump-a9f94af4-f403-11f1-af69-3079f260c458"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/la-fed-releve-ses-taux-de-25-points-de-base-et-prevoit-deux-nouvelles-hausses-en_707396"
+    }
+   ],
+   "summary": "La Réserve fédérale américaine a relevé le 9 décembre son taux directeur d'un quart de point, à l'unanimité des douze votants. Ses projections médianes situent le taux à 4,6 % fin 2027, soit deux hausses supplémentaires. Donald Trump réclamait au contraire une baisse ; le président de la Fed, Kevin Warsh, a jugé l'inflation trop élevée.",
+   "title": "La Fed relève ses taux à 4 %-4,25 % et prévoit deux hausses en 2027",
+   "why": "La politique de la Fed influence le dollar, les marchés mondiaux et le coût de financement des entreprises exposées aux États-Unis."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/monde/israel/beaucoup-ont-decouvert-le-personnage-comment-le-novice-gadi-eisenkot-a-reussi-a-negocier-pour-former-un-gouvernement-en-israel_8318502.html"
+    },
+    {
+     "name": "La Presse (AFP)",
+     "url": "https://www.lapresse.ca/international/moyen-orient/2026-12-10/israel/gadi-eisenkot-devient-premier-ministre.php"
+    }
+   ],
+   "summary": "La Knesset a accordé jeudi 10 décembre sa confiance au gouvernement de l'ancien chef d'état-major Gadi Eisenkot, par 58 voix contre 50. Le soutien du parti arabe israélien Raam a été décisif. Le nouveau Premier ministre a eu son premier échange international avec Donald Trump et dit vouloir renforcer la coopération avec Washington.",
+   "title": "Israël : Gadi Eisenkot succède à Benyamin Nétanyahou",
+   "why": "Ce changement a réduit la prime de risque géopolitique sur le pétrole, avec des effets directs sur les prix de l'énergie et l'inflation en Europe."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Parlement européen (EPRS)",
+     "url": "https://research.europarl.europa.eu/EPRS_BRI(2026)797069"
+    },
+    {
+     "name": "Conseil de l'UE",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+    }
+   ],
+   "summary": "Les dirigeants du G20 se réunissent les 14 et 15 décembre à Miami, autour de trois thèmes fixés par Washington : croissance, innovation et énergie. L'Union européenne y est représentée par António Costa et Ursula von der Leyen. L'invitation adressée à Vladimir Poutine suscite la controverse, et l'Afrique du Sud n'a pas été invitée.",
+   "title": "Le sommet du G20 s'ouvre à Miami sous présidence américaine",
+   "why": "Les déclarations du G20 orientent les politiques commerciales, énergétiques et réglementaires qui pèsent sur les entreprises internationales."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Conseil de l'UE",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/forward-look-2026/"
+    },
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/"
+    }
+   ],
+   "summary": "Le Conseil Affaires étrangères se tient ce lundi à Bruxelles : il portera sur la résilience de l'Ukraine pendant l'hiver, la pression sur la Russie et les matières premières critiques, ainsi que sur le Proche-Orient. Les dirigeants de l'UE se retrouveront le 16 décembre pour un dîner avec le Premier ministre indien Narendra Modi et des décisions sur des nominations à la BCE. Selon Kyiv, la Russie a tiré plus de 80 missiles et 1 700 drones sur l'Ukraine en une semaine.",
+   "title": "UE : les ministres des Affaires étrangères se réunissent sur l'Ukraine",
+   "why": "Les décisions européennes sur les sanctions et les matières premières influencent les coûts d'approvisionnement des entreprises et le budget européen."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Zonebourse (Reuters)",
+     "url": "https://www.zonebourse.com/actualite-bourse/l-europe-finit-dans-le-rouge-forte-baisse-des-prix-du-petrole-ce7850d9d98df225"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-termine-a-nouveau-en-repli-vendredi-et-perd-1-6-sur_707529"
+    }
+   ],
+   "summary": "La Bourse de Paris a terminé vendredi à 8 230,29 points (-0,37 %), et recule de 1,40 % sur la semaine. Les marchés ont réagi à la fermeté de la Fed et aux doutes sur la valorisation des valeurs liées à l'IA. TotalEnergies a signé la plus forte baisse de l'indice (-4,5 %), dans le sillage du Brent, tombé vers 85 dollars, son plus bas depuis août.",
+   "title": "Le CAC 40 perd 1,4 % sur la semaine, TotalEnergies chute avec le pétrole",
+   "why": "La baisse du pétrole pèse sur les valeurs énergétiques mais réduit les coûts d'exploitation de nombreuses entreprises : un bon exemple d'impact sectoriel opposé d'un même choc."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "FrenchWeb",
+     "url": "https://www.frenchweb.fr/ubisoft-de-la-sortie-de-vivendi-aux-448-millions-d-euros-du-refinancement-comment-tencent-a-gagne-en-influence/900000111"
+    },
+    {
+     "name": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/29775/tencent-to-invest-448m-in-ubisoft-and-raise-its-vantage-studios-stake"
+    }
+   ],
+   "summary": "Ubisoft a signé le 9 décembre un accord contraignant avec Tencent pour un investissement de 448 millions d'euros en trois tranches : actions nouvelles et obligations convertibles de sa filiale Vantage Studios, plus des obligations convertibles Ubisoft. Les fonds doivent notamment préparer le remboursement d'un emprunt obligataire de 675 millions d'euros en novembre 2027. La finalisation dépend d'autorisations réglementaires.",
+   "title": "Ubisoft obtient 448 millions d'euros de Tencent pour se refinancer",
+   "why": "Ce montage illustre concrètement un refinancement par instruments hybrides (convertibles) et ses effets de dilution, des notions centrales en finance d'entreprise."
+  }
+ ],
+ "lede": "Le gouvernement Lecornu affronte ce lundi quatre motions de censure de la gauche sur les budgets 2027, à trois jours de la date limite du 17 décembre. Côté économie, l'inflation française a reflué à 2,8 % en novembre, tandis que la BCE devrait relever ses taux jeudi.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "L'Insee a publié 2,8 % le 11 décembre, révisant d'un dixième de point son estimation provisoire de 2,9 %. En octobre, l'inflation était de 3,4 %.",
+   "options": [
+    "2,9 %",
+    "3,4 %",
+    "2,8 %",
+    "3,1 %"
+   ],
+   "q": "Quel est le taux d'inflation sur un an en France en novembre 2026, selon les résultats définitifs de l'Insee ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Le taux de dépôt est à 2,50 % depuis septembre ; un sondage Reuters anticipe une hausse de 0,25 point, à 2,75 %. 2,65 % et 2,90 % sont les autres taux directeurs actuels.",
+   "options": [
+    "2,75 %",
+    "2,50 %",
+    "2,65 %",
+    "2,90 %"
+   ],
+   "q": "Quel taux de dépôt les économistes attendent-ils après la réunion de la BCE du 17 décembre ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Avec le 49.3, le texte est considéré comme adopté si aucune motion de censure n'obtient la majorité absolue des députés. Une motion adoptée entraînerait au contraire la démission du gouvernement.",
+   "options": [
+    "La dissolution de l'Assemblée",
+    "Le renvoi du texte au Sénat",
+    "La démission du gouvernement",
+    "L'adoption du texte concerné"
+   ],
+   "q": "Que produit le rejet d'une motion de censure déposée après un recours à l'article 49.3 ?"
+  }
+ ]
+}
