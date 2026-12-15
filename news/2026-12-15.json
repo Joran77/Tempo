@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-15",
+ "figures": [
+  {
+   "label": "CAC 40, clôture du 14 décembre",
+   "note": "-0,17 % sur la séance",
+   "source": "Euronext / Zonebourse",
+   "value": "8 216,08 pts"
+  },
+  {
+   "label": "Baril de Brent, 14 décembre",
+   "note": "+0,01 %, après -6 % vendredi",
+   "source": "Prixdubaril.com",
+   "value": "84,78 $"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "2,75 % attendu jeudi 17 décembre",
+   "source": "BCE / FranceTransactions",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Sur un an, après 3,4 % en octobre",
+   "source": "Insee",
+   "value": "2,8 %"
+  },
+  {
+   "label": "Action Stellantis, 14 décembre",
+   "note": "-5,82 %, plus bas historique en clôture",
+   "source": "MoneyVox / Économie Matin",
+   "value": "2,92 €"
+  },
+  {
+   "label": "Taux français à 10 ans",
+   "note": "Rendement de la dette de l'État, 14 décembre",
+   "source": "MoneyVox",
+   "value": "≈ 4,40 %"
+  }
+ ],
+ "generatedAt": "2026-12-15T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493"
+    }
+   ],
+   "summary": "L'Assemblée nationale a repoussé lundi les quatre motions déposées par la gauche. Les motions socialistes ont recueilli 172 voix (Sécurité sociale) et 166 voix (État), pour une majorité requise de 288. Les parties « recettes » sont donc considérées comme adoptées, et Sébastien Lecornu a engagé la responsabilité du gouvernement sur les parties « dépenses ». La gauche dénonce une absence de compromis et des concessions au RN ; le RN justifie son refus de censurer par l'abandon de la désindexation partielle des retraites.",
+   "title": "Budgets 2027 : quatre motions de censure rejetées, deux nouveaux 49.3",
+   "why": "Avec l'article 49.3, un texte est adopté sans vote, sauf si une motion de censure réunit la majorité absolue des députés. Ce budget fixe les impôts et les dépenses qui s'appliqueront aux entreprises en 2027."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa"
+    }
+   ],
+   "summary": "Dans un entretien au Figaro publié lundi soir, Gabriel Attal (Renaissance) estime que la primaire de la droite et du centre n'aura pas lieu et maintient sa candidature. Il en attribue la responsabilité à Édouard Philippe, qui refusait d'y participer. Il considère que l'accord prévoyant un ralliement en février au candidat le mieux placé ne tient plus.",
+   "title": "Présidentielle : Gabriel Attal acte l'absence de primaire et reste candidat",
+   "why": "Le nombre de candidatures au premier tour influe sur les programmes économiques en débat (fiscalité, retraites, dette) et sur la visibilité des entreprises pour 2027."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/projet-de-loi-contre-le-racisme-et-lantisemitisme-ce-que-contient-le-texte-du-gouvernement-qui-arrive-au-senat"
+    }
+   ],
+   "summary": "Le texte du gouvernement arrive en séance ce mardi. En commission, la majorité de droite et du centre a rendu facultative la peine d'inéligibilité et supprimé deux articles, sur le blocage de contenus en ligne par Pharos et sur le droit de la presse. La ministre Aurore Bergé met en avant 1 320 actes antisémites recensés en 2025. Le rapporteur LR Jean-Baptiste Blanc craint un affaiblissement de la liberté des médias ; la sénatrice PS Corinne Narassiguin juge le texte peu ambitieux.",
+   "title": "Le Sénat examine le projet de loi contre le racisme et l'antisémitisme",
+   "why": "L'examen illustre le rôle des commissions, qui peuvent modifier un projet de loi avant son passage en séance publique."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/budget-2027-la-droite-senatoriale-denonce-un-matraquage-fiscal-alors-que-le-gouvernement-revient-a-sa-copie-initiale-par-49-3"
+    }
+   ],
+   "summary": "Le texte soumis au 49.3 prévoit 700 millions d'euros d'impôt sur les sociétés de plus que la version du Sénat. L'effort demandé aux collectivités remonte à 5,4 milliards d'euros, contre 1,7 milliard voté par les sénateurs. Les présidents des groupes LR et centriste du Sénat dénoncent un « matraquage fiscal » ; le socialiste Thierry Cozic juge cette critique hypocrite. La fin de l'examen parlementaire est prévue vendredi 18 décembre.",
+   "title": "Budget de l'État : ce que change la version retenue par le gouvernement",
+   "why": "L'impôt sur les sociétés réduit directement le résultat net. En contrôle de gestion, une hausse se traduit par une révision des budgets et de la capacité d'autofinancement."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "FranceTransactions",
+     "url": "https://www.francetransactions.com/actus/news-taux/vague-hausses-taux-directeurs-decembre-2026.html"
+    }
+   ],
+   "summary": "Les 73 économistes interrogés par Reuters prévoient que la BCE relèvera jeudi son taux de dépôt de 2,50 % à 2,75 %. La Banque d'Angleterre, jeudi également, pourrait passer de 4 % à 4,25 %, et la Banque du Japon, vendredi, de 1,25 % à 1,50 %. La Fed a déjà relevé ses taux le 9 décembre, dans une fourchette de 4 % à 4,25 %. Ces hausses attendues ne sont pas encore décidées.",
+   "title": "BCE, Royaume-Uni, Japon : trois hausses de taux attendues cette semaine",
+   "why": "Une hausse des taux directeurs renchérit le crédit des entreprises et augmente le taux d'actualisation, ce qui réduit la valeur actuelle nette des projets d'investissement."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/parlementaire/titres-restaurant-le-senat-vote-a-lunanimite-laccord-passe-avec-les-deputes-pour-continuer-a-regler-ses-achats-alimentaires-avec-un-cheque-dejeuner"
+    }
+   ],
+   "summary": "Les sénateurs ont adopté lundi à l'unanimité le compromis trouvé avec les députés. Il rend permanente la possibilité de payer avec ces titres des produits non directement consommables, comme les pâtes ou le riz, et autorise leur usage le dimanche et les jours fériés. Deux plafonds journaliers sont prévus, l'un pour les restaurants, l'autre, plus bas, pour les commerces. L'Assemblée doit encore voter. Le sénateur communiste Fabien Gay estime que ces titres se substituent en partie à des hausses de salaire.",
+   "title": "Titres-restaurant : le Sénat valide l'accord sur les achats alimentaires",
+   "why": "Le titre-restaurant est cofinancé par l'employeur : il concerne la paie, les charges de personnel et les exonérations de cotisations."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/trump-g20-european-leaders-russia-putin-ukraine-invasion-g20/"
+    },
+    {
+     "name": "Noovo Info",
+     "url": "https://www.noovo.info/nouvelles/international/etats-unis/article/trump-accueille-dans-son-golf-un-sommet-du-g20-sur-fond-de-tensions-avec-poutine/"
+    }
+   ],
+   "summary": "Intervenant à distance lundi, le président russe a contesté le terme d'invasion à propos de l'Ukraine. Emmanuel Macron lui a répondu que la levée des sanctions supposait la fin de la guerre, et le Britannique Andy Burnham a condamné une invasion illégale. Donald Trump a estimé que la fin du conflit dépendait aussi de Volodymyr Zelensky, qui n'était pas invité. Le sommet se termine mardi, avec un dîner prévu entre Donald Trump et Xi Jinping.",
+   "title": "G20 de Miami : des dirigeants occidentaux interpellent Vladimir Poutine",
+   "why": "La trêve commerciale entre Washington et Pékin expire en janvier : sa prolongation ou non aura des effets sur les droits de douane et les coûts d'approvisionnement."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Daily Maverick (Reuters)",
+     "url": "https://www.dailymaverick.co.za/article/2026-12-15-russia-says-it-will-observe-ukraine-ceasefire-for-western-christmas-on-december-24-25/"
+    }
+   ],
+   "summary": "Le ministère russe de la Défense a annoncé un cessez-le-feu du 24 au 26 décembre, puis du 31 décembre au 2 janvier et du 6 au 8 janvier. Volodymyr Zelensky a confirmé son accord pour ces trois périodes, en précisant que les détails militaires restaient à régler. Lors de précédentes trêves, chaque camp a accusé l'autre de violations.",
+   "title": "Ukraine : Moscou et Kiev d'accord sur trois trêves pendant les fêtes",
+   "why": "Les deux pays visent mutuellement leurs infrastructures énergétiques. Le respect ou non de la trêve sera suivi par les marchés de l'énergie."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Marine Insight",
+     "url": "https://www.marineinsight.com/us-military-denies-iranian-report-of-5-tankers-hitting-sea-mines-in-strait-of-hormuz/"
+    },
+    {
+     "name": "Prixdubaril.com",
+     "url": "https://prixdubaril.com/news-petrole/75306-le-petrole-en-petite-hausse-avec-les-attaques-au-moyen-orient.html"
+    }
+   ],
+   "summary": "La marine des Gardiens de la révolution affirme que cinq pétroliers ont heurté des mines et pris feu. Le commandement américain pour la région dément et assure que les voies de navigation reconnues restent déminées. L'organisme britannique UKMTO a compté 161 passages vérifiés en sept jours, soit environ 80 % de moins qu'avant le conflit. Le Brent a terminé lundi presque stable, à 84,78 dollars.",
+   "title": "Détroit d'Ormuz : versions opposées de l'Iran et des États-Unis sur des mines",
+   "why": "Le prix du pétrole pèse sur les coûts de transport et de production, donc sur l'inflation et les marges des entreprises."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/stellantis-bourse-capitalisation-record-bas-decembre-2026"
+    },
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+    }
+   ],
+   "summary": "Le constructeur va réduire la production de neuf usines nord-américaines au premier trimestre 2027 afin d'écouler ses stocks. Ses ventes aux États-Unis ont baissé de 19 % sur un an en novembre. L'action a clôturé à 2,921 euros à Paris, son plus bas niveau de clôture depuis la création du groupe. La banque RBC a par ailleurs abaissé sa recommandation.",
+   "title": "Stellantis réduit sa production en Amérique du Nord, l'action recule de 5,82 %",
+   "why": "C'est un cas concret de gestion des stocks et de coûts fixes : produire moins limite le stock, mais augmente le coût fixe supporté par chaque véhicule."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/newsContent/707563"
+    }
+   ],
+   "summary": "Le groupe a annoncé lundi la cession de 30 % de sa filiale de stockage souterrain de gaz naturel. L'opération retient une valeur d'entreprise de 4,9 milliards d'euros pour Storengy France. Elle doit réduire la dette financière nette d'Engie de 1,3 milliard d'euros.",
+   "title": "Engie cède 30 % de Storengy France à la Caisse des dépôts",
+   "why": "La valeur d'entreprise correspond, en simplifiant, à la valeur des capitaux propres augmentée de la dette nette : une notion centrale en évaluation financière."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111714/cac-40-en-baisse-sortie-de-route-de-stellantis-le-journal-de-la-bourse-du-lundi-14-decembre-2026"
+    },
+    {
+     "name": "Zonebourse",
+     "url": "https://www.zonebourse.com/cours/indice/CAC-40-4941/"
+    }
+   ],
+   "summary": "L'indice parisien a terminé lundi à 8 216,08 points, dans une séance d'attente. À Francfort, Puma a perdu 13,15 % après un nouvel avertissement sur ses résultats, lié à des impayés de son partenaire nord-américain, qui entraînent une dépréciation d'environ 30 millions d'euros.",
+   "title": "Le CAC 40 recule de 0,17 % avant les décisions des banques centrales",
+   "why": "Le cas Puma illustre la dépréciation de créances : quand un client risque de ne pas payer, l'entreprise constate une charge qui réduit son résultat."
+  }
+ ],
+ "lede": "L'Assemblée a rejeté lundi quatre motions de censure : les volets « recettes » des budgets 2027 sont adoptés et le gouvernement engage le 49.3 sur les dépenses. Le G20 se poursuit à Miami, tandis que les marchés attendent la décision de la BCE, jeudi.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Il faut 288 voix, la majorité absolue des membres de l'Assemblée. La motion la mieux soutenue lundi en a réuni 172.",
+   "options": [
+    "172 voix",
+    "251 voix",
+    "288 voix",
+    "346 voix"
+   ],
+   "q": "Combien de voix faut-il actuellement à l'Assemblée pour adopter une motion de censure ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Les 73 économistes interrogés par Reuters anticipent une hausse de 0,25 point, de 2,50 % à 2,75 %. La décision n'est pas encore prise.",
+   "options": [
+    "2,75 %",
+    "2,25 %",
+    "3,00 %",
+    "3,25 %"
+   ],
+   "q": "À quel niveau les économistes attendent-ils le taux de dépôt de la BCE jeudi 17 décembre ?"
+  },
+  {
+   "answer": 1,
+   "explain": "La Caisse des dépôts acquiert 30 % de cette filiale de stockage de gaz, sur la base d'une valeur d'entreprise de 4,9 milliards d'euros.",
+   "options": [
+    "La Banque postale",
+    "La Caisse des dépôts",
+    "Le groupe TotalEnergies",
+    "Le fonds Eurazeo"
+   ],
+   "q": "À quel acteur Engie cède-t-il 30 % de sa filiale Storengy France ?"
+  }
+ ]
+}
