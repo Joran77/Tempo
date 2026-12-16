@@ -1,0 +1,240 @@
+{
+ "date": "2026-12-16",
+ "figures": [
+  {
+   "label": "CAC 40, clôture du 15 décembre",
+   "note": "-1,12 %, quatrième séance de baisse",
+   "source": "Boursorama / Zonebourse",
+   "value": "8 124,02 pts"
+  },
+  {
+   "label": "Baril de Brent, 15 décembre",
+   "note": "En baisse, vers 18 h",
+   "source": "Boursorama / Reuters",
+   "value": "≈ 83 $"
+  },
+  {
+   "label": "Coût horaire du travail, T3 2026",
+   "note": "Sur un an, France ; salaires seuls : +2,5 %",
+   "source": "Insee",
+   "value": "+2,9 %"
+  },
+  {
+   "label": "Prix à la production, États-Unis",
+   "note": "Novembre, sur un mois ; +5,7 % sur un an",
+   "source": "BLS / TT News",
+   "value": "-0,1 %"
+  },
+  {
+   "label": "Indice ZEW, Allemagne",
+   "note": "Décembre, après 35,6 en novembre",
+   "source": "ZEW / Boursorama",
+   "value": "24"
+  },
+  {
+   "label": "Ventes au détail, Chine",
+   "note": "Novembre, sur un an ; +0,8 % attendu",
+   "source": "AFP / Boursorama",
+   "value": "+0,5 %"
+  }
+ ],
+ "generatedAt": "2026-12-16T06:58:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "NosParlementaires",
+     "url": "https://nosparlementaires.fr/actualites/budget-2027-calendrier-assemblee-cinq-semaines"
+    },
+    {
+     "name": "Politique Matin",
+     "url": "https://www.politiquematin.fr/budget-etat-2027-49-3-motions-censure-16-decembre"
+    },
+    {
+     "name": "Time France",
+     "url": "https://www.timefrance.fr/politique/budget-2027-lecornu-franchit-quatre-censures-et-enchaine-les-49-3/"
+    }
+   ],
+   "summary": "Les députés débattent à partir de 9 h de quatre motions, deux sur le budget de l'État et deux sur celui de la Sécurité sociale, après les 49.3 engagés lundi. Il faut 288 voix pour renverser le gouvernement ; les motions de lundi en ont réuni 172 au plus, sans le soutien du RN. En cas de rejet, les textes doivent passer au Sénat dans l'après-midi. Le PS accuse le gouvernement d'un accord avec l'extrême droite, tandis que Sébastien Lecornu invoque la responsabilité et la protection des missions prioritaires.",
+   "title": "Budgets 2027 : quatre nouvelles motions de censure examinées ce matin",
+   "why": "L'adoption définitive est attendue vendredi 18 décembre. Les entreprises ont besoin du texte final pour connaître les règles fiscales de 2027 et établir leurs budgets prévisionnels."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://ouest-france.fr/elections/presidentielle/direct-presidentielle-2027-laurent-nunez-va-recevoir-les-partis-politiques-pour-une-nouvelle-consultation-sur-les-dates-du-scrutin-bfd9d516-2405-4484-ac5a-d91c7120ad53"
+    },
+    {
+     "name": "France Mag",
+     "url": "https://www.francemag.fr/article/4429/presidentielle-2027-laurent-nunez-recoit-partis-dates-scrutin"
+    }
+   ],
+   "summary": "Le ministre de l'Intérieur, Laurent Nuñez, a reçu mardi les formations politiques. Les dates prévues sont le 18 avril et le 2 mai 2027, lendemain des défilés du 1er-Mai ; l'autre option est le 11 et le 25 avril. Le président du Sénat, Gérard Larcher, et plusieurs candidats demandent d'avancer le vote, LFI s'oppose à un changement en cours de route et le RN dit pouvoir s'adapter tout en regrettant ce revirement. Aucune décision n'était annoncée dans les articles consultés, arrêtés à mardi en fin d'après-midi.",
+   "title": "Présidentielle 2027 : les partis consultés sur les dates du scrutin",
+   "why": "La Constitution encadre le calendrier : le vote a lieu 20 à 35 jours avant la fin du mandat. La date fixe aussi le rythme de la campagne, donc des débats sur la fiscalité et la dette."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/cout-travail-insee-revision-troisieme-trimestre-2026"
+    }
+   ],
+   "summary": "L'Insee a publié mardi les résultats détaillés du troisième trimestre 2026. Le coût horaire du travail augmente de 2,9 % sur un an, contre 2,5 % dans la première estimation, alors que les salaires horaires progressent de 2,5 %. L'écart s'explique notamment par la réduction des allègements généraux de cotisations patronales.",
+   "title": "Le coût du travail progresse de 2,9 % sur un an, plus vite que les salaires",
+   "why": "Le coût du travail additionne le salaire brut et les charges patronales. En paie comme en contrôle de gestion, c'est lui, et non le salaire seul, qui sert à calculer la masse salariale et le coût de revient."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Toute l'Europe",
+     "url": "https://www.touteleurope.eu/economie-et-social/l-agenda-europeen-les-principaux-evenements-prevus-du-14-au-20-decembre-2026/"
+    },
+    {
+     "name": "FranceTransactions",
+     "url": "https://www.francetransactions.com/actus/news-taux/vague-hausses-taux-directeurs-decembre-2026.html"
+    }
+   ],
+   "summary": "Selon l'agenda de Toute l'Europe, les dirigeants des Vingt-Sept doivent approuver ce mercredi des nominations à la BCE, dont celle de Pablo Hernández de Cos à la présidence. La décision sur les taux est attendue jeudi à 14 h 15. Les 73 économistes interrogés par Reuters prévoient un taux de dépôt relevé de 2,50 % à 2,75 %, alors que l'inflation de la zone euro était de 3,7 % en novembre.",
+   "title": "BCE : la présidence à l'ordre du jour ce soir, les taux décidés demain",
+   "why": "Une hausse du taux directeur renchérit le crédit et pèse sur la demande, dans le but de freiner les prix. Elle augmente aussi les charges financières des entreprises endettées à taux variable."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Transport Topics",
+     "url": "https://www.ttnews.com/articles/ppi-november%202026"
+    },
+    {
+     "name": "Boursorama / Reuters",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-dans-un-contexte-d-aversion-au-risque-929102241596dc7bd82945927c577f57"
+    }
+   ],
+   "summary": "La baisse sur un mois vient de l'énergie, dont les prix chutent de 6,8 %. Sur un an, les prix à la production augmentent encore de 5,7 %, après 6,3 % en octobre. Hors alimentation et énergie, ils progressent de 0,4 % sur un mois et de 4,9 % sur un an.",
+   "title": "États-Unis : les prix à la production reculent de 0,1 % en novembre",
+   "why": "Cet indice mesure les prix à la sortie des entreprises, avant le consommateur. L'écart entre l'indice global et l'indice hors énergie montre pourquoi les banques centrales suivent l'inflation sous-jacente."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Boursorama / AFP",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/chine-ventes-en-ligne-et-production-industrielle-en-deca-des-previsions-en-novembre-a959f96572f12f5ea237f13a1b8af62b"
+    },
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-plombe-par-le-recul-des-valeurs-du-luxe-et-de-totalenergies-le-cac-40-termine-en-repli-de-11-1175685.html"
+    }
+   ],
+   "summary": "Les ventes au détail ont augmenté de 0,5 % sur un an, contre 0,8 % attendu. La production industrielle progresse de 4,6 %, après 4,8 % en octobre. L'investissement en capital fixe recule de 8,9 % sur les onze premiers mois de l'année.",
+   "title": "Chine : consommation et production inférieures aux attentes en novembre",
+   "why": "La Chine est un débouché majeur du luxe français : ces chiffres ont contribué au recul de LVMH, Kering et Hermès en Bourse mardi."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Boursorama / AFP",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/l-ukraine-et-la-russie-echangent-500-prisonniers-de-guerre-de-chaque-camp-cf5ca3160a54d9c095c73f2668dabb6c"
+    },
+    {
+     "name": "Meduza",
+     "url": "https://meduza.io/en/news/2026/12/16/russian-missile-strike-on-kyiv-kills-seven-including-four-at-a-bus-stop-as-trump-envoys-witkoff-and-kushner-head-back-to-ukraine"
+    }
+   ],
+   "summary": "La Russie et l'Ukraine ont libéré chacune 500 prisonniers de guerre mardi, première étape d'un échange qui doit en concerner 1 702 de chaque côté, selon Donald Trump. Une nouvelle étape est attendue ce mercredi. Mardi soir, des missiles russes ont tué au moins sept personnes à Kiev, dont quatre à un arrêt de bus, d'après les autorités ukrainiennes. Deux émissaires américains étaient alors en route vers l'Ukraine, selon Volodymyr Zelensky.",
+   "title": "Ukraine : échange de 500 prisonniers par camp, frappe meurtrière à Kiev",
+   "why": "Trois courtes trêves sont prévues pendant les fêtes. L'évolution du conflit influe sur les prix de l'énergie et sur les dépenses de défense des États européens."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/15/voitures-thermiques-les-eurodeputes-ouvrent-la-voie-a-leur-maintien-apres-2035"
+    },
+    {
+     "name": "Journal de l'Automobile",
+     "url": "https://journalauto.com/industrie/industrie-automobile-le-parlement-europeen-confirme-lassouplissement-des-objectifs-co2-pour-2035/"
+    }
+   ],
+   "summary": "Les eurodéputés ont adopté mardi leur position par 363 voix pour. L'objectif de baisse des émissions passerait de 100 % à 95 %, voire 87,5 % avec des compensations comme l'usage d'acier européen bas carbone. Le rapporteur Massimiliano Salini (PPE) défend l'ouverture à toutes les technologies ; les Verts craignent un recul des investissements dans l'électrique. Le texte doit encore être négocié avec les États membres.",
+   "title": "Voitures neuves : le Parlement européen assouplit l'objectif CO2 de 2035",
+   "why": "Les constructeurs planifient leurs usines et leurs modèles plusieurs années à l'avance. Un changement de norme modifie la rentabilité attendue de ces investissements."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/nexity-prevoit-475-suppressions-de-postes-et-vise-60-millions-d-euros-d-economie_707624"
+    },
+    {
+     "name": "MySweetImmo",
+     "url": "https://www.mysweetimmo.com/2026/12/14/nexity-suppression-475-postes-crise-construction-neuve/"
+    }
+   ],
+   "summary": "Le promoteur immobilier a présenté lundi un projet de plan de sauvegarde de l'emploi ; il compte 2 750 salariés en CDI. Il vise 60 millions d'euros d'économies de coûts fixes par an à partir de 2028. Les réservations de logements neufs en France ont reculé de 24 % sur un an au troisième trimestre. La consultation des représentants du personnel doit débuter le 5 janvier et durer quatre mois.",
+   "title": "Nexity prévoit de supprimer 475 postes",
+   "why": "C'est un cas concret de seuil de rentabilité : quand les ventes baissent durablement, réduire les coûts fixes abaisse le chiffre d'affaires nécessaire pour atteindre l'équilibre."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/le-cac-40-aligne-quatre-baisses-la-bce-concentre-les-regards-d230fb3f996e4b588175036000cb5fa5"
+    },
+    {
+     "name": "Zonebourse",
+     "url": "https://www.zonebourse.com/actualite-bourse/paris-termine-dans-le-rouge-la-bce-dans-le-viseur-ce7850dfda88f422"
+    }
+   ],
+   "summary": "L'indice parisien a clôturé mardi à 8 124,02 points, sa quatrième baisse d'affilée, soit environ 3 % de recul. TotalEnergies a cédé 2,75 % avec la baisse du pétrole et Renault a gagné 2,73 %. En Allemagne, l'indice ZEW du moral des investisseurs est tombé à 24 en décembre, contre 30,8 attendus. À New York, Oracle montait de près de 10 % en séance après un chiffre d'affaires trimestriel en hausse de 38 %.",
+   "title": "Le CAC 40 perd 1,12 %, pénalisé par le luxe et TotalEnergies",
+   "why": "Le CAC 40 est pondéré par la capitalisation flottante : le recul de quelques très grandes valeurs suffit à entraîner l'indice."
+  }
+ ],
+ "lede": "L'Assemblée examine ce matin de nouvelles motions de censure sur les budgets 2027, avant un passage au Sénat. En Ukraine, un échange de 500 prisonniers par camp a eu lieu mardi, le jour où une frappe russe a tué au moins sept personnes à Kiev. Le CAC 40 a perdu 1,12 %.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "L'Insee a relevé son estimation à 2,9 %. Les salaires horaires seuls progressent de 2,5 % ; l'écart tient notamment à la baisse des allègements de cotisations.",
+   "options": [
+    "1,9 %",
+    "2,5 %",
+    "2,9 %",
+    "3,4 %"
+   ],
+   "q": "De combien le coût horaire du travail a-t-il augmenté sur un an au troisième trimestre 2026 en France ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Les prix de l'énergie ont chuté de 6,8 % sur un mois. Les prix des services, de l'électronique et de l'informatique ont au contraire augmenté.",
+   "options": [
+    "L'énergie",
+    "Les services",
+    "L'électronique",
+    "L'informatique"
+   ],
+   "q": "Quelle composante explique la baisse mensuelle des prix à la production américains en novembre ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Le groupe vise 60 millions d'euros par an en année pleine, avec un projet de 475 suppressions de postes.",
+   "options": [
+    "30 millions d'euros",
+    "45 millions d'euros",
+    "75 millions d'euros",
+    "60 millions d'euros"
+   ],
+   "q": "Quel montant annuel d'économies de coûts fixes Nexity vise-t-il à partir de 2028 ?"
+  }
+ ]
+}
