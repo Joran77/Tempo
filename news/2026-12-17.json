@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-17",
+ "figures": [
+  {
+   "label": "Croissance française, 2026",
+   "note": "Prévision abaissée, contre 0,4 % en septembre",
+   "source": "Insee / Reuters",
+   "value": "0,2 %"
+  },
+  {
+   "label": "Inflation, France, novembre",
+   "note": "Sur un an, après un pic à 3,4 % en octobre",
+   "source": "Insee / Reuters",
+   "value": "2,8 %"
+  },
+  {
+   "label": "Taux de chômage prévu, juin 2027",
+   "note": "Contre 8,2 % à l'été 2026",
+   "source": "Insee / Reuters",
+   "value": "8,5 %"
+  },
+  {
+   "label": "CAC 40, clôture du 16 décembre",
+   "note": "-1,37 %, cinquième séance de baisse",
+   "source": "Reuters / BFM Bourse",
+   "value": "8 012,95 pts"
+  },
+  {
+   "label": "Baril de Brent, 16 décembre",
+   "note": "+3 %, en fin de séance européenne",
+   "source": "BFM Bourse",
+   "value": "≈ 85,60 $"
+  },
+  {
+   "label": "Taux de dépôt de la BCE",
+   "note": "Avant la décision attendue ce jeudi",
+   "source": "FranceTransactions",
+   "value": "2,50 %"
+  },
+  {
+   "label": "Déficit public visé, 2027",
+   "note": "Contre 5,4 % attendus en 2026",
+   "source": "LCP",
+   "value": "5 % du PIB"
+  }
+ ],
+ "generatedAt": "2026-12-17T06:41:48+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l"
+    },
+    {
+     "name": "LCP (49.3 du soir)",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire"
+    },
+    {
+     "name": "Sénat",
+     "url": "https://www.senat.fr/leg/tas26-048.html"
+    }
+   ],
+   "summary": "L'Assemblée a rejeté mercredi quatre motions de censure de la gauche ; la mieux soutenue a réuni 169 voix, sur 288 requises. Le Sénat a ensuite écarté le budget de l'État, lui reprochant notamment 3,5 milliards d'euros d'économies abandonnées. Sébastien Lecornu a engagé dans la soirée deux nouveaux 49.3. La gauche dénonce un manque de dialogue et de protection sociale, le RN refuse de voter la censure et renvoie à la présidentielle, le Premier ministre met en avant les mesures agricoles et les crédits militaires.",
+   "title": "Budgets 2027 : deux derniers 49.3, adoption définitive attendue vendredi",
+   "why": "Les entreprises attendent le texte définitif pour fixer leurs hypothèses fiscales de 2027. Le 49.3 permet une adoption sans vote, sauf si une motion de censure est votée."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort"
+    },
+    {
+     "name": "Actu17",
+     "url": "https://actu17.fr/justice/marine-le-pen-la-cour-de-cassation-rejette-ses-qpc-son-pourvoi-sera-examine-le-4-mars.html"
+    }
+   ],
+   "summary": "La Cour de cassation a refusé mercredi de transmettre au Conseil constitutionnel les questions de constitutionnalité posées dans l'affaire des assistants d'eurodéputés du FN. Elle les a jugées irrecevables ou non sérieuses. Le pourvoi sera donc étudié le 4 mars 2027, avec une décision environ quatre semaines plus tard. La défense soutient que les eurodéputés n'entrent pas dans le champ du délit retenu.",
+   "title": "Cour de cassation : le pourvoi de Marine Le Pen sera examiné le 4 mars",
+   "why": "La décision tombera avant le premier tour de la présidentielle, prévu le 18 avril. L'affaire illustre le rôle de filtre de la Cour de cassation pour les questions prioritaires de constitutionnalité (QPC)."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Reuters / Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/france-l-insee-prevoit-un-leger-rebond-de-croissance-au-t4-mais-de-courte-duree-7d4d3bb042b24948343eae7daee31863"
+    },
+    {
+     "name": "AFP / Zonebourse",
+     "url": "https://www.zonebourse.com/actualite-bourse/france-l-insee-plus-pessimiste-pour-la-croissance-en-2026-ce7850dcdb81f626"
+    }
+   ],
+   "summary": "L'institut attend un rebond de 0,3 % au quatrième trimestre, après un recul de 0,2 % au troisième, puis 0,1 % par trimestre au premier semestre 2027. L'inflation resterait proche de 3 % jusqu'en février, avant 2,5 % en juin. Près de 120 000 emplois salariés privés seraient supprimés sur un an en juin 2027, et le chômage atteindrait 8,5 %.",
+   "title": "L'Insee abaisse à 0,2 % sa prévision de croissance pour 2026",
+   "why": "Ces hypothèses servent de base aux budgets prévisionnels des entreprises. Une activité faible avec des coûts en hausse réduit les marges, un cas classique en contrôle de gestion."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "FranceTransactions",
+     "url": "https://www.francetransactions.com/actus/news-taux/vague-hausses-taux-directeurs-decembre-2026.html"
+    },
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html"
+    }
+   ],
+   "summary": "La Banque centrale européenne doit annoncer sa dernière décision de l'année. Les 73 économistes interrogés par Reuters prévoient un relèvement du taux de dépôt de 2,50 % à 2,75 %. La Banque d'Angleterre décide aussi ce jeudi et celle du Japon vendredi, après la hausse de la Fed du 9 décembre.",
+   "title": "BCE : une hausse de taux largement attendue ce jeudi à 14 h 15",
+   "why": "Un taux directeur plus élevé renchérit le crédit des entreprises et des ménages. Il augmente aussi le taux d'actualisation, donc abaisse la VAN des projets d'investissement."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/leconomiste-espagnol-pablo-hernandez-de-cos-succede-a-christine-lagarde-a-la-presidence-de-la-bce-df474446-f9a7-11f1-bc35-f5b0b2963f67"
+    },
+    {
+     "name": "La Libre",
+     "url": "https://www.lalibre.be/international/europe/2026/12/16/le-successeur-de-christine-lagarde-a-la-tete-de-la-bce-est-connu-JDBNKXHPF5D7LM5IOUB22T6JFY/"
+    }
+   ],
+   "summary": "Les dirigeants européens ont officialisé mercredi la nomination de l'économiste espagnol, 55 ans, actuel directeur de la Banque des règlements internationaux. Il prendra ses fonctions le 8 février 2027, au lendemain du départ anticipé de Christine Lagarde. La Française Laurence Boone et l'Allemand Markus Brunnermeier entreront aussi au directoire.",
+   "title": "Pablo Hernandez de Cos nommé à la présidence de la BCE",
+   "why": "Le président de la BCE porte la politique monétaire de toute la zone euro, qui influence les taux d'emprunt, l'inflation et le cours de l'euro."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/2/after-a-difficult-g20-summit-europeans-reaffirm-support-for-ukraine"
+    },
+    {
+     "name": "AFP / Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/ukraine-et-russie-echangent-des-centaines-de-prisonniers-sous-l-oeil-des-emissaires-americains-9c675c1b0e8142be9e54f67a66bfa8ae"
+    }
+   ],
+   "summary": "Réunis à Bruxelles avec Volodymyr Zelensky, les Vingt-Sept ont accepté d'ouvrir d'ici la fin de l'année les deux derniers groupes de chapitres de négociation d'adhésion. Kiev et Moscou ont échangé 1 004 prisonniers mercredi, dans un accord portant sur 3 404 personnes. Donald Trump a annoncé des trêves pendant les fêtes ; il estime que Vladimir Poutine veut un accord et Volodymyr Zelensky non, tandis que les Européens appellent à un cessez-le-feu permanent.",
+   "title": "Ukraine : l'UE réaffirme son soutien, un échange de prisonniers a lieu",
+   "why": "Le conflit pèse sur l'énergie, les dépenses de défense et les budgets publics européens. L'adhésion de l'Ukraine toucherait aussi la politique agricole commune."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Agence Europe",
+     "url": "https://agenceurope.eu/en/bulletin/article/14005/3/eu-and-india-sign-largest-trade-agreement-ever-concluded"
+    }
+   ],
+   "summary": "Le texte, signé mercredi à Bruxelles après vingt ans de négociations, couvre un marché d'environ deux milliards de personnes et libéralise plus de 90 % des échanges. Les droits baisseront notamment sur les voitures, les machines et la chimie ; certains produits agricoles sensibles sont exclus. Le Parlement européen espère se prononcer d'ici mai 2027.",
+   "title": "L'UE et l'Inde signent leur accord de libre-échange",
+   "why": "Des droits de douane plus bas modifient les prix de revient et les marges à l'export. L'accord n'est pas encore en vigueur : il doit d'abord être approuvé."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "La Libre",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/un-tir-israelien-tue-deux-casques-bleus-en-syrie-israel-exprime-ses-regrets-SX54ANJB45ANLPDBUM6WJIJPKE/"
+    }
+   ],
+   "summary": "Un obus israélien a touché mercredi une installation de l'ONU dans le sud de la Syrie. L'ONU a d'abord annoncé deux morts et douze blessés ; l'armée israélienne a ensuite fait état de quatre morts. Israël parle d'une erreur, exprime ses regrets et ouvre une enquête. Damas dénonce une violation du droit international, et Washington appelle à la retenue.",
+   "title": "Syrie : des Casques bleus népalais tués par un tir israélien",
+   "why": "L'incident survient alors que les deux pays négociaient un accord de sécurité. Les tensions dans la région restent suivies de près par les marchés de l'énergie."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Économie Matin",
+     "url": "https://www.economiematin.fr/stellantis-chute-bourse-action-renault-fournisseurs"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/stellantis-s-effondre-en-bourse-et-vaut-desormais-moins-que-renault_707752"
+    }
+   ],
+   "summary": "L'action a clôturé à 2,58 euros mercredi, son plus bas niveau depuis la création du groupe en 2021, soit environ -73 % depuis janvier. Selon Bloomberg, au moins quatre fournisseurs ont vu des paiements de fin 2026 reportés à 2027. Le constructeur dit travailler en étroite collaboration avec ses fournisseurs, sans confirmer les montants ni les échéances.",
+   "title": "Stellantis perd 9 % en Bourse et vaut désormais moins que Renault",
+   "why": "Retarder les paiements augmente les dettes fournisseurs et réduit le BFR, donc préserve la trésorerie à court terme. Le lien est direct avec la comptabilité fournisseurs."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/stmicroelectronics-NL0000226223/actualites/stmicroelectronics-un-deuxieme-megacontrat-avec-amazon-web-services-et-un-rachat-dans-les-lasers-important-pour-l-entreprise-propulsent-stmicroelectronics-en-bourse-1175742.html"
+    }
+   ],
+   "summary": "L'accord pluriannuel, qui peut atteindre plusieurs milliards de dollars, porte surtout sur des lasers pour centres de données. Le groupe prévoit plus de 250 millions de dollars d'investissements à Tours et rachète la société française Almae Technologies. Il a émis pour AWS des bons donnant accès à 13,6 millions d'actions au maximum. Le titre a gagné 6,23 %.",
+   "title": "STMicroelectronics signe un nouveau contrat avec Amazon Web Services",
+   "why": "Les bons de souscription peuvent diluer les actionnaires, d'environ 1,5 % selon Citi. C'est un exemple concret d'instrument de capitaux propres lié à un contrat commercial."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-febrile-avant-la-derniere-reunion-monetaire-de-la-bce-de-2026-le-cac-40-s-enfonce-en-direction-des-8000-points-1175784.html"
+    },
+    {
+     "name": "Reuters / Boursorama",
+     "url": "https://www.boursorama.com/bourse/actualites/l-europe-finit-dans-le-rouge-plombee-par-les-craintes-sur-la-croissance-e49933dd41b5659c174efa063257dd63"
+    }
+   ],
+   "summary": "L'indice parisien a perdu 1,37 % mercredi, avant la décision de la BCE. Reuters relie le repli des Bourses européennes aux inquiétudes sur l'intelligence artificielle et à la perspective de hausses de taux américaines en 2027. L'euro a reculé autour de 1,07 dollar et le Brent a progressé d'environ 3 %.",
+   "title": "Le CAC 40 recule pour la cinquième séance, à 8 012,95 points",
+   "why": "Un euro plus faible aide les exportateurs mais renchérit les achats en dollars, dont le pétrole. Les entreprises gèrent ce risque par des couvertures de change."
+  },
+  {
+   "cat": "societe",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/high-tech/reseaux-sociaux/interdiction-des-reseaux-sociaux-le-texte-presente-a-lassemblee-a-partir-du-18-janvier-le-gouvernement-vise-une-application-au-1er-avril-8d2e7d96-f970-11f1-8d3c-6c4c1e8f88a2"
+    },
+    {
+     "name": "AFP / Boursorama",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-le-gouvernement-vise-une-application-au-1er-avril-0d2fe74ba0194a6eb047d5b56a29e636"
+    }
+   ],
+   "summary": "Le gouvernement présente en Conseil des ministres un texte remanié après la censure d'une première version par le Conseil constitutionnel. L'accès serait interdit avant 13 ans et soumis à un accord parental entre 13 et 15 ans. L'examen à l'Assemblée est prévu à partir de la semaine du 18 janvier, pour une application visée au 1er avril 2027.",
+   "title": "Réseaux sociaux avant 15 ans : le projet de loi présenté ce jeudi",
+   "why": "Les plateformes devraient vérifier l'âge de leurs utilisateurs, ce qui représente un coût de conformité et peut peser sur leurs revenus publicitaires."
+  }
+ ],
+ "lede": "Les deux budgets 2027 entrent dans leur dernière étape : le Premier ministre a engagé deux ultimes 49.3, avant des motions de censure examinées vendredi. L'Insee ramène sa prévision de croissance 2026 à 0,2 %, tandis que la BCE rend aujourd'hui une décision de taux très attendue, à 14 h 15.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "L'Insee a ramené sa prévision de 0,4 % à 0,2 %. Le chiffre de 0,9 % correspond à la croissance de 2025.",
+   "options": [
+    "0,9 %",
+    "0,4 %",
+    "0,2 %",
+    "0,7 %"
+   ],
+   "q": "Quelle croissance l'Insee prévoit-il désormais pour la France en 2026 ?"
+  },
+  {
+   "answer": 0,
+   "explain": "Pablo Hernandez de Cos dirige la BRI, basée en Suisse. Il a aussi été gouverneur de la Banque d'Espagne.",
+   "options": [
+    "La Banque des règlements internationaux",
+    "Le Fonds monétaire international",
+    "La Banque européenne d'investissement",
+    "Le Mécanisme européen de stabilité"
+   ],
+   "q": "Quelle institution dirige actuellement le futur président de la BCE ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Les dettes fournisseurs se déduisent du BFR : si elles augmentent, le BFR baisse et la trésorerie est préservée à court terme. C'est l'enjeu des reports attribués à Stellantis.",
+   "options": [
+    "Une hausse du BFR et de la trésorerie",
+    "Une baisse du BFR et de la trésorerie",
+    "Une hausse du BFR, une trésorerie réduite",
+    "Une baisse du BFR, une trésorerie préservée"
+   ],
+   "q": "Toutes choses égales par ailleurs, que produit un report de paiement aux fournisseurs ?"
+  }
+ ]
+}
