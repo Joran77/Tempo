@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-18",
+ "figures": [
+  {
+   "label": "Taux de dépôt BCE (au 23/12/2026)",
+   "note": "+0,25 point, 3e hausse de 2026",
+   "source": "BCE",
+   "value": "2,75 %"
+  },
+  {
+   "label": "Croissance du PIB France 2026 (prévision)",
+   "note": "Après 0,9 % en 2025",
+   "source": "Insee",
+   "value": "0,2 %"
+  },
+  {
+   "label": "Inflation France, novembre 2026",
+   "note": "Après un pic à 3,4 % en octobre",
+   "source": "Insee",
+   "value": "2,8 %"
+  },
+  {
+   "label": "Inflation zone euro, novembre 2026",
+   "note": "Contre 4 % en octobre, sur un an",
+   "source": "ABC Bourse",
+   "value": "3,7 %"
+  },
+  {
+   "label": "Chômage France prévu, juin 2027",
+   "note": "+0,3 point par rapport au 3e trimestre 2026",
+   "source": "Insee",
+   "value": "8,5 %"
+  },
+  {
+   "label": "CAC 40, clôture du 17/12/2026",
+   "note": "+0,77 %, fin de 5 séances de baisse",
+   "source": "Euronext",
+   "value": "8 074,45 pts"
+  },
+  {
+   "label": "Taux directeur Banque du Japon (au 21/12/2026)",
+   "note": "Plus haut niveau depuis 1995",
+   "source": "Boursorama (Reuters)",
+   "value": "1,5 %"
+  }
+ ],
+ "generatedAt": "2026-12-18T06:55:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Assemblée nationale",
+     "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/depot-de-deux-motions-de-censure-suite-a-l-engagement-de-la-responsabilite-du-gouvernement-49-al.3-sur-le-projet-de-loi-de-finances-pour-2027-en"
+    },
+    {
+     "name": "CNews",
+     "url": "https://www.cnews.fr/france/2026-12-18/budget-2027-les-dernieres-motions-de-censure-examinees-lassemblee-nationale-avant"
+    }
+   ],
+   "summary": "Le Premier ministre Sébastien Lecornu a engagé mercredi 16 décembre la responsabilité du gouvernement (article 49.3) sur les budgets de l'État et de la Sécurité sociale en lecture définitive. Des députés de gauche, dont le groupe socialiste mené par Boris Vallaud, ont déposé des motions de censure, discutées et votées ce vendredi à partir de 16 h. Le Rassemblement national a indiqué qu'il ne les voterait pas afin que le pays dispose d'un budget. Si elles sont rejetées, les deux textes seront définitivement adoptés.",
+   "title": "Budget 2027 : dernières motions de censure ce vendredi avant l'adoption définitive",
+   "why": "La loi de finances doit être promulguée avant le 1er janvier : elle fixe les impôts et dépenses de 2027, avec un objectif de déficit public de 5 % du PIB, qui concerne directement la fiscalité des entreprises et des ménages."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Sénat",
+     "url": "https://www.senat.fr/travaux-parlementaires/textes-legislatifs/la-loi-en-clair/projet-de-loi-de-finances-pour-2027.html"
+    },
+    {
+     "name": "Fiscalonline",
+     "url": "https://fiscalonline.com/outils-fiscaux/plf-2027-senat-rejette-texte-nouvelle-lecture-dernier-mot-assemblee"
+    }
+   ],
+   "summary": "Mercredi 16 décembre, le Sénat a adopté par 185 voix contre 54 une question préalable, ce qui revient à rejeter le projet de loi de finances sans l'examiner article par article. La rapporteure générale Christine Lavarde reproche au texte retenu par le gouvernement d'être revenu sur des votes du Sénat, notamment sur les indemnités de rupture, le statut LMNP et les indemnités journalières des affections de longue durée. Conformément à l'article 45 de la Constitution, l'Assemblée nationale a le dernier mot.",
+   "title": "Le Sénat rejette le projet de budget de l'État en nouvelle lecture",
+   "why": "Ce rejet illustre la navette parlementaire et le rôle du dernier mot de l'Assemblée, des notions utiles en droit public et en fiscalité."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "BCE",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html"
+    },
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://boursorama.com/bourse/actualites/la-bce-releve-encore-ses-taux-au-terme-d-une-annee-mouvementee-3ed461fb947f8ca041eb6399650f9e1d"
+    }
+   ],
+   "summary": "Le Conseil des gouverneurs de la BCE a décidé jeudi 17 décembre de porter le taux de la facilité de dépôt à 2,75 %, celui des opérations principales de refinancement à 2,90 % et celui de la facilité de prêt marginal à 3,15 %, à compter du 23 décembre. C'est la troisième hausse de l'année, après juin et septembre. La BCE justifie sa décision par un choc énergétique, commencé en mars, plus persistant que prévu.",
+   "title": "La BCE relève ses trois taux directeurs de 0,25 point",
+   "why": "Une hausse des taux directeurs renchérit le crédit pour les entreprises et les ménages et pèse sur l'investissement : c'est un mécanisme central de politique monétaire à maîtriser en finance."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "BCE",
+     "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.fr.html"
+    },
+    {
+     "name": "Economie Matin",
+     "url": "https://www.economiematin.fr/bce-hausse-taux-directeurs-inflation-credit-2027"
+    }
+   ],
+   "summary": "Selon les nouvelles projections des services de l'Eurosystème, l'inflation dans la zone euro atteindrait en moyenne 3,1 % en 2026 et en 2027, puis 2,3 % en 2028 et 2,0 % en 2029. La croissance est attendue à 1,1 % en 2026 et à 1,4 % les années suivantes. La BCE juge que les risques sur la croissance restent orientés à la baisse et ne s'engage sur aucune trajectoire de taux.",
+   "title": "La BCE relève ses prévisions d'inflation et repousse le retour à 2 % à 2029",
+   "why": "Ces projections servent de référence pour les budgets prévisionnels, les hypothèses de prix et le coût du financement utilisés en contrôle de gestion."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "DAF Mag",
+     "url": "https://www.daf-mag.fr/reglementation-1243/conjoncture-l-insee-prevoit-une-croissance-de-0-2-en-2026-28745"
+    },
+    {
+     "name": "CNews",
+     "url": "https://www.cnews.fr/france/2026-12-17/une-morosite-persistante-croissance-au-ralenti-chomage-en-hausse-les-sombres"
+    }
+   ],
+   "summary": "Dans sa note de conjoncture publiée le 16 décembre, l'Insee prévoit une hausse du PIB de 0,2 % en 2026, après 0,9 % en 2025, puis de 0,1 % à chacun des deux premiers trimestres 2027. Le taux de chômage atteindrait 8,5 % en juin 2027, soit 0,3 point de plus qu'au troisième trimestre 2026. Selon l'Insee, l'inflation est redescendue à 2,8 % en novembre après un pic de 3,4 % en octobre.",
+   "title": "L'Insee prévoit 0,2 % de croissance en 2026 et une activité atone début 2027",
+   "why": "Croissance, chômage et inflation sont les trois indicateurs de base de la conjoncture ; ils influencent les prévisions de chiffre d'affaires et les recrutements des entreprises."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/japon-la-boj-releve-ses-taux-d-interet-a-leur-plus-haut-niveau-en-31-ans-bc05b3b5a4e28a28339efa2e58c5f6ca"
+    }
+   ],
+   "summary": "À l'issue de sa réunion achevée vendredi 18 décembre, la Banque du Japon a relevé son taux directeur de 1,25 % à 1,5 %, par sept voix contre deux. Deux membres du directoire ont voté pour le maintien des taux. La hausse s'appliquera à partir du 21 décembre.",
+   "title": "La Banque du Japon porte son taux directeur à 1,5 %, un plus haut depuis 1995",
+   "why": "Après la Fed et la BCE, ce mouvement confirme un resserrement monétaire mondial, qui influence les taux de change et les marchés financiers."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Time News",
+     "url": "https://time.news/iran-strikes-eight-oil-tankers-in-most-violent-day-since-war-began/"
+    },
+    {
+     "name": "FinScans",
+     "url": "https://finscans.com/news/2026/12/17/brent-rallies-to-8805-as-tanker-attacks-in-persian-gulf"
+    }
+   ],
+   "summary": "Au moins huit pétroliers ont été touchés en 24 heures jusqu'au 17 décembre dans le Golfe, notamment près du détroit d'Ormuz, de Fujaïrah et de Bassora, selon des décomptes rapportés par plusieurs médias. Les Gardiens de la révolution iraniens ont annoncé que quatre pétroliers étaient en feu dans le détroit. Le Brent a progressé de plus de 3 % jeudi, autour de 88 à 89 dollars le baril, après être tombé plus tôt dans le mois à ses plus bas niveaux depuis quatre mois.",
+   "title": "Golfe : nouvelles attaques contre des pétroliers, le Brent repart à la hausse",
+   "why": "Le prix du pétrole pèse sur l'inflation, les coûts de transport et les marges des entreprises ; c'est aussi la cause du choc énergétique cité par la BCE."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/entoure-des-europeens-zelensky-reclame-la-paix-pour-2027-3c3f653feb08edb49da59803154c8944"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/17/frappes-meurtrieres-russes-sur-zaporijjia-et-kharkiv-attaque-ukrainienne-sur-riazan"
+    }
+   ],
+   "summary": "Reçu à Bruxelles le 17 décembre par Ursula von der Leyen et Antonio Costa, Volodymyr Zelensky a obtenu que tous les chapitres de négociation d'adhésion soient ouverts avant la fin de l'année, après la levée des vetos hongrois et slovaque. Les Vingt-Sept n'ont en revanche pas encore validé leur soutien financier futur, lié aux négociations sur le prochain budget européen ; la Commission propose un prêt de 45 milliards d'euros. Donald Trump avait estimé au G20 que Vladimir Poutine voulait un accord, ce que le président ukrainien a contesté.",
+   "title": "Ukraine : l'UE accélère l'adhésion, le financement pour 2027 reste en suspens",
+   "why": "Le financement de l'Ukraine et le futur cadre financier pluriannuel de l'UE ont des conséquences sur les finances publiques européennes et sur l'endettement commun."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-relance-par-l-euphorie-a-wall-street-le-cac-40-brise-sa-spirale-baissiere-1175894.html"
+    },
+    {
+     "name": "Euronext",
+     "url": "https://live.euronext.com/fr/product/indices/FR0003500008-XPAR"
+    }
+   ],
+   "summary": "L'indice parisien a terminé jeudi à 8 074,45 points, en hausse de 0,77 %, après cinq séances consécutives de repli. Le mouvement a été porté par le rebond des valeurs technologiques, dans le sillage de Wall Street, où le Nasdaq a gagné 3,4 %. À Paris, STMicroelectronics a progressé de 7,9 % et Soitec de 11,25 %.",
+   "title": "Le CAC 40 rebondit de 0,77 % et met fin à cinq séances de baisse",
+   "why": "Suivre l'indice de référence de la Bourse de Paris aide à comprendre comment les marchés réagissent aux décisions des banques centrales et aux résultats sectoriels."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://www.boursorama.com/bourse/actualites/armani-va-ceder-10-de-son-capital-a-l-oreal-et-2-a-essilorluxottica-4a39a372e6deeb84381e43a08c29aa28"
+    },
+    {
+     "name": "AP via US News",
+     "url": "https://www.usnews.com/news/business/articles/2026-12-16/loreal-takes-10-stake-in-giorgio-armani-group-as-part-of-succession-plan"
+    }
+   ],
+   "summary": "La Fondation Giorgio Armani a annoncé le 16 décembre la cession de 15 % du capital de la maison italienne, conformément au testament du couturier : 10 % pour L'Oréal, qui obtient un siège au conseil d'administration, 2 % pour EssilorLuxottica et 3 % pour les héritiers. Le montant n'a pas été communiqué ; certaines estimations valorisent le groupe autour de 5,3 milliards d'euros. La licence beauté de L'Oréal court jusqu'en 2050 et celle d'EssilorLuxottica a été prolongée jusqu'à fin 2042.",
+   "title": "L'Oréal prend 10 % du capital d'Armani, EssilorLuxottica 2 %",
+   "why": "Une prise de participation minoritaire avec siège au conseil est un cas concret de croissance externe et d'influence notable, à rapprocher des notions de titres de participation en comptabilité."
+  }
+ ],
+ "lede": "Le budget 2027 arrive au bout de son parcours : les dernières motions de censure sont examinées ce vendredi avant l'adoption définitive attendue. La veille, la BCE a relevé ses taux pour la troisième fois de l'année, tandis que l'Insee prévoit une croissance quasi nulle début 2027.",
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "Le taux de dépôt passe de 2,50 % à 2,75 % au 23 décembre. 2,90 % est le taux de refinancement et 3,15 % celui du prêt marginal.",
+   "options": [
+    "2,50 %",
+    "2,75 %",
+    "2,90 %",
+    "3,15 %"
+   ],
+   "q": "À quel niveau la BCE a-t-elle porté son taux de la facilité de dépôt le 17 décembre 2026 ?"
+  },
+  {
+   "answer": 3,
+   "explain": "L'Insee table sur 0,2 % en 2026, après 0,9 % en 2025 ; 0,1 % correspond à la croissance prévue par trimestre début 2027.",
+   "options": [
+    "0,1 %",
+    "0,4 %",
+    "0,9 %",
+    "0,2 %"
+   ],
+   "q": "Quelle croissance du PIB l'Insee prévoit-il pour la France en 2026 ?"
+  },
+  {
+   "answer": 0,
+   "explain": "L'Oréal prend 10 %, EssilorLuxottica 2 % et les héritiers 3 %, soit les 15 % cédés au total.",
+   "options": [
+    "10 %",
+    "2 %",
+    "3 %",
+    "15 %"
+   ],
+   "q": "Quelle part du capital d'Armani L'Oréal va-t-il acquérir ?"
+  }
+ ]
+}
