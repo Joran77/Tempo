@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-19",
+ "figures": [
+  {
+   "label": "Taux de dépôt BCE (décision du 17/12)",
+   "note": "+0,25 point, 3e hausse de 2026, effectif le 23/12",
+   "source": "ABC Bourse / AFP",
+   "value": "2,75 %"
+  },
+  {
+   "label": "Croissance du PIB 2026 (prévision)",
+   "note": "Insee et Banque de France, après 0,9 % en 2025",
+   "source": "Insee / Banque de France",
+   "value": "0,2 %"
+  },
+  {
+   "label": "Inflation 2027 (prévision, IPCH)",
+   "note": "Après 2,5 % en 2026",
+   "source": "Banque de France",
+   "value": "2,9 %"
+  },
+  {
+   "label": "Climat des affaires France (décembre)",
+   "note": "+1 point, sous la moyenne de long terme (100)",
+   "source": "Insee",
+   "value": "95"
+  },
+  {
+   "label": "CAC 40 (clôture du 18/12)",
+   "note": "+0,99 % sur la séance, -0,92 % sur la semaine",
+   "source": "BFM Bourse / AFP",
+   "value": "8 154,31 pts"
+  },
+  {
+   "label": "Brent (18/12, fin d'après-midi)",
+   "note": "Livraison février ; environ 84 € le baril",
+   "source": "Prixdubaril.com",
+   "value": "89,79 $"
+  },
+  {
+   "label": "Taux de chômage (T3 2026)",
+   "note": "France, au sens du BIT",
+   "source": "Insee",
+   "value": "8,2 %"
+  }
+ ],
+ "generatedAt": "2026-12-19T06:58:00+01:00",
+ "items": [
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
+    },
+    {
+     "name": "ICI (France Bleu)",
+     "url": "https://www.ici.fr/infos/politique/les-budgets-de-la-secu-et-de-l-etat-pour-2027-definitivement-adopte-apres-le-rejet-des-motions-de-censure-par-les-deputes-9675460"
+    }
+   ],
+   "summary": "L'Assemblée nationale a rejeté vendredi 18 décembre les quatre dernières motions de censure déposées par la gauche après le recours au 49.3 en lecture définitive. Ce rejet vaut adoption définitive du projet de loi de finances et du projet de loi de financement de la Sécurité sociale pour 2027. Le RN n'a pas voté ces motions. La séquence a compté sept recours au 49.3 en moins de deux semaines, et la France évite pour la première fois depuis 2024 une loi spéciale en fin d'année.",
+   "title": "Les budgets 2027 de l'État et de la Sécu définitivement adoptés",
+   "why": "Le PLF et le PLFSS fixent la fiscalité, les dépenses et les cotisations de l'année : ils conditionnent les règles fiscales et sociales que tu appliques en comptabilité et en paie dès janvier."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
+    },
+    {
+     "name": "Légifiscal",
+     "url": "https://www.legifiscal.fr/actualites-fiscales/4790-budget-2027-censures-rejetees-plf-plfss-adoptes-nouvelle-lecture.html"
+    }
+   ],
+   "summary": "Le RN justifie sa non-censure par deux concessions obtenues sur les retraites, dont leur revalorisation au niveau de l'inflation. La gauche dénonce un accord tacite entre le gouvernement et le RN ; Éric Coquerel (LFI) estime que le texte favorise les plus grandes fortunes. LR juge les économies insuffisantes et plaide pour une baisse de la dépense publique. Des députés de plusieurs bords annoncent saisir le Conseil constitutionnel, la promulgation devant intervenir avant le 31 décembre.",
+   "title": "Budget 2027 : positions des groupes et saisine du Conseil constitutionnel",
+   "why": "Le contrôle du Conseil constitutionnel peut censurer des articles, notamment fiscaux : le texte final appliqué en 2027 peut donc encore évoluer."
+  },
+  {
+   "cat": "politique",
+   "sources": [
+    {
+     "name": "Le Petit Journal (dépêche AFP)",
+     "url": "https://lepetitjournal.com/expat-politique/actualites/budgets-2027-journee-marathon-au-parlement-avant-ladoption-definitive-prevue-vendredi-462628"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b"
+    }
+   ],
+   "summary": "Le budget de l'État prévoit un déficit public de 5 % du PIB en 2027, et celui de la Sécurité sociale un déficit ramené à 13,7 milliards d'euros, contre 22,3 milliards en 2026. Sébastien Lecornu s'appuie sur un avis du Haut Conseil des finances publiques, qui juge la cible atteignable tout en estimant que les risques de dérapage dominent. La Banque de France anticipe pour sa part un déficit de 5,4 %.",
+   "title": "Déficit 2027 : le gouvernement vise 5 % du PIB, la Banque de France table sur 5,4 %",
+   "why": "L'écart entre prévision gouvernementale et prévisions indépendantes est un bon cas pratique de crédibilité budgétaire, qui influence les taux d'emprunt de l'État."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/la-bce-releve-ses-taux-directeurs-pour-la-troisieme-fois-en-2026_707822"
+    },
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/actualite-economique/actualites/la-bce-releve-encore-ses-taux-au-terme-d-une-annee-mouvementee-3ed461fb947f8ca041eb6399650f9e1d"
+    },
+    {
+     "name": "Conseil européen",
+     "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+    }
+   ],
+   "summary": "La Banque centrale européenne a relevé jeudi 17 décembre ses trois taux directeurs de 0,25 point : dépôt à 2,75 %, refinancement à 2,90 % et prêt marginal à 3,15 %. C'est sa troisième hausse de l'année après juin et septembre, motivée par la persistance du choc énergétique. Il s'agit d'une des dernières décisions sous Christine Lagarde : le Conseil européen a nommé Pablo Hernández de Cos pour lui succéder.",
+   "title": "La BCE relève ses taux d'un quart de point, le taux de dépôt passe à 2,75 %",
+   "why": "Le taux de dépôt sert de référence au coût du crédit en zone euro : il pèse sur le financement des entreprises, l'actualisation des flux et les marges bancaires."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Banque de France",
+     "url": "https://www.banque-france.fr/fr/actualites/projections-macroeconomiques-decembre-2026"
+    },
+    {
+     "name": "ABC Bourse",
+     "url": "https://www.abcbourse.com/marches/croissance-inflation-deficit-la-banque-de-france-assombrit-les-perspectives_707873"
+    }
+   ],
+   "summary": "Dans ses projections publiées le 18 décembre, la Banque de France ramène sa prévision de croissance à 0,2 % pour 2026 et 0,5 % pour 2027, contre 0,4 % et 0,9 % auparavant. L'inflation atteindrait 2,5 % en 2026 puis 2,9 % en 2027, surtout sous l'effet des prix de l'énergie. La reprise serait décalée à 2028 et 2029, avec 1,0 % puis 1,2 % de croissance.",
+   "title": "Banque de France : 0,2 % de croissance en 2026, 0,5 % en 2027",
+   "why": "Ces hypothèses macroéconomiques servent de base aux budgets et prévisions des entreprises : c'est le point de départ de tout exercice de contrôle de gestion pour 2027."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "franceinfo",
+     "url": "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html"
+    },
+    {
+     "name": "Zonebourse (AWP/AFP)",
+     "url": "https://www.zonebourse.com/actualite-bourse/france-l-insee-plus-pessimiste-pour-la-croissance-en-2026-ce7850dcdb81f626"
+    }
+   ],
+   "summary": "Dans sa note de conjoncture du 16 décembre, l'Insee abaisse sa prévision de croissance 2026 à 0,2 %, contre 0,4 % jusqu'ici. Après un rebond attendu de 0,3 % au quatrième trimestre, le PIB progresserait de 0,1 % à chacun des deux premiers trimestres 2027. L'inflation resterait autour de 3 % jusqu'en février avant de refluer à 2,5 % en juin 2027, et le chômage atteindrait 8,5 % à mi-2027.",
+   "title": "L'Insee prévoit une croissance de 0,1 % par trimestre début 2027",
+   "why": "L'Insee et la Banque de France convergent : un contexte de faible croissance et de prix élevés pèse sur les ventes, les coûts et les recrutements des entreprises."
+  },
+  {
+   "cat": "economie",
+   "sources": [
+    {
+     "name": "Insee",
+     "url": "https://www.insee.fr/fr/statistiques/2107840"
+    },
+    {
+     "name": "Europe 1 (via 1001rss)",
+     "url": "https://1001rss.com/article/4561844-france-le-climat-des-affaires-rebondit-legerement-en-decembre-mais-reste-morose-selon-l-insee"
+    }
+   ],
+   "summary": "Selon l'Insee, l'indicateur synthétique du climat des affaires s'établit à 95 en décembre, en hausse d'un point, et reste sous sa moyenne de long terme fixée à 100. Il atteint 104 dans l'industrie, 96 dans les services, 95 dans le bâtiment et 91 dans le commerce de détail. Le climat de l'emploi progresse de deux points, à 93.",
+   "title": "Le climat des affaires gagne un point en décembre, à 95",
+   "why": "Cet indicateur avancé, construit à partir des réponses des chefs d'entreprise, permet d'anticiper l'activité avant la publication du PIB."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Prixdubaril.com (AFP)",
+     "url": "https://prixdubaril.com/comprendre-petrole-cours-industrie/75325-ormuz-au-moins-200-attaques-contre-des-navires-depuis-le-debut-de-la-guerre.html"
+    },
+    {
+     "name": "Ouest-France",
+     "url": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-quatre-petroliers-touches-par-des-mines-a-ormuz-nouvelle-nuit-de-colere-en-israel-le-point-sur-la-nuit-d5fedd88-faa4-11f1-a606-fb5dc38b9a4b"
+    }
+   ],
+   "summary": "Les Gardiens de la Révolution iraniens ont indiqué que quatre pétroliers avaient heurté des mines jeudi dans le détroit d'Ormuz, selon l'agence officielle Irna. L'AFP recense au moins 200 attaques confirmées contre des navires dans la zone depuis le début de la guerre au Moyen-Orient, fin février. Le trafic pétrolier y atteint environ 58 % de son niveau d'avant-guerre, selon Kpler ; le Brent évoluait vendredi autour de 89 à 90 dollars.",
+   "title": "Ormuz : l'Iran affirme que quatre pétroliers ont heurté des mines",
+   "why": "Ormuz est un point de passage majeur des hydrocarbures : les tensions y expliquent en grande partie le choc énergétique qui alimente l'inflation et les hausses de taux."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-polytics/4196674-eu-opens-accession-negotiations-with-ukraine-on-remaining-two-clusters.html"
+    },
+    {
+     "name": "Conseil européen",
+     "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+    }
+   ],
+   "summary": "L'Union européenne et l'Ukraine ont ouvert vendredi à Bruxelles les clusters 4 (agenda vert et connectivité) et 5 (ressources, agriculture et cohésion), si bien que les négociations portent désormais sur les six clusters. La commissaire Marta Kos a rappelé que toutes les conditions d'adhésion devront être remplies. Le même jour, Volodymyr Zelensky a indiqué qu'un nouveau cycle de discussions entre États-Unis, Ukraine et Russie pourrait avoir lieu après les fêtes.",
+   "title": "L'UE ouvre les deux derniers chapitres de négociation d'adhésion avec l'Ukraine",
+   "why": "Le cluster 5 couvre l'agriculture et les fonds de cohésion, deux postes clés du budget européen : l'adhésion de l'Ukraine pèserait sur leur répartition."
+  },
+  {
+   "cat": "international",
+   "sources": [
+    {
+     "name": "Boursorama (Reuters)",
+     "url": "https://boursorama.com/actualite-economique/actualites/trump-declare-qu-il-aimerait-licencier-lisa-cook-de-la-fed-8f78a3e231584380354038f3f6424dc5"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+    }
+   ],
+   "summary": "Le président américain a déclaré vendredi souhaiter licencier Lisa Cook, membre du conseil des gouverneurs de la Réserve fédérale, selon Reuters. En juin, la Cour suprême avait jugé qu'un président ne peut pas révoquer un gouverneur pour un désaccord de politique, mais seulement pour un motif sérieux. La Fed a relevé ses taux le 9 décembre à 4 %-4,25 %, malgré les appels de la Maison-Blanche à les baisser.",
+   "title": "États-Unis : Donald Trump dit vouloir révoquer la gouverneure de la Fed Lisa Cook",
+   "why": "L'indépendance des banques centrales est un pilier de la stabilité financière : toute remise en cause peut faire bouger le dollar et les taux mondiaux."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "BFM Bourse (Tradingsat)",
+     "url": "https://www.tradingsat.com/cac-40-FR0003500008/actualites/cac-40-fin-de-semaine-positive-pour-le-cac-40-qui-repasse-au-dessus-des-8100-points-1175974.html"
+    },
+    {
+     "name": "France 24 (AFP)",
+     "url": "https://france24.com/fr/info-en-continu/20261218-la-bourse-de-paris-termine-en-petite-hausse"
+    },
+    {
+     "name": "MoneyVox",
+     "url": "https://www.moneyvox.fr/bourse/actualites/111811/semaine-nulle-pour-le-cac-40-societe-generale-s-envole-le-journal-de-la-bourse-du-vendredi-18-decembre"
+    }
+   ],
+   "summary": "L'indice parisien a clôturé vendredi à 8 154,31 points, en hausse de 0,99 %, mais termine la semaine en recul de 0,92 % après deux fortes baisses mardi et mercredi. Capgemini a mené la hausse (+3,81 %). Société Générale a gagné 2,34 %, à 67,37 euros, après un rebond de plus de 3 % la veille, dans le sillage des banques européennes.",
+   "title": "Le CAC 40 gagne 0,99 % vendredi, Société Générale poursuit son rebond",
+   "why": "Les banques profitent en général de la hausse des taux directeurs, qui améliore leur marge d'intérêt : un lien direct entre décision de la BCE et valorisation boursière."
+  },
+  {
+   "cat": "entreprises",
+   "sources": [
+    {
+     "name": "Nexans (communiqué, GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424178/0/fr/nexans-annonce-une-structure-de-financement-r%C3%A9vis%C3%A9e-pour-l-acquisition-de-viakable-xignux-deviendra-actionnaire-de-nexans.html"
+    },
+    {
+     "name": "Boursorama (AFP)",
+     "url": "https://www.boursorama.com/bourse/actualites/rachat-de-viakable-le-cablier-nexans-accueille-le-mexicain-xignux-dans-son-capital-a3f3f42cb5d14be947ee1bd942c8aa77"
+    }
+   ],
+   "summary": "Le câblier Nexans a révisé le financement de son rachat de Viakable : le groupe mexicain Xignux, maison mère de la cible, investira environ 350 millions d'euros pour détenir près de 5,5 % du capital. L'augmentation de capital avec droit préférentiel de souscription passe ainsi d'environ 2,1 à 1,5 milliard d'euros, complétée par 650 millions d'euros de titres hybrides. Une augmentation de capital réservée de 265 millions sera soumise à l'assemblée générale du 28 janvier 2027.",
+   "title": "Nexans réduit à 1,5 milliard son augmentation de capital pour racheter Viakable",
+   "why": "Cas d'école de structure de financement : arbitrage entre dette, fonds propres et hybrides pour limiter la dilution des actionnaires existants."
+  }
+ ],
+ "lede": "Le Parlement a définitivement adopté vendredi les budgets 2027 de l'État et de la Sécurité sociale, après le rejet des dernières motions de censure. Sur le front économique, la BCE a relevé ses taux à 2,75 % et la Banque de France prévoit une croissance de 0,5 % seulement en 2027.",
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Le taux de dépôt est passé de 2,50 % à 2,75 %. Les taux de 2,90 % et 3,15 % correspondent au refinancement et au prêt marginal.",
+   "options": [
+    "2,50 %",
+    "2,90 %",
+    "2,75 %",
+    "3,15 %"
+   ],
+   "q": "À quel niveau la BCE a-t-elle porté son taux de dépôt le 17 décembre 2026 ?"
+  },
+  {
+   "answer": 0,
+   "explain": "La Banque de France table sur 0,5 % en 2027, après 0,2 % en 2026 ; 0,9 % était sa prévision précédente et 1,2 % concerne 2029.",
+   "options": [
+    "0,5 %",
+    "0,2 %",
+    "0,9 %",
+    "1,2 %"
+   ],
+   "q": "Quelle croissance la Banque de France prévoit-elle pour la France en 2027 ?"
+  },
+  {
+   "answer": 3,
+   "explain": "Le gouvernement a engagé sa responsabilité (article 49.3) ; le rejet des quatre motions de censure vaut adoption des textes.",
+   "options": [
+    "Un vote bloqué au Sénat",
+    "Une ordonnance du gouvernement",
+    "Une loi spéciale votée en urgence",
+    "Le rejet de motions après un 49.3"
+   ],
+   "q": "Quelle procédure a permis l'adoption définitive des budgets 2027 le 18 décembre ?"
+  }
+ ]
+}
